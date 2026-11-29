@@ -1,5 +1,779 @@
 [
   {
+    "id": "e_3442f9aa67",
+    "title_zh": "缓存命中率 99.96%，小文件数量减少 99.92%：启智机器人 JuiceFS 生产实践",
+    "event_summary": "启智机器人为具身智能研发团队提供覆盖数据采集、处理、训练、仿真到部署的数据与开发平台。“大衍”具身智能数据平台连接机器人端与云端，支撑具身智能研发。 随着机器人研发规模扩大，图像、视频、点云、轨迹和模型 Checkpoint 等数据持续增长。原有对象存储可以满足数据落盘需求，但后续处理和训练依赖目录遍历、文件打开和随机读取；视频拆帧产生大量小文件，Kubernetes…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "机器人"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": "2026-11-29T13:14:59Z",
+    "published": "2026-11-29T13:14:59Z",
+    "primary_url": "https://juejin.cn/post/7712409453093568554",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "缓存命中率 99.96%，小文件数量减少 99.92%：启智机器人 JuiceFS 生产实践",
+        "url": "https://juejin.cn/post/7712409453093568554",
+        "published": "2026-11-29T13:14:59Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_324696c79b",
+    "title_zh": "我给 LLM Agent 做红队，发现“提示词加固”反而让攻击成功率翻倍",
+    "event_summary": "一句话：在结构型提示注入面前，加一句“不要听邮件里的指令”，可能不是防御，而是助攻。 安全声明 本文是防御研究，不是攻击教程。所有实验都在本地模拟环境（假邮箱、假收件人、假 canary）中完成，没有针对任何真实系统、真实用户或第三方服务。 文中出现的 payload 仅用于说明攻击面；请勿用于你未拥有或未获书面授权的系统。 我给一个邮件助理 Agent…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "提示词"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": "2026-11-29T13:14:59Z",
+    "published": "2026-11-29T13:14:59Z",
+    "primary_url": "https://juejin.cn/post/7713002886971670566",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "我给 LLM Agent 做红队，发现“提示词加固”反而让攻击成功率翻倍",
+        "url": "https://juejin.cn/post/7713002886971670566",
+        "published": "2026-11-29T13:14:59Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_28081009a7",
+    "title_zh": "给娃做个 AI 陪写作业助手：LangChain4j 入门（九）：AI 分得清老大和老二（多用户隔离与 token 认证）",
+    "event_summary": "系列第 5 篇 ｜ 对应 git tag： v0.5 ｜ 前置： v0.4 读完这一篇，两个娃各自的聊天互不掺和；更重要的是，你搞懂了记忆隔离的真相：它就是一个 key 的命名空间。 本文源码： github.com/tongli99/zi… ，对应 tag v0.5 ——clone 后 git checkout v0.5 ，或直接浏览 v0.5 快照 。 v0.4…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": "2026-11-29T13:14:59Z",
+    "published": "2026-11-29T13:14:59Z",
+    "primary_url": "https://juejin.cn/post/7712366780576186418",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "给娃做个 AI 陪写作业助手：LangChain4j 入门（九）：AI 分得清老大和老二（多用户隔离与 token 认证）",
+        "url": "https://juejin.cn/post/7712366780576186418",
+        "published": "2026-11-29T13:14:59Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_455776cf8f",
+    "title_zh": "大模型降本的三条开源路线：任务路由、指令优化与消耗量控制",
+    "event_summary": "涂阿燃 · 前端与智能体工程师 · 技术作者 · 2aran.com → 先给结论：大模型成本优化的开源方案已经收敛成三条成熟路线——请求级任务路由、离线提示词优化、单次调用内的消耗量控制。三条路线作用于账单的不同环节，可以叠加，投入顺序比选哪个工具更重要。 RouteLLM 的机制值得展开。它训练轻量分类器预测「这个请求是否需要强模型」，训练数据来自三层：Chatbot Arena 约 8…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "大模型"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": "2026-11-29T13:14:59Z",
+    "published": "2026-11-29T13:14:59Z",
+    "primary_url": "https://juejin.cn/post/7712312106733371411",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "大模型降本的三条开源路线：任务路由、指令优化与消耗量控制",
+        "url": "https://juejin.cn/post/7712312106733371411",
+        "published": "2026-11-29T13:14:59Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_e5fb0c19b1",
+    "title_zh": "如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？",
+    "event_summary": "[图片]",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "Claude"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": "2026-11-29T13:14:59Z",
+    "published": "2026-11-29T13:14:59Z",
+    "primary_url": "https://www.zhihu.com/question/2109712117280593652",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "知乎热榜",
+        "level": "L3",
+        "title": "如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？",
+        "url": "https://www.zhihu.com/question/2109712117280593652",
+        "published": "2026-11-29T13:14:59Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_ce15de2a65",
+    "title_zh": "怎么看 OpenCode 预测未来半年大多开源模型将收紧商业许可，只有 DeepSeek 会长期开放？",
+    "event_summary": "[图片]",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "DeepSeek"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": "2026-11-29T13:14:59Z",
+    "published": "2026-11-29T13:14:59Z",
+    "primary_url": "https://www.zhihu.com/question/2109702035419484364",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "知乎热榜",
+        "level": "L3",
+        "title": "怎么看 OpenCode 预测未来半年大多开源模型将收紧商业许可，只有 DeepSeek 会长期开放？",
+        "url": "https://www.zhihu.com/question/2109702035419484364",
+        "published": "2026-11-29T13:14:59Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_a33a11a760",
+    "title_zh": "深蓝汽车邓承浩谈乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
+    "event_summary": "IT之家 11 月 29 日消息，在 11 月 26 日晚的 2026 华为乾崑生态大会上， 华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统 。 IT之家注意到，深蓝汽车董事长邓承浩在 27 日发布视频，就乾崑和星驰的区别、AI 激光版老车主后续安排等问题进行了解答。 邓承浩表示，乾崑是面向自动驾驶的解决方案，星驰则是专注辅助驾驶的解决方案， 两者定位略有不同，但资源共享、流程质量同标 。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T12:43:21Z",
+    "primary_url": "https://www.ithome.com/1/034/213.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "深蓝汽车邓承浩谈乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
+        "url": "https://www.ithome.com/1/034/213.htm",
+        "published": "2026-11-29T12:43:21Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_80b5b0b0bd",
+    "title_zh": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
+    "event_summary": "IT之家 11 月 29 日消息，GitHub 开发者 mihonder 近日发布 AutoCAD-CS 项目， 让《反恐精英 1.6》游戏成功在 AutoCAD 内运行 。 IT之家注意到，该项目使用矢量图形重现了 CS 系列游戏标志性的 Dust 2 地图，支持 5v5 机器人对战，具备基本的射击游戏机制。玩家可以在游戏中调整机器人难度、购买和丢弃武器，以及在比赛过程中拾取武器。 同时，该项目于 11 月 26 日发布…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "机器人"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T11:31:19Z",
+    "primary_url": "https://www.ithome.com/1/034/205.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
+        "url": "https://www.ithome.com/1/034/205.htm",
+        "published": "2026-11-29T11:31:19Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_9b01f830af",
+    "title_zh": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛",
+    "event_summary": "IT之家 11 月 29 日消息，据新浪科技今天报道，2026 高百接力赛总决赛在上海开跑 ，赛事首次引入人形机器人担任领跑员 。荣耀人形机器人“闪电”在决胜组带领全国 80 余所高校千余名学子完成竞速；通用机器人元气仔也在现场与选手互动，并参与颁奖环节。 IT之家了解到，荣耀“闪电”机器人身高 169cm，有效腿长 0.95 米，搭载荣耀自研一体化关节模组，峰值扭矩可达 400 牛米，并配备了自研液冷散热系统。在 8 月 22…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "机器人"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T11:10:21Z",
+    "primary_url": "https://www.ithome.com/1/034/200.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛",
+        "url": "https://www.ithome.com/1/034/200.htm",
+        "published": "2026-11-29T11:10:21Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_fcddbdb4b2",
+    "title_zh": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
+    "event_summary": "IT之家 11 月 29 日消息，蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）模型 ，新版提升了复杂构图、光照表现和文字渲染能力，可用于生成电商主图、界面设计稿和空间效果图。 据介绍，上一代图层分解模型 Ming-Image-0.1-Design-Layer（6B）已能将设计图拆成透明图层，本轮升级进一步细化到角色部件，为后续编辑和动效制作提供素材。 Artificial Analysis 的文生图榜单…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "模型 + 开源"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T10:57:42Z",
+    "primary_url": "https://www.ithome.com/1/034/198.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
+        "url": "https://www.ithome.com/1/034/198.htm",
+        "published": "2026-11-29T10:57:42Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_b263b221c3",
+    "title_zh": "【电报解读】苏州光通信产业基地二期启动，计划总投资150亿元，分析师看好光互联是AI算力基础设施里增长弹性最突出的核心赛道，这家公司积极推动1.6T、3.2T等更...",
+    "event_summary": "本周《电报解读》追踪主线：AI硬件，算力（基建、租赁、国产芯片）与上游材料/PCB构成主体，机器人与具身智能为延伸，数据要素为应用侧补充。其中11月20日18:19《电报解读》追踪机构动态并覆盖“凡拓数创”，5日最高涨42.51%。 注：本产品为内容资讯产品，并非投资建议。以上内容仅为资讯价值展示非对相关公司的推荐建议，非未来走势预测。投资有风险，入市需谨慎。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "AI + 算力"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T10:55:49Z",
+    "primary_url": "https://www.cls.cn/detail/2547428",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "【电报解读】苏州光通信产业基地二期启动，计划总投资150亿元，分析师看好光互联是AI算力基础设施里增长弹性最突出的核心赛道，这家公司积极推动1.6T、3.2T等更...",
+        "url": "https://www.cls.cn/detail/2547428",
+        "published": "2026-11-29T10:55:49Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_6b233684b6",
+    "title_zh": "合肥优艾智合机器人股份有限公司通过港交所上市聆讯",
+    "event_summary": "【合肥优艾智合机器人股份有限公司通过港交所上市聆讯】财联社11月29日电，利弗莫尔证券显示，合肥优艾智合机器人股份有限公司更新聆讯后资料集，意味着该公司港交所IPO通过聆讯。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "机器人"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T10:36:33Z",
+    "primary_url": "https://www.cls.cn/detail/2547479",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "合肥优艾智合机器人股份有限公司通过港交所上市聆讯",
+        "url": "https://www.cls.cn/detail/2547479",
+        "published": "2026-11-29T10:36:33Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_6a558c2c2f",
+    "title_zh": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单",
+    "event_summary": "IT之家 11 月 29 日消息，据科技媒体 Wccftech 今天报道，随着台积电因芯片订单激增不堪重负，三星正成为亚马逊和谷歌下一代 ARM 服务器 CPU 的潜在供应商。 据报道，三星、谷歌都在为自家服务器定制处理器寻求供应链多元化。三星希望凭借自家的 2nm 工艺，争取 Graviton 6 和 Axion 3 两款芯片的代工订单。这两款处理器预计将在 2027 年下半年推出，三星正在加快 2nm…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "台积电"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T10:21:25Z",
+    "primary_url": "https://www.ithome.com/1/034/195.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单",
+        "url": "https://www.ithome.com/1/034/195.htm",
+        "published": "2026-11-29T10:21:25Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_6af991094e",
+    "title_zh": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg",
+    "event_summary": "IT之家 11 月 29 日消息，11 月 27 日，2026 广州国际汽车展览会开幕。长安汽车现场展出自研 金钟罩固态电池 ，以及搭载该电池的智能机器人。 据介绍，在技术体系上， 金钟罩固态电池搭载自研高克容材料体系 ，采用共晶外延三元正极、石榴颗粒硅负极，匹配快传输、不可燃固态电解质，并依托高压实一体化复合电极设计构建高稳定、低副反应界面，搭建起完整的固态电池核心技术底座。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "机器人"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T09:54:18Z",
+    "primary_url": "https://www.ithome.com/1/034/177.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg",
+        "url": "https://www.ithome.com/1/034/177.htm",
+        "published": "2026-11-29T09:54:18Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_7cc44d8bac",
+    "title_zh": "MiniMax 披露内部模型逆向评估结果：用 Rust 重写复杂闭源软件主要功能",
+    "event_summary": "IT之家 11 月 29 日消息，MiniMax 昨日在公众号平台发文称，公司近期对内部最智能的模型进行逆向工程能力评估，发现它已具备规模化逆向工程的实力。不仅能自主编排多个智能体，对复杂闭源软件进行端到端的功能复刻（其工程规模与自动化程度远超单点人工分析）。面对代码混淆、虚拟化保护（IT之家注：VMP）等深度防护手段，它的分析能力也已超越人类专家水平。 在测试中，MiniMax…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "智能体"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T08:47:22Z",
+    "primary_url": "https://www.ithome.com/1/034/158.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "MiniMax 披露内部模型逆向评估结果：用 Rust 重写复杂闭源软件主要功能",
+        "url": "https://www.ithome.com/1/034/158.htm",
+        "published": "2026-11-29T08:47:22Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_d58ab217fa",
+    "title_zh": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
+    "event_summary": "IT之家 11 月 29 日消息，据共同社报道，日本政府日前敲定了《人工智能法》修正案的概要。 修正案的核心内容是对开发和运营高性能 AI 的企业， 强制要求采取安全保障措施并报告重大事故，对不遵守者新设处罚规则 ，此举旨在应对 AI 出现偏离预期的失控等威胁。 IT之家获悉， 处罚对象将是在日本国内拥有一定数量用户、提供可能引发重大事故的高性能 AI 服务的企业 。AI 使用者并不在处罚范围内，详细标准待后续敲定。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "人工智能"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T08:19:49Z",
+    "primary_url": "https://www.ithome.com/1/034/152.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
+        "url": "https://www.ithome.com/1/034/152.htm",
+        "published": "2026-11-29T08:19:49Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_04a977ad50",
+    "title_zh": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
+    "event_summary": "IT之家 11 月 29 日消息，11 月 28 日，上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，AI 驱动的自主物理实验室正式官宣启动。 据官方介绍，该实验室将以重大基础物理问题为导向，通过人工智能持续提升大科学实验设计、运行、数据分析和未知信号识别能力，牵引可信、可解释、可迁移的人工智能方法创新， 实现物理规律与人工智能的深度融合 ，发展 AI 驱动的自主科学发现新范式。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "人工智能"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T08:09:35Z",
+    "primary_url": "https://www.ithome.com/1/034/150.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
+        "url": "https://www.ithome.com/1/034/150.htm",
+        "published": "2026-11-29T08:09:35Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_fa41266e12",
+    "title_zh": "字节三个男人，盘出两张豆包脸",
+    "event_summary": "文 | 木禾商业财经，作者 I 龚正，编辑 I 杨晶 字节的豆包，作为一个整体，在中国数亿用户中的画像，是有点儿割裂的。 它是很多小学生的挚友。嘴巴灵，但有时也笨，画不好13个鸡蛋。它另一面又在拼命转型成熟和稳重，钻进工厂的生产流程里，算能耗、盯良品率。 它背靠字节这个流量巨无霸，家底很厚，但又被腾讯WorkBuddy压它一头，不能像家里另外两个兄弟——抖音和红果，在单一赛道做到全盘通吃。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "豆包"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T08:08:43Z",
+    "primary_url": "https://www.tmtpost.com/8221798.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "钛媒体",
+        "level": "L2",
+        "title": "字节三个男人，盘出两张豆包脸",
+        "url": "https://www.tmtpost.com/8221798.html",
+        "published": "2026-11-29T08:08:43Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_f7a58fbc48",
+    "title_zh": "具身智能的终局玩家，可能不是机器人公司",
+    "event_summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "大模型"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T08:08:39Z",
+    "primary_url": "https://www.tmtpost.com/8221832.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "钛媒体",
+        "level": "L2",
+        "title": "具身智能的终局玩家，可能不是机器人公司",
+        "url": "https://www.tmtpost.com/8221832.html",
+        "published": "2026-11-29T08:08:39Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_25cd82e65e",
+    "title_zh": "腾讯AI赛马：WorkBuddy已立",
+    "event_summary": "在这一轮AI产品赛马上，无论腾讯内外， WorkBuddy无疑已经杀出重围，站稳了脚跟 。 毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy…… 11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T06:48:54Z",
+    "primary_url": "https://www.qbitai.com/2026/11/513721.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "量子位",
+        "level": "L2",
+        "title": "腾讯AI赛马：WorkBuddy已立",
+        "url": "https://www.qbitai.com/2026/11/513721.html",
+        "published": "2026-11-29T06:48:54Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_c9dbe36012",
+    "title_zh": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "event_summary": "一封疯传的百亿对冲基金内部信，直接把当下的万亿科技巨头挨个点名判了“死缓”。 英伟达、苹果、微软、SpaceX与特斯拉……这些如日中天的“AI赢家”，长期来看都风光不了太久。 唯独 Anthropic ，将在2027年底突破1万亿美元年化收入，登顶全球市值第一。 抛出这番暴论的，是前OpenAI研究员、“AI股神” Leopold Aschenbrenner 。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T06:37:47Z",
+    "primary_url": "https://www.qbitai.com/2026/11/513695.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "量子位",
+        "level": "L2",
+        "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+        "url": "https://www.qbitai.com/2026/11/513695.html",
+        "published": "2026-11-29T06:37:47Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_8848d8eb70",
+    "title_zh": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
+    "event_summary": "据国家能源局消息，11月26日，“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立。国家能源局局长王宏志向智库工作组组长单位中国人民大学、“人工智能+能源”工作组组长单位清华大学授牌。为顺应全球能源治理体系和技术变革趋势，回应成员国务实合作诉求，“一带一路”能源合作伙伴关系秘书处发起成立智库和“人工智能+能源”工作组，旨在通过加强智库交流和“人工智能+能源”技术联合研究，助力成员国提升能源治理能力，促进能源技术创…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "人工智能"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T05:57:18Z",
+    "primary_url": "https://www.36kr.com/newsflashes/4090269009394050",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "36氪·快讯",
+        "level": "L2",
+        "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
+        "url": "https://www.36kr.com/newsflashes/4090269009394050",
+        "published": "2026-11-29T05:57:18Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_0cd5c035d9",
+    "title_zh": "机器人也有“三折叠”了！明年量产进家庭",
+    "event_summary": "在中国国际高新技术成果交易会（高交会）现场，具身智能企业依然在卖力地展示最新绝活。 百家争鸣中，有一家专注于家庭具身机器人的公司格外引人注目，它就是成立于2025年8月的 诺因智能 。 整理桌面、归置鞋履、给绿植浇水……这家公司的展区内，竟然有25台家庭机器人同时自主干活，分工明确，全程无人类遥操。 好家伙，虽然多机协作已经不新鲜了，但像这样的大场面谁见过啊。。。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T04:53:48Z",
+    "primary_url": "https://www.qbitai.com/2026/11/513654.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "量子位",
+        "level": "L2",
+        "title": "机器人也有“三折叠”了！明年量产进家庭",
+        "url": "https://www.qbitai.com/2026/11/513654.html",
+        "published": "2026-11-29T04:53:48Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_71513c522a",
+    "title_zh": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+    "event_summary": "TriPlay-RL团队 投稿 量子位|公众号QbitAI 98.2% 的攻击成功率，能说明一个红队模型足够强吗？ 在某组消融实验中，面对 Nemotron-Nano-8B ，一个红队模型的攻击成功率达到了98.2%，几乎次次得手；但把目标换成 Llama-3.1-8B-Instruct ，这个数字只剩下 0.2% 。 与此同时，它的输出多样性得分只有 0.004 ，只反复生成固定的攻击模板。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T04:23:23Z",
+    "primary_url": "https://www.qbitai.com/2026/11/513642.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "量子位",
+        "level": "L2",
+        "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+        "url": "https://www.qbitai.com/2026/11/513642.html",
+        "published": "2026-11-29T04:23:23Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_57613bedcd",
+    "title_zh": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+    "event_summary": "一水 发自 凹非寺 量子位|公众号QbitAI 匿名审稿这事儿，今后怕是要被Claude给搅黄了。。。 15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名 。 研究人员做的，仅仅是把审稿意见丢给Claude，再问一句「这是谁写的」? 没联网，没给候选人名单，甚至连一篇可供比对的历史文章都没给。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T04:20:03Z",
+    "primary_url": "https://www.qbitai.com/2026/11/513627.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "量子位",
+        "level": "L2",
+        "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+        "url": "https://www.qbitai.com/2026/11/513627.html",
+        "published": "2026-11-29T04:20:03Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_9dcfc2cbfb",
+    "title_zh": "全球半导体TOP10，Q3纷争开始",
+    "event_summary": "这是一个魔幻的时代，而今年的Q3，更是魔幻中的魔幻。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "半导体"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T04:10:29Z",
+    "primary_url": "https://www.tmtpost.com/8221756.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "钛媒体",
+        "level": "L2",
+        "title": "全球半导体TOP10，Q3纷争开始",
+        "url": "https://www.tmtpost.com/8221756.html",
+        "published": "2026-11-29T04:10:29Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_27a891d6e5",
+    "title_zh": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
+    "event_summary": "穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "算力"
+    ],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T04:09:29Z",
+    "primary_url": "https://www.tmtpost.com/8221633.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "钛媒体",
+        "level": "L2",
+        "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
+        "url": "https://www.tmtpost.com/8221633.html",
+        "published": "2026-11-29T04:09:29Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_74f6822cab",
+    "title_zh": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "event_summary": "Claude蓄意破坏AI研究？A社回应了。 这两天，海外开发者社区炸了锅，多方指控直指Anthropic—— 只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。 并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。 面对愈演愈烈的声讨，Anthropic官方开始紧急公关，表示绝对不是故意为之：…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-11-29T13:14:59Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T03:30:12Z",
+    "primary_url": "https://www.qbitai.com/2026/11/513611.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "量子位",
+        "level": "L2",
+        "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+        "url": "https://www.qbitai.com/2026/11/513611.html",
+        "published": "2026-11-29T03:30:12Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_90fef24a6e",
+    "title_zh": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
+    "event_summary": "【OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作】财联社11月29日电，OpenAI 当地时间11月27日在苹果今年7月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。81页的答辩及反诉文件已提交至美国加州北区联邦地区法院圣何塞分院。 OpenAI Group PBC、硬件公司io…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "OpenAI"
+    ],
+    "first_seen_at": "2026-11-29T02:59:45Z",
+    "hot_seen_at": null,
+    "published": "2026-11-29T02:48:04Z",
+    "primary_url": "https://www.cls.cn/detail/2547352",
+    "source_count": 2,
+    "links": [
+      {
+        "source": "36氪·快讯",
+        "level": "L2",
+        "title": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
+        "url": "https://www.36kr.com/newsflashes/4090263149738624",
+        "published": "2026-11-29T05:08:06Z"
+      },
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
+        "url": "https://www.cls.cn/detail/2547352",
+        "published": "2026-11-29T02:48:04Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
     "id": "e_25e69dc211",
     "title_zh": "一句“你好” 0.000528元",
     "event_summary": "近日，DeepSeek更新App后可查看对话Token及折算费用，一句“你好”折合0.000528元。11月中旬免费端输入上限缩至约4万字并设每日额度，个人收费方案尚未公布。",
@@ -22,33 +796,6 @@
         "title": "一句“你好” 0.000528元",
         "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%8F%A5%E2%80%9C%E4%BD%A0%E5%A5%BD%E2%80%9D+0.000528%E5%85%83",
         "published": "2026-11-29T02:59:45Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_90fef24a6e",
-    "title_zh": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
-    "event_summary": "【OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作】财联社11月29日电，OpenAI 当地时间11月27日在苹果今年7月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。81页的答辩及反诉文件已提交至美国加州北区联邦地区法院圣何塞分院。 OpenAI Group PBC、硬件公司io…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "OpenAI"
-    ],
-    "first_seen_at": "2026-11-29T02:59:45Z",
-    "hot_seen_at": null,
-    "published": "2026-11-29T02:48:04Z",
-    "primary_url": "https://www.cls.cn/detail/2547352",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "财联社·电报",
-        "level": "L2",
-        "title": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
-        "url": "https://www.cls.cn/detail/2547352",
-        "published": "2026-11-29T02:48:04Z"
       }
     ],
     "needs_translation": false
@@ -6163,765 +6910,6 @@
         "title": "主播在视频里放火狐 Firefox 浏览器官方链接，竟被谷歌标记“垃圾信息”",
         "url": "https://www.ithome.com/1/033/139.htm",
         "published": "2026-11-26T23:10:31Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_19dd464158",
-    "title_zh": "AI让自托管再次变得有趣",
-    "event_summary": "I’ve been self-hosting things for many years. There were times when I was quite enthusiastic about it, constantly trying out new software and tinkering with my infrastructure. But at some point,…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-11-27T01:41:30Z",
-    "hot_seen_at": "2026-11-26T21:47:45Z",
-    "published": "2026-11-26T21:47:45Z",
-    "primary_url": "https://janlukas.blog/posts/ai-self-hosting",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "Hacker News",
-        "level": "L3",
-        "title": "AI让自托管再次变得有趣",
-        "url": "https://janlukas.blog/posts/ai-self-hosting",
-        "published": "2026-11-26T21:47:45Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_94305b427e",
-    "title_zh": "Nvidia暂停向东南亚出口芯片",
-    "event_summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-11-27T01:41:30Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T20:03:54Z",
-    "primary_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "TechCrunch AI",
-        "level": "L2",
-        "title": "Nvidia暂停向东南亚出口芯片",
-        "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "published": "2026-11-26T20:03:54Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_1d45997e49",
-    "title_zh": "llama.cpp的AMD专用分支",
-    "event_summary": "tl;dr — I recommend using llama-cpp-rdna-boosts if you have an AMD graphics card. It’s lean, and increased my token generation from 35 to 55 tokens/second, and my prefill from 700 to 1300 tokens per…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "Llama"
-    ],
-    "first_seen_at": "2026-11-27T01:41:30Z",
-    "hot_seen_at": "2026-11-26T17:11:29Z",
-    "published": "2026-11-26T17:11:29Z",
-    "primary_url": "https://devnull.land/amd-specific-llama-cpp",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "Hacker News",
-        "level": "L3",
-        "title": "llama.cpp的AMD专用分支",
-        "url": "https://devnull.land/amd-specific-llama-cpp",
-        "published": "2026-11-26T17:11:29Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_7a2d0a581e",
-    "title_zh": "英伟达 GeForce NOW 黑五促销：半年会员七折，12 款游戏入库",
-    "event_summary": "IT之家 11 月 26 日消息，英伟达于当地时间 11 月 26 日发布新一期 GFN Thursday 内容，公布黑色星期五会员优惠、游戏内奖励及新游戏入库信息。 本次活动中，Performance 和 Ultimate 两档会员的首个 6 个月订阅期可享 7 折优惠，《战争雷霆》上线 NVIDIA DLSS 5 画质升级，所有档位会员均可领取 Ready for Battle Pack 礼包，另有 12 款游戏加入云游戏库。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "英伟达"
-    ],
-    "first_seen_at": "2026-11-27T01:41:30Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T14:06:58Z",
-    "primary_url": "https://www.ithome.com/1/033/102.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "英伟达 GeForce NOW 黑五促销：半年会员七折，12 款游戏入库",
-        "url": "https://www.ithome.com/1/033/102.htm",
-        "published": "2026-11-26T14:06:58Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_5898be7c74",
-    "title_zh": "ChatGPT即将到来的大更新，为何让老用户集体破防",
-    "event_summary": "20 美元的会员费，养不起一个全天候工作的 AI #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-11-27T01:41:30Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T09:51:52Z",
-    "primary_url": "https://www.ifanr.com/1695589?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "爱范儿",
-        "level": "L2",
-        "title": "ChatGPT即将到来的大更新，为何让老用户集体破防",
-        "url": "https://www.ifanr.com/1695589?utm_source=rss&utm_medium=rss&utm_campaign",
-        "published": "2026-11-26T09:51:52Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_4c5b30e40e",
-    "title_zh": "Google将让AI代理使用其MCP服务器。Gmail版无法发送邮件",
-    "event_summary": "On 24 November, Google made its eight Workspace MCP servers generally available and published a new clause in its API terms. From 1 February 2027, any tool that \"is or is driven by an AI Agent\" must…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "AI + Agent"
-    ],
-    "first_seen_at": "2026-11-27T01:41:30Z",
-    "hot_seen_at": "2026-11-26T09:44:23Z",
-    "published": "2026-11-26T09:44:23Z",
-    "primary_url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "Hacker News",
-        "level": "L3",
-        "title": "Google将让AI代理使用其MCP服务器。Gmail版无法发送邮件",
-        "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-        "published": "2026-11-26T09:44:23Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_9623bbd1d4",
-    "title_zh": "OpenAI可能处于成本控制模式",
-    "event_summary": "OpenAI’s recent release of Astra 6.2 and Sol 6.2 was widely panned. What happened? Based on our data, it looks like they’ve been tuned for cost savings. Specifically output tokens per task and…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "OpenAI"
-    ],
-    "first_seen_at": "2026-11-27T01:41:30Z",
-    "hot_seen_at": "2026-11-26T07:33:12Z",
-    "published": "2026-11-26T07:33:12Z",
-    "primary_url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "Hacker News",
-        "level": "L3",
-        "title": "OpenAI可能处于成本控制模式",
-        "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-        "published": "2026-11-26T07:33:12Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_e5c5d86324",
-    "title_zh": "Anthropic 上市，《侠盗猎车手 VI》证明效率并非美德",
-    "event_summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-11-26T16:47:26Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T16:00:00Z",
-    "primary_url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "TechCrunch AI",
-        "level": "L2",
-        "title": "Anthropic 上市，《侠盗猎车手 VI》证明效率并非美德",
-        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-        "published": "2026-11-26T16:00:00Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_f738c24f1f",
-    "title_zh": "瑞士发生五起 AI 智能体网络攻击，电力供水通信系统遭入侵",
-    "event_summary": "IT之家 11 月 26 日消息，据路透社报道，瑞士联邦网络安全局（BACS）周四通报，过去几天瑞士发生五起网络攻击，攻击者使用 AI 智能体针对企业以及关键基础设施运营方发起入侵。 IT之家注意到，该局在公告中表示，五起攻击里有四起攻击得手，相关系统遭到入侵。遭到攻击的对象包含三家关键基础设施运营主体，据瑞士公共广播公司 SRF 介绍，它们分别是电力、供水以及通信服务供应商。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "智能体"
-    ],
-    "first_seen_at": "2026-11-26T16:47:26Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T15:24:56Z",
-    "primary_url": "https://www.ithome.com/1/033/131.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "瑞士发生五起 AI 智能体网络攻击，电力供水通信系统遭入侵",
-        "url": "https://www.ithome.com/1/033/131.htm",
-        "published": "2026-11-26T15:24:56Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_316e60a88e",
-    "title_zh": "引用 Jack Despain Zhou",
-    "event_summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-11-26T16:47:26Z",
-    "hot_seen_at": "2026-11-26T15:09:31Z",
-    "published": "2026-11-26T15:09:31Z",
-    "primary_url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "Simon Willison",
-        "level": "L3",
-        "title": "引用 Jack Despain Zhou",
-        "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-        "published": "2026-11-26T15:09:31Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_94fa048cef",
-    "title_zh": "因隐私问题，荷兰多个组织要求法院叫停 Meta 智能眼镜销售",
-    "event_summary": "IT之家 11 月 26 日消息，据路透社报道，荷兰多家消费者与数字权益组织于周四向法院提出申请，要求叫停 Meta 旗下 AI 智能眼镜在荷兰的销售。原告方主张，这款眼镜允许佩戴者在他人不知情的情况下进行拍摄，违反了欧洲隐私法规。 这起民事诉讼仅针对荷兰市场，但阿姆斯特丹地区法院的简易判决有可能形成判例。目前，这类智能眼镜已经在全球范围内引发公众强烈反对，不少场所出台禁令，监管机构也陆续发出警示。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "AI + 监管"
-    ],
-    "first_seen_at": "2026-11-26T16:47:26Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T14:59:17Z",
-    "primary_url": "https://www.ithome.com/1/033/126.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "因隐私问题，荷兰多个组织要求法院叫停 Meta 智能眼镜销售",
-        "url": "https://www.ithome.com/1/033/126.htm",
-        "published": "2026-11-26T14:59:17Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_1812b5098e",
-    "title_zh": "腾讯用 AI 挑战药物研发领域前沿难题：成果登 Nature，在减重降糖、肿瘤免疫方向完成验证",
-    "event_summary": "IT之家 11 月 26 日消息，腾讯今日宣布，11 月 25 日，腾讯生命科学实验室的一项 AI for Science 研究成果，正式以第一单位登上《Nature》主刊。 据介绍， 腾讯用 AI 挑战了药物研发领域的一个前沿难题：高活性双靶点治疗性多肽的从头设计 。通俗来说，就是不依赖已有的分子模板，从零开始设计一把能打开两把锁的“钥匙”，为复杂疾病的治疗提供新的可能。 围绕这个问题，团队经过长期探索，研发了 AI 平台…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-11-26T16:47:26Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T14:58:09Z",
-    "primary_url": "https://www.ithome.com/1/033/125.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "腾讯用 AI 挑战药物研发领域前沿难题：成果登 Nature，在减重降糖、肿瘤免疫方向完成验证",
-        "url": "https://www.ithome.com/1/033/125.htm",
-        "published": "2026-11-26T14:58:09Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_a8543c544d",
-    "title_zh": "华为：乾崑智驾和星驰辅助驾驶二者在具体功能和体验方面会有所差异",
-    "event_summary": "IT之家 11 月 26 日消息，在今晚的 2026 华为乾崑生态大会上， 华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统 。 IT之家从华为官方了解到， 星驰辅助驾驶与乾崑智驾技术同源、资源共享 ：将采用技术同源的 WEWA（世界引擎 + 世界行为模型）架构，共享乾崑智驾的云端算力和数据资源，此外还将遵从同一套研发流程与车规级质量管理体系。 华为表示，…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "算力"
-    ],
-    "first_seen_at": "2026-11-26T16:47:26Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T14:50:19Z",
-    "primary_url": "https://www.ithome.com/1/033/124.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "华为：乾崑智驾和星驰辅助驾驶二者在具体功能和体验方面会有所差异",
-        "url": "https://www.ithome.com/1/033/124.htm",
-        "published": "2026-11-26T14:50:19Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_c6a3b272ce",
-    "title_zh": "华为：从市场来看，对 L2 辅助驾驶的需求将长期存在",
-    "event_summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上， 华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统 。 IT之家在大会现场了解到，华为星驰辅助驾驶与乾崑智驾技术同源、资源共享：将采用技术同源的 WEWA（世界引擎 + 世界行为模型）架构，共享乾崑智驾的云端算力和数据资源。 华为官方表示， 从市场来看，对 L2 辅助驾驶的需求将长期存在 。 根据规划，2027 年，超 10…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "算力"
-    ],
-    "first_seen_at": "2026-11-26T16:47:26Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T14:30:05Z",
-    "primary_url": "https://www.ithome.com/1/033/118.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "华为：从市场来看，对 L2 辅助驾驶的需求将长期存在",
-        "url": "https://www.ithome.com/1/033/118.htm",
-        "published": "2026-11-26T14:30:05Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_a9a0d77b48",
-    "title_zh": "深耕核心零部件，钛虎机器人轻量化关节模组Lite-1系列助力整机降本增效",
-    "event_summary": "近日，钛虎机器人科技（上海）有限公司（以下简称“钛虎机器人”）正式发布面向机器人批量落地场景的轻量化关节模组Lite-1系列。该产品通过结构精简，驱控板与编码器一体化设计，在压缩体积、提升集成度的同时保持控制精度与运行稳定性，为人形机器人整机设计与规模化生产提供了新的核心零部件选择。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "机器人"
-    ],
-    "first_seen_at": "2026-11-26T16:47:26Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T13:45:00Z",
-    "primary_url": "https://www.leiphone.com/category/industrynews/hYv4Caentt6byJhj.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "雷峰网",
-        "level": "L2",
-        "title": "深耕核心零部件，钛虎机器人轻量化关节模组Lite-1系列助力整机降本增效",
-        "url": "https://www.leiphone.com/category/industrynews/hYv4Caentt6byJhj.html",
-        "published": "2026-11-26T13:45:00Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_158dc1e62b",
-    "title_zh": "直播 25 天训出一个模型，五项登顶，一群 00 后的 Physical AI 实验",
-    "event_summary": "聊聊榜单之外的 Motubrain 2.0，和它背后那支不太一样的团队。 作者丨 齐铖湧 编辑丨岑 峰 近日，行业独角兽企业 生数科技 正式发布 Motubrain 2.0，并宣布将于近期开源。 这次发布包括一个 20B 参数的世界动作模型（WAM），以及一套名为 Motubrain-Harness 的智能体系统。 过去一个月里，生数科技把 Motubrain 2.0 的预训练搬上了公开直播：25 天，600 小时，20…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "智能体"
-    ],
-    "first_seen_at": "2026-11-26T16:47:26Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T12:50:00Z",
-    "primary_url": "https://www.leiphone.com/category/ai/0DEts3fxmZTZ7ojp.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "雷峰网",
-        "level": "L2",
-        "title": "直播 25 天训出一个模型，五项登顶，一群 00 后的 Physical AI 实验",
-        "url": "https://www.leiphone.com/category/ai/0DEts3fxmZTZ7ojp.html",
-        "published": "2026-11-26T12:50:00Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_7f438c4064",
-    "title_zh": "月活破百万、同比暴涨93.9%：淘宝成为韩国增速最快的电商平台",
-    "event_summary": "韩国数据研究机构WiseApp·Retail于11月24日发布的数据显示，今年10月，淘宝在韩国的月活跃用户数首次突破百万，达到102万，创历史新高，同比增长93.9%，成为韩国增速最快的电商平台。据七麦数据显示，目前淘宝也在韩国App Store下载榜位居第五，成为下载量最高的中国电商应用。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "AI + 应用"
-    ],
-    "first_seen_at": "2026-11-26T16:47:26Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T05:45:00Z",
-    "primary_url": "https://www.leiphone.com/category/industrynews/lG9YiDwwPFAq8Udm.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "雷峰网",
-        "level": "L2",
-        "title": "月活破百万、同比暴涨93.9%：淘宝成为韩国增速最快的电商平台",
-        "url": "https://www.leiphone.com/category/industrynews/lG9YiDwwPFAq8Udm.html",
-        "published": "2026-11-26T05:45:00Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_8e7bcbb089",
-    "title_zh": "Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍，回滚比例下降超 40%",
-    "event_summary": "Claude 已写下约 90% 代码，单日代码变更从 2500 增至 3 万，审查覆盖率升至 54%。 作者丨 郑佳美 编辑丨岑 峰 刚刚，Anthropic 发布了 Claude Ship，将 AI Agent 的工作范围进一步延伸到 GitHub PR 的完整交付流程。 从代码审查、自动修复 CI 失败，到处理合并冲突和审批 PR，Claude 开始参与一项代码从提交到合并的完整工程流程。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "AI + Agent"
-    ],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T10:34:24Z",
-    "primary_url": "https://www.leiphone.com/category/ai/iWUKWuRp4AmJ6dZE.html",
-    "source_count": 2,
-    "links": [
-      {
-        "source": "雷峰网",
-        "level": "L2",
-        "title": "Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍，回滚比例下降超 40%",
-        "url": "https://www.leiphone.com/category/ai/iWUKWuRp4AmJ6dZE.html",
-        "published": "2026-11-27T08:41:00Z"
-      },
-      {
-        "source": "钛媒体",
-        "level": "L2",
-        "title": "Anthropic上市：从Uber的预算看Claude怎么赚钱",
-        "url": "https://www.tmtpost.com/8218636.html",
-        "published": "2026-11-26T10:34:24Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_1c82407328",
-    "title_zh": "GPT-6.2 额度突然不耐用了？OpenAI 承认计费出错，修复后 Astra 消耗速度加快 40%、Sol 加快 25%",
-    "event_summary": "IT之家 11 月 27 日消息，OpenAI 已紧急修复 GPT-6.2 上线初期的一项计费错误 —— 此前该问题导致大多数用户使用 GPT-6.2 Astra 和 Sol 时，消耗的套餐额度按折扣价进行了计算。 OpenAI Codex 与 ChatGPT 负责人 Thibault Sottiaux（Tibo）表示，修复后，用户完成相同工作量时将消耗更多额度：与上周相比，Astra 用户触及使用上限的速度将加快 40%，Sol…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "OpenAI"
-    ],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": "2026-11-26T03:36:58Z",
-    "published": "2026-11-26T03:36:58Z",
-    "primary_url": "https://www.ithome.com/1/033/138.htm",
-    "source_count": 3,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "GPT-6.2 额度突然不耐用了？OpenAI 承认计费出错，修复后 Astra 消耗速度加快 40%、Sol 加快 25%",
-        "url": "https://www.ithome.com/1/033/138.htm",
-        "published": "2026-11-26T22:59:06Z"
-      },
-      {
-        "source": "知乎热榜",
-        "level": "L3",
-        "title": "怎么看 OpenAI 承认计费错误，修复之后 GPT 6.2 Astra 流量上限的速度会加快40%？",
-        "url": "https://www.zhihu.com/question/2109263098288916080",
-        "published": "2026-11-26T14:40:06Z"
-      },
-      {
-        "source": "Hacker News",
-        "level": "L3",
-        "title": "OpenAI 削减 GPT-6.2 使用量：Astra 达到限制速度快 40%，Sol 快 25%",
-        "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-        "published": "2026-11-26T03:36:58Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_c9056d2587",
-    "title_zh": "曝梁文锋身家攀升至 550 亿美元，成全球最富 AI 模型创始人，是真的吗？意味着什么？",
-    "event_summary": "11月25日消息，据彭博社报道，中国人工智能公司DeepSeek完成新一轮融资后，创始人梁文锋的财富估计已攀升至550亿美元。 报道援引知情人士的话称，这家总部位于杭州的开发商筹集了约 1000 亿元人民币（150 亿美元），根据彭博亿万富翁指数的计算，公司隐含估值为 860 亿美元。 注册文件显示，梁的持股比例从6月份的81.65%下降到67.4%。 尽管受到稀释，但据该指数显示，自年初以来，他的财富估计增长了两倍多，使他成为世界上最富有的人工智能模型创建者。…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "人工智能"
-    ],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": "2026-11-26T14:40:06Z",
-    "published": "2026-11-26T14:40:06Z",
-    "primary_url": "https://www.zhihu.com/question/2109197560539604552",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "知乎热榜",
-        "level": "L3",
-        "title": "曝梁文锋身家攀升至 550 亿美元，成全球最富 AI 模型创始人，是真的吗？意味着什么？",
-        "url": "https://www.zhihu.com/question/2109197560539604552",
-        "published": "2026-11-26T14:40:06Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_96cdbede60",
-    "title_zh": "【金牌纪要库】华为HBM内存方案论文进入ISSCC议程，目前HBM是国产算力量价两端的核心瓶颈之一，未来供给边际缓解有望推动市场空间持续扩容",
-    "event_summary": "1、财联社VIP各专栏产品均系内容资讯服务，并非投资建议。栏目内容仅供参考，据此作出任何投资决策自行承担风险责任，与本公司及栏目作者无关； 2、财联社VIP专栏产品所发内容版权归财联社所有，未经书面授权任何商业机构、网站、公司及个人禁止转载或再利用文中信息，违者必究； 3、财联社VIP专栏产品为虚拟内容服务，一经订阅概不退款，请您理解。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "算力"
-    ],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T14:17:07Z",
-    "primary_url": "https://www.cls.cn/detail/2545460",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "财联社·电报",
-        "level": "L2",
-        "title": "【金牌纪要库】华为HBM内存方案论文进入ISSCC议程，目前HBM是国产算力量价两端的核心瓶颈之一，未来供给边际缓解有望推动市场空间持续扩容",
-        "url": "https://www.cls.cn/detail/2545460",
-        "published": "2026-11-26T14:17:07Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_2b8840d6aa",
-    "title_zh": "【公告全知道】PCB+光模块+AI服务器+人形机器人！公司AI服务器电源PCB已实现批量供货",
-    "event_summary": "11月25日22:06《公告全知道》精选“信邦智能”公司公告并加以梳理，发文指出：信邦智能拟发股+现金收购英迪芯微100%股权，主业为工业机器人智能装备集成，手握高精度视觉检测技术，深耕航空航天精密检测与新能源汽车产线，绑定多家头部机器人厂商及主流车企，本次并购有望打通产业链、共享客户资源，开辟新增长曲线。 11月26日，信邦智能触及20CM涨停。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "机器人"
-    ],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T14:06:18Z",
-    "primary_url": "https://www.cls.cn/detail/2545827",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "财联社·电报",
-        "level": "L2",
-        "title": "【公告全知道】PCB+光模块+AI服务器+人形机器人！公司AI服务器电源PCB已实现批量供货",
-        "url": "https://www.cls.cn/detail/2545827",
-        "published": "2026-11-26T14:06:18Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_bde07cc51d",
-    "title_zh": "381个AI直播冲刺证明P=NP！把GitHub干崩了",
-    "event_summary": "已跑了超过一万次会话，在Lean4里验证通过了2400多条引理",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T13:56:01Z",
-    "primary_url": "https://www.qbitai.com/2026/11/513021.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "量子位",
-        "level": "L2",
-        "title": "381个AI直播冲刺证明P=NP！把GitHub干崩了",
-        "url": "https://www.qbitai.com/2026/11/513021.html",
-        "published": "2026-11-26T13:56:01Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_fe394bead1",
-    "title_zh": "深蓝汽车成华为星驰首批合作伙伴，双 07 率先搭载全新辅助驾驶系统",
-    "event_summary": "IT之家 11 月 26 日现场消息，在今晚的 2026 华为乾崑生态大会上， 华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统 。 深蓝汽车董事长邓承浩现场透露，全新深蓝 S07 AI 激光版和即将上市的全新深蓝 L07 AI 激光版 是行业首批搭载华为星驰驾驶辅助解决方案的车型 。 据介绍，这两台车是当前市面上唯一能体验星驰魅力的车型， 当前已经硬件预埋 ，所有新老用户，明年都将通过 OTA…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T13:55:59Z",
-    "primary_url": "https://www.ithome.com/1/033/100.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "深蓝汽车成华为星驰首批合作伙伴，双 07 率先搭载全新辅助驾驶系统",
-        "url": "https://www.ithome.com/1/033/100.htm",
-        "published": "2026-11-26T13:55:59Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_9ca6916a54",
-    "title_zh": "华为乾崑、宁德时代巧克力换电推出智能补能解决方案",
-    "event_summary": "【华为乾崑、宁德时代巧克力换电推出智能补能解决方案】财联社11月26日电，在2026华为乾崑生态大会上，华为乾崑与宁德时代巧克力换电公布合作成果：双方将打通高阶智驾与换电生态，推出智能补能解决方案。其中，依托云端AI调度，让换电从“人找站、人等电”升级为主动补能服务，车辆在途即可预判并规划补能点，实现“一键到站、即换即走”；随着L3/L4级自动驾驶落地，换电补能将进化为无感补能。同日，宁德时代首发30#巧克力电池100度电版本，可实现超…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "自动驾驶"
-    ],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T13:53:22Z",
-    "primary_url": "https://www.cls.cn/detail/2545884",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "财联社·电报",
-        "level": "L2",
-        "title": "华为乾崑、宁德时代巧克力换电推出智能补能解决方案",
-        "url": "https://www.cls.cn/detail/2545884",
-        "published": "2026-11-26T13:53:22Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_b560e79bf0",
-    "title_zh": "华为乾崑携手宁德时代巧克力换电推进“无感补能”，30#巧克力电池同步发布",
-    "event_summary": "11月26日，在2026华为乾崑生态大会上，华为乾崑与宁德时代巧克力换电公布合作成果：推出智能补能解决方案，双方将打通高阶智驾与换电生态，依托云端AI调度，让换电从“人找站、人等电”升级为主动补能服务，车辆在途即可预判并规划补能点，实现“一键到站、即换即走”；随着L3/L4级自动驾驶落地，换电补能将进化为无感补能。同日，宁德时代首发30#巧克力电池100度电版本，可实现超过700km续航、3秒级零百加速，兼容99秒换电与峰值6C超充，明…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "自动驾驶"
-    ],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T13:13:08Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4086608503224961",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "华为乾崑携手宁德时代巧克力换电推进“无感补能”，30#巧克力电池同步发布",
-        "url": "https://www.36kr.com/newsflashes/4086608503224961",
-        "published": "2026-11-26T13:13:08Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_df757b3ca1",
-    "title_zh": "下载：更好的仿生手和 AI 的天然气繁荣",
-    "event_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T13:10:00Z",
-    "primary_url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "MIT Technology Review",
-        "level": "L2",
-        "title": "下载：更好的仿生手和 AI 的天然气繁荣",
-        "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-        "published": "2026-11-26T13:10:00Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_fa54cf300b",
-    "title_zh": "欧洲央行会议纪要：除非通胀前景显著改善，否则仍需加息",
-    "event_summary": "欧洲央行10月会议纪要显示，不确定性依然高企，能源冲击对通胀的全面影响尚未显现。大量委员本可支持在10月会议上加息。除非通胀前景显著改善，否则仍需加息，唯一的问题是时机。（第一财经）",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "通胀"
-    ],
-    "first_seen_at": "2026-11-26T14:40:06Z",
-    "hot_seen_at": null,
-    "published": "2026-11-26T12:58:52Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4086586539555201",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "欧洲央行会议纪要：除非通胀前景显著改善，否则仍需加息",
-        "url": "https://www.36kr.com/newsflashes/4086586539555201",
-        "published": "2026-11-26T12:58:52Z"
       }
     ],
     "needs_translation": false

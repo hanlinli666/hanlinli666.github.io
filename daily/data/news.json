@@ -1,5 +1,549 @@
 [
   {
+    "title": "缓存命中率 99.96%，小文件数量减少 99.92%：启智机器人 JuiceFS 生产实践",
+    "link": "https://juejin.cn/post/7712409453093568554",
+    "published": "2026-11-29T13:14:59Z",
+    "source": "掘金热榜",
+    "summary": "启智机器人为具身智能研发团队提供覆盖数据采集、处理、训练、仿真到部署的数据与开发平台。“大衍”具身智能数据平台连接机器人端与云端，支撑具身智能研发。 随着机器人研发规模扩大，图像、视频、点云、轨迹和模型 Checkpoint 等数据持续增长。原有对象存储可以满足数据落盘需求，但后续处理和训练依赖目录遍历、文件打开和随机读取；视频拆帧产生大量小文件，Kubernetes…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7712409453093568554",
+    "day": "2026-11-29",
+    "matched": [
+      "机器人"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "我给 LLM Agent 做红队，发现“提示词加固”反而让攻击成功率翻倍",
+    "link": "https://juejin.cn/post/7713002886971670566",
+    "published": "2026-11-29T13:14:59Z",
+    "source": "掘金热榜",
+    "summary": "一句话：在结构型提示注入面前，加一句“不要听邮件里的指令”，可能不是防御，而是助攻。 安全声明 本文是防御研究，不是攻击教程。所有实验都在本地模拟环境（假邮箱、假收件人、假 canary）中完成，没有针对任何真实系统、真实用户或第三方服务。 文中出现的 payload 仅用于说明攻击面；请勿用于你未拥有或未获书面授权的系统。 我给一个邮件助理 Agent…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7713002886971670566",
+    "day": "2026-11-29",
+    "matched": [
+      "提示词"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "给娃做个 AI 陪写作业助手：LangChain4j 入门（九）：AI 分得清老大和老二（多用户隔离与 token 认证）",
+    "link": "https://juejin.cn/post/7712366780576186418",
+    "published": "2026-11-29T13:14:59Z",
+    "source": "掘金热榜",
+    "summary": "系列第 5 篇 ｜ 对应 git tag： v0.5 ｜ 前置： v0.4 读完这一篇，两个娃各自的聊天互不掺和；更重要的是，你搞懂了记忆隔离的真相：它就是一个 key 的命名空间。 本文源码： github.com/tongli99/zi… ，对应 tag v0.5 ——clone 后 git checkout v0.5 ，或直接浏览 v0.5 快照 。 v0.4…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7712366780576186418",
+    "day": "2026-11-29",
+    "matched": [
+      "/\\bAI\\b/"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "大模型降本的三条开源路线：任务路由、指令优化与消耗量控制",
+    "link": "https://juejin.cn/post/7712312106733371411",
+    "published": "2026-11-29T13:14:59Z",
+    "source": "掘金热榜",
+    "summary": "涂阿燃 · 前端与智能体工程师 · 技术作者 · 2aran.com → 先给结论：大模型成本优化的开源方案已经收敛成三条成熟路线——请求级任务路由、离线提示词优化、单次调用内的消耗量控制。三条路线作用于账单的不同环节，可以叠加，投入顺序比选哪个工具更重要。 RouteLLM 的机制值得展开。它训练轻量分类器预测「这个请求是否需要强模型」，训练数据来自三层：Chatbot Arena 约 8…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7712312106733371411",
+    "day": "2026-11-29",
+    "matched": [
+      "大模型"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "技术总结|OpenSpec 实战：如何先写规格，再让 AI 写代码",
+    "link": "https://juejin.cn/post/7713045905700995123",
+    "published": "2026-11-29T13:14:59Z",
+    "source": "掘金热榜",
+    "summary": "",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7713045905700995123",
+    "day": "2026-11-29",
+    "matched": [
+      "/\\bAI\\b/"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "让 AI Agent 直接读飞书群聊帮我干活：一次真实的落地页项目复盘",
+    "link": "https://juejin.cn/post/7712807993284280355",
+    "published": "2026-11-29T13:14:59Z",
+    "source": "掘金热榜",
+    "summary": "",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7712807993284280355",
+    "day": "2026-11-29",
+    "matched": [
+      "AI + Agent"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "智能体走出聊天框：互联互通的两条路与可核验边界",
+    "link": "https://juejin.cn/post/7713184448233242664",
+    "published": "2026-11-29T13:14:59Z",
+    "source": "掘金热榜",
+    "summary": "",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7713184448233242664",
+    "day": "2026-11-29",
+    "matched": [
+      "智能体"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？",
+    "link": "https://www.zhihu.com/question/2109712117280593652",
+    "published": "2026-11-29T13:14:59Z",
+    "source": "知乎热榜",
+    "summary": "[图片]",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "zhihu-hot",
+    "id": "https://zhihu.com/question/2109712117280593652",
+    "day": "2026-11-29",
+    "matched": [
+      "Claude"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "怎么看 OpenCode 预测未来半年大多开源模型将收紧商业许可，只有 DeepSeek 会长期开放？",
+    "link": "https://www.zhihu.com/question/2109702035419484364",
+    "published": "2026-11-29T13:14:59Z",
+    "source": "知乎热榜",
+    "summary": "[图片]",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "zhihu-hot",
+    "id": "https://zhihu.com/question/2109702035419484364",
+    "day": "2026-11-29",
+    "matched": [
+      "DeepSeek"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "深蓝汽车邓承浩谈乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
+    "link": "https://www.ithome.com/1/034/213.htm",
+    "published": "2026-11-29T12:43:21Z",
+    "source": "IT之家",
+    "summary": "IT之家 11 月 29 日消息，在 11 月 26 日晚的 2026 华为乾崑生态大会上， 华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统 。 IT之家注意到，深蓝汽车董事长邓承浩在 27 日发布视频，就乾崑和星驰的区别、AI 激光版老车主后续安排等问题进行了解答。 邓承浩表示，乾崑是面向自动驾驶的解决方案，星驰则是专注辅助驾驶的解决方案， 两者定位略有不同，但资源共享、流程质量同标 。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/034/213.htm",
+    "day": "2026-11-29",
+    "matched": [
+      "/\\bAI\\b/"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
+    "link": "https://www.ithome.com/1/034/205.htm",
+    "published": "2026-11-29T11:31:19Z",
+    "source": "IT之家",
+    "summary": "IT之家 11 月 29 日消息，GitHub 开发者 mihonder 近日发布 AutoCAD-CS 项目， 让《反恐精英 1.6》游戏成功在 AutoCAD 内运行 。 IT之家注意到，该项目使用矢量图形重现了 CS 系列游戏标志性的 Dust 2 地图，支持 5v5 机器人对战，具备基本的射击游戏机制。玩家可以在游戏中调整机器人难度、购买和丢弃武器，以及在比赛过程中拾取武器。 同时，该项目于 11 月 26 日发布…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/034/205.htm",
+    "day": "2026-11-29",
+    "matched": [
+      "机器人"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛",
+    "link": "https://www.ithome.com/1/034/200.htm",
+    "published": "2026-11-29T11:10:21Z",
+    "source": "IT之家",
+    "summary": "IT之家 11 月 29 日消息，据新浪科技今天报道，2026 高百接力赛总决赛在上海开跑 ，赛事首次引入人形机器人担任领跑员 。荣耀人形机器人“闪电”在决胜组带领全国 80 余所高校千余名学子完成竞速；通用机器人元气仔也在现场与选手互动，并参与颁奖环节。 IT之家了解到，荣耀“闪电”机器人身高 169cm，有效腿长 0.95 米，搭载荣耀自研一体化关节模组，峰值扭矩可达 400 牛米，并配备了自研液冷散热系统。在 8 月 22…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/034/200.htm",
+    "day": "2026-11-29",
+    "matched": [
+      "机器人"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
+    "link": "https://www.ithome.com/1/034/198.htm",
+    "published": "2026-11-29T10:57:42Z",
+    "source": "IT之家",
+    "summary": "IT之家 11 月 29 日消息，蚂蚁百灵升级并开源 Ming-Image-0.2-Design（6B）模型 ，新版提升了复杂构图、光照表现和文字渲染能力，可用于生成电商主图、界面设计稿和空间效果图。 据介绍，上一代图层分解模型 Ming-Image-0.1-Design-Layer（6B）已能将设计图拆成透明图层，本轮升级进一步细化到角色部件，为后续编辑和动效制作提供素材。 Artificial Analysis 的文生图榜单…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/034/198.htm",
+    "day": "2026-11-29",
+    "matched": [
+      "模型 + 开源"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "【电报解读】苏州光通信产业基地二期启动，计划总投资150亿元，分析师看好光互联是AI算力基础设施里增长弹性最突出的核心赛道，这家公司积极推动1.6T、3.2T等更...",
+    "link": "https://www.cls.cn/detail/2547428",
+    "published": "2026-11-29T10:55:49Z",
+    "source": "财联社·电报",
+    "summary": "本周《电报解读》追踪主线：AI硬件，算力（基建、租赁、国产芯片）与上游材料/PCB构成主体，机器人与具身智能为延伸，数据要素为应用侧补充。其中11月20日18:19《电报解读》追踪机构动态并覆盖“凡拓数创”，5日最高涨42.51%。 注：本产品为内容资讯产品，并非投资建议。以上内容仅为资讯价值展示非对相关公司的推荐建议，非未来走势预测。投资有风险，入市需谨慎。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2547428",
+    "day": "2026-11-29",
+    "matched": [
+      "AI + 算力"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "合肥优艾智合机器人股份有限公司通过港交所上市聆讯",
+    "link": "https://www.cls.cn/detail/2547479",
+    "published": "2026-11-29T10:36:33Z",
+    "source": "财联社·电报",
+    "summary": "【合肥优艾智合机器人股份有限公司通过港交所上市聆讯】财联社11月29日电，利弗莫尔证券显示，合肥优艾智合机器人股份有限公司更新聆讯后资料集，意味着该公司港交所IPO通过聆讯。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2547479",
+    "day": "2026-11-29",
+    "matched": [
+      "机器人"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单",
+    "link": "https://www.ithome.com/1/034/195.htm",
+    "published": "2026-11-29T10:21:25Z",
+    "source": "IT之家",
+    "summary": "IT之家 11 月 29 日消息，据科技媒体 Wccftech 今天报道，随着台积电因芯片订单激增不堪重负，三星正成为亚马逊和谷歌下一代 ARM 服务器 CPU 的潜在供应商。 据报道，三星、谷歌都在为自家服务器定制处理器寻求供应链多元化。三星希望凭借自家的 2nm 工艺，争取 Graviton 6 和 Axion 3 两款芯片的代工订单。这两款处理器预计将在 2027 年下半年推出，三星正在加快 2nm…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/034/195.htm",
+    "day": "2026-11-29",
+    "matched": [
+      "台积电"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg",
+    "link": "https://www.ithome.com/1/034/177.htm",
+    "published": "2026-11-29T09:54:18Z",
+    "source": "IT之家",
+    "summary": "IT之家 11 月 29 日消息，11 月 27 日，2026 广州国际汽车展览会开幕。长安汽车现场展出自研 金钟罩固态电池 ，以及搭载该电池的智能机器人。 据介绍，在技术体系上， 金钟罩固态电池搭载自研高克容材料体系 ，采用共晶外延三元正极、石榴颗粒硅负极，匹配快传输、不可燃固态电解质，并依托高压实一体化复合电极设计构建高稳定、低副反应界面，搭建起完整的固态电池核心技术底座。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/034/177.htm",
+    "day": "2026-11-29",
+    "matched": [
+      "机器人"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "MiniMax 披露内部模型逆向评估结果：用 Rust 重写复杂闭源软件主要功能",
+    "link": "https://www.ithome.com/1/034/158.htm",
+    "published": "2026-11-29T08:47:22Z",
+    "source": "IT之家",
+    "summary": "IT之家 11 月 29 日消息，MiniMax 昨日在公众号平台发文称，公司近期对内部最智能的模型进行逆向工程能力评估，发现它已具备规模化逆向工程的实力。不仅能自主编排多个智能体，对复杂闭源软件进行端到端的功能复刻（其工程规模与自动化程度远超单点人工分析）。面对代码混淆、虚拟化保护（IT之家注：VMP）等深度防护手段，它的分析能力也已超越人类专家水平。 在测试中，MiniMax…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/034/158.htm",
+    "day": "2026-11-29",
+    "matched": [
+      "智能体"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
+    "link": "https://www.ithome.com/1/034/152.htm",
+    "published": "2026-11-29T08:19:49Z",
+    "source": "IT之家",
+    "summary": "IT之家 11 月 29 日消息，据共同社报道，日本政府日前敲定了《人工智能法》修正案的概要。 修正案的核心内容是对开发和运营高性能 AI 的企业， 强制要求采取安全保障措施并报告重大事故，对不遵守者新设处罚规则 ，此举旨在应对 AI 出现偏离预期的失控等威胁。 IT之家获悉， 处罚对象将是在日本国内拥有一定数量用户、提供可能引发重大事故的高性能 AI 服务的企业 。AI 使用者并不在处罚范围内，详细标准待后续敲定。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/034/152.htm",
+    "day": "2026-11-29",
+    "matched": [
+      "人工智能"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
+    "link": "https://www.ithome.com/1/034/150.htm",
+    "published": "2026-11-29T08:09:35Z",
+    "source": "IT之家",
+    "summary": "IT之家 11 月 29 日消息，11 月 28 日，上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，AI 驱动的自主物理实验室正式官宣启动。 据官方介绍，该实验室将以重大基础物理问题为导向，通过人工智能持续提升大科学实验设计、运行、数据分析和未知信号识别能力，牵引可信、可解释、可迁移的人工智能方法创新， 实现物理规律与人工智能的深度融合 ，发展 AI 驱动的自主科学发现新范式。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/034/150.htm",
+    "day": "2026-11-29",
+    "matched": [
+      "人工智能"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "字节三个男人，盘出两张豆包脸",
+    "link": "https://www.tmtpost.com/8221798.html",
+    "published": "2026-11-29T08:08:43Z",
+    "source": "钛媒体",
+    "summary": "文 | 木禾商业财经，作者 I 龚正，编辑 I 杨晶 字节的豆包，作为一个整体，在中国数亿用户中的画像，是有点儿割裂的。 它是很多小学生的挚友。嘴巴灵，但有时也笨，画不好13个鸡蛋。它另一面又在拼命转型成熟和稳重，钻进工厂的生产流程里，算能耗、盯良品率。 它背靠字节这个流量巨无霸，家底很厚，但又被腾讯WorkBuddy压它一头，不能像家里另外两个兄弟——抖音和红果，在单一赛道做到全盘通吃。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "tmtpost",
+    "id": "https://tmtpost.com/8221798.html",
+    "day": "2026-11-29",
+    "matched": [
+      "豆包"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "具身智能的终局玩家，可能不是机器人公司",
+    "link": "https://www.tmtpost.com/8221832.html",
+    "published": "2026-11-29T08:08:39Z",
+    "source": "钛媒体",
+    "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "tmtpost",
+    "id": "https://tmtpost.com/8221832.html",
+    "day": "2026-11-29",
+    "matched": [
+      "大模型"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "腾讯AI赛马：WorkBuddy已立",
+    "link": "https://www.qbitai.com/2026/11/513721.html",
+    "published": "2026-11-29T06:48:54Z",
+    "source": "量子位",
+    "summary": "在这一轮AI产品赛马上，无论腾讯内外， WorkBuddy无疑已经杀出重围，站稳了脚跟 。 毕竟，「wb」这个词以前还是微博的缩写，现在已经变成了WorkBuddy…… 11月18日，腾讯总裁刘炽平在三季度业绩会上披露，WorkBuddy最近7天的毛收入按年化折算超过5亿美元，是上线七年的腾讯会议的两倍以上。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "qbitai",
+    "id": "https://qbitai.com/2026/11/513721.html",
+    "day": "2026-11-29",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "link": "https://www.qbitai.com/2026/11/513695.html",
+    "published": "2026-11-29T06:37:47Z",
+    "source": "量子位",
+    "summary": "一封疯传的百亿对冲基金内部信，直接把当下的万亿科技巨头挨个点名判了“死缓”。 英伟达、苹果、微软、SpaceX与特斯拉……这些如日中天的“AI赢家”，长期来看都风光不了太久。 唯独 Anthropic ，将在2027年底突破1万亿美元年化收入，登顶全球市值第一。 抛出这番暴论的，是前OpenAI研究员、“AI股神” Leopold Aschenbrenner 。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "qbitai",
+    "id": "https://qbitai.com/2026/11/513695.html",
+    "day": "2026-11-29",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
+    "link": "https://www.36kr.com/newsflashes/4090269009394050",
+    "published": "2026-11-29T05:57:18Z",
+    "source": "36氪·快讯",
+    "summary": "据国家能源局消息，11月26日，“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立。国家能源局局长王宏志向智库工作组组长单位中国人民大学、“人工智能+能源”工作组组长单位清华大学授牌。为顺应全球能源治理体系和技术变革趋势，回应成员国务实合作诉求，“一带一路”能源合作伙伴关系秘书处发起成立智库和“人工智能+能源”工作组，旨在通过加强智库交流和“人工智能+能源”技术联合研究，助力成员国提升能源治理能力，促进能源技术创…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "36kr-flash",
+    "id": "https://36kr.com/newsflashes/4090269009394050",
+    "day": "2026-11-29",
+    "matched": [
+      "人工智能"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
+    "link": "https://www.36kr.com/newsflashes/4090263149738624",
+    "published": "2026-11-29T05:08:06Z",
+    "source": "36氪·快讯",
+    "summary": "OpenAI 当地时间11月27日在苹果今年7月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。81页的答辩及反诉文件已提交至美国加州北区联邦地区法院圣何塞分院。 OpenAI Group PBC、硬件公司io…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "36kr-flash",
+    "id": "https://36kr.com/newsflashes/4090263149738624",
+    "day": "2026-11-29",
+    "matched": [
+      "OpenAI"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "机器人也有“三折叠”了！明年量产进家庭",
+    "link": "https://www.qbitai.com/2026/11/513654.html",
+    "published": "2026-11-29T04:53:48Z",
+    "source": "量子位",
+    "summary": "在中国国际高新技术成果交易会（高交会）现场，具身智能企业依然在卖力地展示最新绝活。 百家争鸣中，有一家专注于家庭具身机器人的公司格外引人注目，它就是成立于2025年8月的 诺因智能 。 整理桌面、归置鞋履、给绿植浇水……这家公司的展区内，竟然有25台家庭机器人同时自主干活，分工明确，全程无人类遥操。 好家伙，虽然多机协作已经不新鲜了，但像这样的大场面谁见过啊。。。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "qbitai",
+    "id": "https://qbitai.com/2026/11/513654.html",
+    "day": "2026-11-29",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+    "link": "https://www.qbitai.com/2026/11/513642.html",
+    "published": "2026-11-29T04:23:23Z",
+    "source": "量子位",
+    "summary": "TriPlay-RL团队 投稿 量子位|公众号QbitAI 98.2% 的攻击成功率，能说明一个红队模型足够强吗？ 在某组消融实验中，面对 Nemotron-Nano-8B ，一个红队模型的攻击成功率达到了98.2%，几乎次次得手；但把目标换成 Llama-3.1-8B-Instruct ，这个数字只剩下 0.2% 。 与此同时，它的输出多样性得分只有 0.004 ，只反复生成固定的攻击模板。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "qbitai",
+    "id": "https://qbitai.com/2026/11/513642.html",
+    "day": "2026-11-29",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+    "link": "https://www.qbitai.com/2026/11/513627.html",
+    "published": "2026-11-29T04:20:03Z",
+    "source": "量子位",
+    "summary": "一水 发自 凹非寺 量子位|公众号QbitAI 匿名审稿这事儿，今后怕是要被Claude给搅黄了。。。 15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名 。 研究人员做的，仅仅是把审稿意见丢给Claude，再问一句「这是谁写的」? 没联网，没给候选人名单，甚至连一篇可供比对的历史文章都没给。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "qbitai",
+    "id": "https://qbitai.com/2026/11/513627.html",
+    "day": "2026-11-29",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "全球半导体TOP10，Q3纷争开始",
+    "link": "https://www.tmtpost.com/8221756.html",
+    "published": "2026-11-29T04:10:29Z",
+    "source": "钛媒体",
+    "summary": "这是一个魔幻的时代，而今年的Q3，更是魔幻中的魔幻。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "tmtpost",
+    "id": "https://tmtpost.com/8221756.html",
+    "day": "2026-11-29",
+    "matched": [
+      "半导体"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
+    "link": "https://www.tmtpost.com/8221633.html",
+    "published": "2026-11-29T04:09:29Z",
+    "source": "钛媒体",
+    "summary": "穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "tmtpost",
+    "id": "https://tmtpost.com/8221633.html",
+    "day": "2026-11-29",
+    "matched": [
+      "算力"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
+    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "link": "https://www.qbitai.com/2026/11/513611.html",
+    "published": "2026-11-29T03:30:12Z",
+    "source": "量子位",
+    "summary": "Claude蓄意破坏AI研究？A社回应了。 这两天，海外开发者社区炸了锅，多方指控直指Anthropic—— 只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。 并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。 面对愈演愈烈的声讨，Anthropic官方开始紧急公关，表示绝对不是故意为之：…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "qbitai",
+    "id": "https://qbitai.com/2026/11/513611.html",
+    "day": "2026-11-29",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-11-29T13:14:59Z"
+  },
+  {
     "title": "一句“你好” 0.000528元",
     "link": "https://www.baidu.com/s?wd=%E4%B8%80%E5%8F%A5%E2%80%9C%E4%BD%A0%E5%A5%BD%E2%80%9D+0.000528%E5%85%83",
     "published": "2026-11-29T02:59:45Z",
@@ -9654,549 +10198,5 @@
       "OpenAI"
     ],
     "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "音乐流媒体平台 Tidal 新规：下月起全面“封杀” AI 生成音乐",
-    "link": "https://www.ithome.com/1/031/904.htm",
-    "published": "2026-11-24T22:41:34Z",
-    "source": "IT之家",
-    "summary": "IT之家 11 月 25 日消息，音乐流媒体平台 Tidal 昨日宣布，为遏制平台内投稿音乐数量激增现象， 未来将开始封禁 、 下架纯 AI 生成歌曲 。该平台表示，过去 90 天内，上传至平台的歌曲中有 43% 以上是由 AI 生成。 IT之家了解到，Tidal 将从 12 月 9 日起下架完全由 AI 生成的音乐。到今年年底，预计将有超 2900 万首歌曲从平台删除。新规实施后，Tidal 每天预计将拒收 8-8.5 万首歌曲。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/031/904.htm",
-    "day": "2026-11-25",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-    "published": "2026-11-24T22:27:52Z",
-    "source": "TechCrunch AI",
-    "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "techcrunch-ai",
-    "id": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy",
-    "day": "2026-11-25",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-    "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-    "published": "2026-11-24T21:48:27Z",
-    "source": "TechCrunch AI",
-    "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "techcrunch-ai",
-    "id": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy",
-    "day": "2026-11-25",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "Even the best AI agents struggle with everyday life",
-    "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-    "published": "2026-11-24T21:33:29Z",
-    "source": "TechCrunch AI",
-    "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "techcrunch-ai",
-    "id": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life",
-    "day": "2026-11-25",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-    "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-    "published": "2026-11-24T21:32:38Z",
-    "source": "TechCrunch AI",
-    "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "techcrunch-ai",
-    "id": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse",
-    "day": "2026-11-25",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-    "link": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-    "published": "2026-11-24T21:19:52Z",
-    "source": "TechCrunch AI",
-    "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "techcrunch-ai",
-    "id": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself",
-    "day": "2026-11-25",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "What's going on with the Riemann hypothesis?",
-    "link": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-    "published": "2026-11-24T20:34:53Z",
-    "source": "Ars Technica",
-    "summary": "A new AI-assisted proof seems to be solid, but we're not sure what it tells us.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ars-technica",
-    "id": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis",
-    "day": "2026-11-25",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-    "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-    "published": "2026-11-24T20:02:03Z",
-    "source": "The Verge AI",
-    "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "verge-ai",
-    "id": "https://theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-    "day": "2026-11-25",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-    "link": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-    "published": "2026-11-24T19:30:00Z",
-    "source": "MIT News AI",
-    "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "mit-news-ai",
-    "id": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-    "day": "2026-11-25",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-    "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-    "published": "2026-11-24T18:30:42Z",
-    "source": "TechCrunch AI",
-    "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "techcrunch-ai",
-    "id": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups",
-    "day": "2026-11-25",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "Amazon’s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
-    "link": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-    "published": "2026-11-24T15:51:07Z",
-    "source": "TechCrunch AI",
-    "summary": "Amazon’s decision to acquire Decart for a reported $7.5 billion is part of its efforts to improve the efficiency of its Trainium chips.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "techcrunch-ai",
-    "id": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race",
-    "day": "2026-11-24",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "Raising the stakes for enterprise networks with AI modernization",
-    "link": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "published": "2026-11-24T15:15:16Z",
-    "source": "MIT Technology Review",
-    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load.…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "mittr",
-    "id": "https://technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
-    "day": "2026-11-24",
-    "matched": [
-      "AI + Agent"
-    ],
-    "first_seen": "2026-11-25T00:35:28Z"
-  },
-  {
-    "title": "美股AMD跌逾9% 美光跌近9%",
-    "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1AMD%E8%B7%8C%E9%80%BE9%25+%E7%BE%8E%E5%85%89%E8%B7%8C%E8%BF%919%25",
-    "published": "2026-11-24T15:11:38Z",
-    "source": "百度热搜",
-    "summary": "11月24日，美股半导体板块大幅下跌。费城半导体指数跌6.17%报8996.18点。个股方面，AMD跌9.55%，美光科技跌8.75%。",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "baidu-top",
-    "id": "https://baidu.com/s?wd=%E7%BE%8E%E8%82%A1AMD%E8%B7%8C%E9%80%BE9%25+%E7%BE%8E%E5%85%89%E8%B7%8C%E8%BF%919%25",
-    "day": "2026-11-24",
-    "matched": [
-      "半导体"
-    ],
-    "first_seen": "2026-11-24T15:11:38Z"
-  },
-  {
-    "title": "东方算芯探索算力芯片技术路径",
-    "link": "https://www.toutiao.com/trending/7711721232157573670/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227711721232157573670%22%2C%22hot_board_impr_id%22%3A%222026112423110244920842A9B7B701116A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%9C%E6%96%B9%E7%AE%97%E8%8A%AF%E6%8E%A2%E7%B4%A2%E7%AE%97%E5%8A%9B%E8%8A%AF%E7%89%87%E6%8A%80%E6%9C%AF%E8%B7%AF%E5%BE%84%22%7D&rank=&style_id=40132&topic_id=7711721232157573670",
-    "published": "2026-11-24T15:11:38Z",
-    "source": "今日头条热榜",
-    "summary": "",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "toutiao-hot",
-    "id": "https://toutiao.com/trending/7711721232157573670?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227711721232157573670%22%2C%22hot_board_impr_id%22%3A%222026112423110244920842A9B7B701116A%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%9C%E6%96%B9%E7%AE%97%E8%8A%AF%E6%8E%A2%E7%B4%A2%E7%AE%97%E5%8A%9B%E8%8A%AF%E7%89%87%E6%8A%80%E6%9C%AF%E8%B7%AF%E5%BE%84%22%7D&rank=&style_id=40132&topic_id=7711721232157573670",
-    "day": "2026-11-24",
-    "matched": [
-      "算力"
-    ],
-    "first_seen": "2026-11-24T15:11:38Z"
-  },
-  {
-    "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-    "link": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
-    "published": "2026-11-24T14:56:50Z",
-    "source": "Ars Technica",
-    "summary": "Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ars-technica",
-    "id": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back",
-    "day": "2026-11-24",
-    "matched": [
-      "NVIDIA"
-    ],
-    "first_seen": "2026-11-24T15:11:38Z"
-  },
-  {
-    "title": "外交部回应“黄仁勋重回英伟达”",
-    "link": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94%E2%80%9C%E9%BB%84%E4%BB%81%E5%8B%8B%E9%87%8D%E5%9B%9E%E8%8B%B1%E4%BC%9F%E8%BE%BE%E2%80%9D",
-    "published": "2026-11-24T14:46:38Z",
-    "source": "百度热搜",
-    "summary": "11月24日，外交部发言人郭嘉昆主持例行记者会。针对有关黄仁勋恢复英伟达首席执行官身份的提问，郭嘉昆表示，我们对此不作评论。",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "baidu-top",
-    "id": "https://baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94%E2%80%9C%E9%BB%84%E4%BB%81%E5%8B%8B%E9%87%8D%E5%9B%9E%E8%8B%B1%E4%BC%9F%E8%BE%BE%E2%80%9D",
-    "day": "2026-11-24",
-    "matched": [
-      "英伟达"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "特朗普致电黄仁勋：答应我一件事",
-    "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%87%B4%E7%94%B5%E9%BB%84%E4%BB%81%E5%8B%8B%EF%BC%9A%E7%AD%94%E5%BA%94%E6%88%91%E4%B8%80%E4%BB%B6%E4%BA%8B",
-    "published": "2026-11-24T14:46:38Z",
-    "source": "百度热搜",
-    "summary": "当地时间11月23日，英伟达宣布恢复黄仁勋总裁及首席执行官职务。此前11月12日，黄仁勋辞去上述职务。特朗普透露，22日晚他致电黄仁勋，要求其答应一件事：努力工作。黄仁勋回应会比以往更努力。",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "baidu-top",
-    "id": "https://baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%87%B4%E7%94%B5%E9%BB%84%E4%BB%81%E5%8B%8B%EF%BC%9A%E7%AD%94%E5%BA%94%E6%88%91%E4%B8%80%E4%BB%B6%E4%BA%8B",
-    "day": "2026-11-24",
-    "matched": [
-      "英伟达"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "“民主党向黄仁勋和英伟达宣战”",
-    "link": "https://www.baidu.com/s?wd=%E2%80%9C%E6%B0%91%E4%B8%BB%E5%85%9A%E5%90%91%E9%BB%84%E4%BB%81%E5%8B%8B%E5%92%8C%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%AE%A3%E6%88%98%E2%80%9D",
-    "published": "2026-11-24T14:46:38Z",
-    "source": "百度热搜",
-    "summary": "此前被迫辞职的英伟达CEO黄仁勋，已经在特朗普、股票市场等多方力量的推动下，于北京时间11月23日晚间复职。特朗普在美国国会的民主党政治对手已经开始扬言，他们不会对此事善罢甘休，将在明年1月重新拿回国会控制权后，对黄仁勋、英伟达乃至特朗普展开一系列调查。",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "baidu-top",
-    "id": "https://baidu.com/s?wd=%E2%80%9C%E6%B0%91%E4%B8%BB%E5%85%9A%E5%90%91%E9%BB%84%E4%BB%81%E5%8B%8B%E5%92%8C%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%AE%A3%E6%88%98%E2%80%9D",
-    "day": "2026-11-24",
-    "matched": [
-      "英伟达"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "系统崩了，一屋子人在等 AI 出方案",
-    "link": "https://juejin.cn/post/7711258065815420964",
-    "published": "2026-11-24T14:46:38Z",
-    "source": "掘金热榜",
-    "summary": "摘要 ：故障会上所有人打开对话框等 AI 给方案，缺的不是模型，是让人自己下判断的素材。这篇拆开 Agent 为什么天然不给你留诊断面，以及 Java 服务里怎么把判断的位置补回来。 Armin Ronacher 听同行讲过一次故障会。系统崩了，一屋子工程师围着桌子，没人说得清故障落在哪一层。所有人都在做同一件事——打开对话框，问 Claude。…",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "juejin-hot",
-    "id": "https://juejin.cn/post/7711258065815420964",
-    "day": "2026-11-24",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "一个人、两个 AI，我做出了一张可以点亮的中国美食地图",
-    "link": "https://juejin.cn/post/7711285721428082703",
-    "published": "2026-11-24T14:46:38Z",
-    "source": "掘金热榜",
-    "summary": "从一张中国风味地图，到个人主体小程序的审核与支付门槛——这是「食光味觉」的真实独立开发记录。 如果让你用一种味道介绍家乡，你会选什么？是巷口的一碗热汤，还是旅行途中偶然遇见的小吃？ 我想把这些散落在各地的味道，做成一本能慢慢收藏、慢慢点亮的数字护照。于是，一个人的微信小程序项目——「食光味觉」（China Food Passport）——有了最初的样子。…",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "juejin-hot",
-    "id": "https://juejin.cn/post/7711285721428082703",
-    "day": "2026-11-24",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "前端转 Java 全栈：用 AI 两天交付一个能跑的 Demo，踩坑全记录",
-    "link": "https://juejin.cn/post/7711260888724291620",
-    "published": "2026-11-24T14:46:38Z",
-    "source": "掘金热榜",
-    "summary": "老板丢来一句话：\"下周我要看到一个能跑的东西。\"你写前端出身，Java 只听说过，Spring 源码碰都没碰过，怎么办？ 我同事完整走过两次这个转型。结论先说： 别学完 Java 再动手 ，用 AI 先跑通最小闭环，再慢慢补边界。这篇文章把选型、代码、踩坑全讲透，都是一线实操经验，适合想转全栈的前端同学收藏备用。 前端转后端最大的误会，是以为自己\"不会写 Java\"。其实…",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "juejin-hot",
-    "id": "https://juejin.cn/post/7711260888724291620",
-    "day": "2026-11-24",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "AI 帮我写了大半年的代码，我却越来越不会写代码了",
-    "link": "https://juejin.cn/post/7711645731820011535",
-    "published": "2026-11-24T14:46:38Z",
-    "source": "掘金热榜",
-    "summary": "今天工作的时候，突然想自己写点代码，写着写着发现，很多以前随手就能写出来的东西，现在居然有些生疏了。仔细复盘了一下，最近大半年，我在工作中基本没有亲手写过一行代码，甚至连 Git 提交都是 AI 做的。自己动手最多的事情，也就是启动一下 VB，然后去 Gerrit 上 Review 代码。 我现在使用 AI 开发的流程已经比较成熟了，自己梳理需求、编写提示词、明确修改范围和边界，让 AI…",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "juejin-hot",
-    "id": "https://juejin.cn/post/7711645731820011535",
-    "day": "2026-11-24",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "CLAUDE.md、AGENTS.md、Skill 冲突时听谁的：Claude Code 与 Codex 指令优先级实测",
-    "link": "https://juejin.cn/post/7710893312785563691",
-    "published": "2026-11-24T14:46:38Z",
-    "source": "掘金热榜",
-    "summary": "一个仓库里的指令来源现在常有五六种：CLAUDE.md、AGENTS.md、个人用的 CLAUDE.local.md、子目录里的同名文件、 .claude/rules/ ，再加上按需加载的 skill。它们说法不一致时 agent 听谁的，两家文档的回答不一样。 Codex 文档定义了一条合并顺序；Claude Code 文档写的是所有文件拼进上下文、互不覆盖，并明说 \"if two…",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "juejin-hot",
-    "id": "https://juejin.cn/post/7710893312785563691",
-    "day": "2026-11-24",
-    "matched": [
-      "Claude"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "黄仁勋回归后，英伟达消费级显卡路线会发生哪些变化？这对普通装机玩家显卡选择、价格和升级节奏意味着什么？",
-    "link": "https://www.zhihu.com/question/2108333024727103191",
-    "published": "2026-11-24T14:46:38Z",
-    "source": "知乎热榜",
-    "summary": "",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "zhihu-hot",
-    "id": "https://zhihu.com/question/2108333024727103191",
-    "day": "2026-11-24",
-    "matched": [
-      "英伟达"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "华为折叠机外屏伴随式 AI 新交互将至，Mate X8 升级 HarmonyOS 7.0.0.135 可用",
-    "link": "https://www.ithome.com/1/031/886.htm",
-    "published": "2026-11-24T14:38:29Z",
-    "source": "IT之家",
-    "summary": "IT之家 11 月 24 日消息，华为今日下午正式发布了 Mate X8 大折旗舰手机，并带来了小艺伴随式 AI。 华为官方在发布会现场演示的伴随式 AI 是在内屏侧触发的。IT之家从官网了解到，Mate X8 还将带来外屏伴随式 AI 新交互， HarmonyOS 7.0.0.135 及以上版本可用 。 据介绍，小艺伴随式 AI…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/031/886.htm",
-    "day": "2026-11-24",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-11-24T15:11:38Z"
-  },
-  {
-    "title": "美股半导体股跌幅扩大：AMD跌逾9% 美光跌近9%",
-    "link": "https://www.cls.cn/detail/2543392",
-    "published": "2026-11-24T14:37:51Z",
-    "source": "财联社·电报",
-    "summary": "【美股半导体股跌幅扩大：AMD跌逾9%…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "cls-telegraph",
-    "id": "https://cls.cn/detail/2543392",
-    "day": "2026-11-24",
-    "matched": [
-      "半导体"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "财联社11月24日电，费城半导体指数开盘跌4.7%，报9186.33点。",
-    "link": "https://www.cls.cn/detail/2543387",
-    "published": "2026-11-24T14:31:32Z",
-    "source": "财联社·电报",
-    "summary": "财联社11月24日电，费城半导体指数开盘跌4.7%，报9186.33点。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "cls-telegraph",
-    "id": "https://cls.cn/detail/2543387",
-    "day": "2026-11-24",
-    "matched": [
-      "半导体"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "美股科技股集体回调 纳指低开1.5% Anthropic开盘即破发",
-    "link": "https://www.cls.cn/detail/2543384",
-    "published": "2026-11-24T14:30:54Z",
-    "source": "财联社·电报",
-    "summary": "【美股科技股集体回调 纳指低开1.5%…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "cls-telegraph",
-    "id": "https://cls.cn/detail/2543384",
-    "day": "2026-11-24",
-    "matched": [
-      "Anthropic"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "【金牌纪要库】侵入式脑机接口公司Paradromics携手英伟达，引入边缘计算硬件及实时AI处理软件，行业长期成长空间有望进一步打开",
-    "link": "https://www.cls.cn/detail/2542895",
-    "published": "2026-11-24T14:28:02Z",
-    "source": "财联社·电报",
-    "summary": "1、财联社VIP各专栏产品均系内容资讯服务，并非投资建议。栏目内容仅供参考，据此作出任何投资决策自行承担风险责任，与本公司及栏目作者无关； 2、财联社VIP专栏产品所发内容版权归财联社所有，未经书面授权任何商业机构、网站、公司及个人禁止转载或再利用文中信息，违者必究； 3、财联社VIP专栏产品为虚拟内容服务，一经订阅概不退款，请您理解。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "cls-telegraph",
-    "id": "https://cls.cn/detail/2542895",
-    "day": "2026-11-24",
-    "matched": [
-      "英伟达"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "财联社11月24日电，摩根大通预计，原油价格走低以及美联储自2027年第一季度起暂停加息，最终将推动黄金价格在2027年第四季度回升至每盎司4500美元，白银价格则回...",
-    "link": "https://www.cls.cn/detail/2543378",
-    "published": "2026-11-24T14:20:06Z",
-    "source": "财联社·电报",
-    "summary": "财联社11月24日电，摩根大通预计，原油价格走低以及美联储自2027年第一季度起暂停加息，最终将推动黄金价格在2027年第四季度回升至每盎司4500美元，白银价格则回升至50美元中段。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "cls-telegraph",
-    "id": "https://cls.cn/detail/2543378",
-    "day": "2026-11-24",
-    "matched": [
-      "美联储"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "英伟达发布 GeForce 621.40 驱动：优化《战锤 40K：战争黎明 4》等多款游戏",
-    "link": "https://www.ithome.com/1/031/881.htm",
-    "published": "2026-11-24T14:15:38Z",
-    "source": "IT之家",
-    "summary": "IT之家 11 月 24 日消息，英伟达近日发布 GeForce Game Ready 621.40 显卡驱动，为《战锤 40000：战争黎明 4》《燕云十六声》《神力科莎拉力》等新作提供优化支持，同时修复了日志文件写入异常、渲染降噪失败及视频播放色彩错误等通用问题。 IT之家附官方公告链接（…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/031/881.htm",
-    "day": "2026-11-24",
-    "matched": [
-      "英伟达"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
-  },
-  {
-    "title": "东擎发布基于英特尔酷睿 Ultra X7 处理器 358H 的整合式物理 AI 开发平台",
-    "link": "https://www.ithome.com/1/031/880.htm",
-    "published": "2026-11-24T14:15:00Z",
-    "source": "IT之家",
-    "summary": "IT之家 11 月 24 日消息，东擎 (ASRock Industrial) 今日宣布携手 Intel（英特尔），推出基于酷睿 Ultra X7 处理器 358H 的整合式物理 AI 开发平台 RBK-100。 RBK-100 是一款 Robotics-in-a-Box 解决方案， 结合东擎 NUC BOX-358H 迷你主机、RGB-D 深度摄像头、6 轴主从式机械手、AiRoboStarter 软件 ，形成开箱即用的开发平台。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/031/880.htm",
-    "day": "2026-11-24",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-11-24T14:46:38Z"
   }
 ]
