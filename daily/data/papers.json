@@ -1,5 +1,216 @@
 [
   {
+    "id": "2612.04357",
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "title_zh": null,
+    "abstract": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task. Specifically, to prevent the agent from earning this reward without reading the screen, GPL first constructs counterfactual state pairs and then trains the agent using the pairs. Each pair keeps the instruction and previous actions the same and contrasts a screenshot and the screen description that the agent writes before acting with a realistic variant. The variant replaces either one sentence of the description with a sentence that describes the previous or next screen, or one interface element in the screenshot with a similar element from another screenshot. We also introduce a new benchmark called CUASense, whose screen sensitivity index measures how much the actions of a CUA change when only the current screenshot is edited. With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B.",
+    "summary_zh": null,
+    "authors": [
+      "Hyunseo Yang",
+      "Byungwoo Jeon",
+      "Jinheon Baek",
+      "Jinwoo Shin"
+    ],
+    "author_count": 4,
+    "published": "2026-12-02T18:59:45Z",
+    "updated": "2026-12-02T18:59:45Z",
+    "day": "2026-12-03",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.CV"
+    ],
+    "primary_category": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.04357",
+    "pdf": "https://arxiv.org/pdf/2612.04357",
+    "comment": "23 pages, 9 figures",
+    "journal_ref": "",
+    "matched": [
+      "computer use agent"
+    ],
+    "score": 17
+  },
+  {
+    "id": "2612.04338",
+    "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+    "title_zh": null,
+    "abstract": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning harness around a frozen policy under three conditions: prompt-alone, prompt-and-tools, and prompt + tools + code. Evolution improves held-out performance in every condition. Across independent runs, the harnesses converge on well-known multi-view procedures and evolved tools echo classical vision, including SIFT matching and optical flow. Starting from a minimal seed harness, our evolved harnesses approach the strongest expert-designed harness on MMSI-Bench (69.3% mean over three runs vs 70.6%) while using more than 12x fewer inference tokens per question. Because it reflects the structure of the problem rather than quirks of a benchmark or model, it transfers zero-shot to five unseen benchmarks and five unseen policies. Project page: [https://spatialdarwin.github.io](https://spatialdarwin.github.io)",
+    "summary_zh": null,
+    "authors": [
+      "Shwetha Ram",
+      "Fabian Caba Heilbron",
+      "Pankaj Nathani"
+    ],
+    "author_count": 3,
+    "published": "2026-12-02T18:55:16Z",
+    "updated": "2026-12-02T18:55:16Z",
+    "day": "2026-12-03",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.04338",
+    "pdf": "https://arxiv.org/pdf/2612.04338",
+    "comment": "",
+    "journal_ref": "",
+    "matched": [
+      "reasoning",
+      "coding agent"
+    ],
+    "score": 15
+  },
+  {
+    "id": "2612.04330",
+    "title": "Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation",
+    "title_zh": null,
+    "abstract": "Robot manipulation requires reasoning about the geometry and articulation of a scene, yet the spatial assumptions behind candidate motions are often implicit. We present StageCraft, a training-free agentic framework that makes these assumptions inspectable by rehearsing motions before robot execution. StageCraft iteratively reconstructs a task-relevant articulated 3D scene from RGB views, estimated depth, object masks, camera calibration, and robot state, and uses it as a resettable sandbox. After a failed rehearsal, the agent inspects the failure and revises the action or scene before replanning. Before sending a trajectory to the robot, StageCraft reviews it against task-specific criteria, verifies that the source observation is current, and checks velocity limits. Observations from guarded execution inform the next scene update. Rehearsal and execution evidence guides the retention and refinement of reusable scene assets, articulated models, and skills for recurring tasks. Using depth estimated from RGB by Depth Anything 3, StageCraft succeeds on 21 of 46 benchmark instances (45.65%) across 34 task families and achieves an instance-averaged native terminal score of 54.02/100. Rehearsal accounts for 61.6% of all recorded control steps. Compared with Agent-as-Policy on shared successes, StageCraft uses 55.7% fewer arm-movement commands and 12.0% fewer native steps on memory tasks. Code is available at https://github.com/yy-yi/StageCraft",
+    "summary_zh": null,
+    "authors": [
+      "Yang Yi",
+      "Heqing Yang",
+      "Haojun Xu",
+      "Linjiang Huang",
+      "Si Liu"
+    ],
+    "author_count": 5,
+    "published": "2026-12-02T18:52:12Z",
+    "updated": "2026-12-02T18:52:12Z",
+    "day": "2026-12-03",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.04330",
+    "pdf": "https://arxiv.org/pdf/2612.04330",
+    "comment": "",
+    "journal_ref": "",
+    "matched": [
+      "reasoning"
+    ],
+    "score": 3
+  },
+  {
+    "id": "2612.04309",
+    "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+    "title_zh": null,
+    "abstract": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bind each malicious prompt to a fixed attack surface. In this paper, we systematically study how the attack surface affects success by delivering the same attack through different surfaces of an agent. We further study whether a chat LLM is vulnerable to such agentic-style multi-surface attacks when provided with a synthetic agentic context payload. Finally, we study what happens when an agent or LLM is attacked through multiple surfaces simultaneously. We evaluate nine common agent attack surfaces across five large language models and four existing benchmarks. Our extensive experiments show that routing the same malicious prompts through a more vulnerable surface can increase the attack success rate (ASR) by up to 100% relative to the baseline surface. We also show that chat LLMs are similarly vulnerable to agentic multi-surface attacks when we use fake agent-like context payloads. We find that attacking multiple surfaces simultaneously can significantly increase the ASR. However, attacking more surfaces does not necessarily yield a higher ASR and can even make an agent more resistant to attacks, as surfaces can interact both positively and negatively. Based on our findings, we propose a novel multi-surface attack (MSA) approach for any agent or chat LLM that can increase the attack success rate by up to 100%. Finally, we release a comprehensive multi-surface attack benchmark constructed by adapting attacks from four existing benchmarks using our methodology.",
+    "summary_zh": null,
+    "authors": [
+      "Md Touhidul Islam",
+      "Khan Thamid Hasan",
+      "Md Shah Imran Shovon",
+      "Alaena Jayden Flores",
+      "Mark Tehranipoor",
+      "Farimah Farahmandi"
+    ],
+    "author_count": 6,
+    "published": "2026-12-02T18:40:59Z",
+    "updated": "2026-12-02T18:40:59Z",
+    "day": "2026-12-03",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.CR",
+    "url": "https://arxiv.org/abs/2612.04309",
+    "pdf": "https://arxiv.org/pdf/2612.04309",
+    "comment": "37 pages, 2 figures",
+    "journal_ref": "",
+    "matched": [],
+    "score": 1
+  },
+  {
+    "id": "2612.04274",
+    "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+    "title_zh": null,
+    "abstract": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff designs keep such requirements in seven preregistered layers with over 8,000 workflows and nine models, scored exactly with no LLM judge. We varied whether subagents see the full request or a brief, whether they return summaries or structured records, and whether the merger rereads the request. No interface effect held up across task sets. Rereading at merge helped Qwen3-8B on the original tasks (+5.6 points, Holm p = 0.028) but not on fresh tasks (+2.4, p = 0.44). Visibility and handoff-form effects varied across three task sets (I^2 = 86% and 87%). Two early effects came from the instrument: empty summaries and an orchestrator that answered instead of delegating. A replication on five new models, including two GPT-6.1 tiers, added equivalence tests. Every interface contrast (visibility, rereading, handoff form) stayed within +/-10 points for the GPT-6.1 tiers, gpt-oss-20b and Gemma-4-12B. Only GLM-4.7-Flash differed, and only where its outputs hit the length limit. A single agent reading the whole request was the cheapest design for every model, never dominated on quality and cost. With GPT-6.1 it cost under a fifth of any parallel design. Builders should start from a single context and test handoff designs on many task sets.",
+    "summary_zh": null,
+    "authors": [
+      "Xiaobo Chen",
+      "Genliang Zhu",
+      "Ziyuan Wang",
+      "Chu Wang"
+    ],
+    "author_count": 4,
+    "published": "2026-12-02T18:13:56Z",
+    "updated": "2026-12-02T18:13:56Z",
+    "day": "2026-12-03",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.MA"
+    ],
+    "primary_category": "cs.AI",
+    "url": "https://arxiv.org/abs/2612.04274",
+    "pdf": "https://arxiv.org/pdf/2612.04274",
+    "comment": "50 pages, 5 figures, 34 tables. Seven preregistered (hash-frozen) layers (v3-v9): two fresh-root replications, a random-effects meta-analysis, and a final replication on five new models, including two GPT-6.1 tiers, with equivalence tests. Exact scoring, no LLM judge",
+    "journal_ref": "",
+    "matched": [
+      "multi-agent"
+    ],
+    "score": 17
+  },
+  {
+    "id": "2612.04258",
+    "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+    "title_zh": null,
+    "abstract": "As AI-assisted development accelerates code churn, log templates and failure modes evolve too quickly for supervised anomaly detectors, which break down on unseen systems. 7B-8B LLM-based detectors transfer better but are too slow and expensive to run on GPUs over high-volume log streams, and existing cross-system methods rely on offline warm-up splits rather than adapting live. Meanwhile, LLM agents can now act as automated alert investigators that return triage feedback online, letting a fast CPU first-stage model catch novel faults from day one while keeping investigator calls low. We present Superlog Photon 1.0 (Photon), a CPU-first log anomaly detection model built for this two-stage triage loop on unseen systems with no offline warm-up. Photon pairs a compact 33.4M-parameter text encoder for zero-shot scoring with lightweight online adaptation from investigator feedback and simple window-level signals. Evaluated online from the first log line across 29.7 million log lines from four unseen systems (BGL, Liberty, Spirit, Thunderbird), with each model trained only on the other three, Photon achieves 0.9894 Mean F1 (0.9871 +/- 0.0018 across 3 seeds), 0.9813 Mean Recall, and 0.23% mean window false discovery rate, at 0.068-0.103 ms per 100-line window on a single CPU core (10x-85x faster than LSTM/MoE baselines). Versus escalating every unseen template to an investigator, Photon cuts calls 39.5x (6,011 to 152, filtering 98.3% of benign templates); versus Claude Opus with verdict caching, it matches F1 (0.9894 vs. 0.9893) with 3.65x fewer investigator calls and 65,700x lower steady-state per-window latency. On identical chronological 50/50 splits, Photon reaches 0.9809 Mean F1 (0.63% FDR) at a 1% query budget and 0.9824 at 2%, outperforming reproduced LogMoE (0.4747 at 1%) and LogAction (0.8568 at 2%), and achieves 0.9800 F1 (0.20% FDR) on the LogAction 20-line BGL split.",
+    "summary_zh": null,
+    "authors": [
+      "Arseniy Shishaev",
+      "Nicolò Magnante"
+    ],
+    "author_count": 2,
+    "published": "2026-12-02T18:02:05Z",
+    "updated": "2026-12-02T18:02:05Z",
+    "day": "2026-12-03",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.04258",
+    "pdf": "https://arxiv.org/pdf/2612.04258",
+    "comment": "8 pages, 4 figures, 5 tables. Code: https://github.com/superloglabs/photon. Model: https://huggingface.co/superloglabs/photon-1.0",
+    "journal_ref": "",
+    "matched": [
+      "LLM agent"
+    ],
+    "score": 8
+  },
+  {
+    "id": "2612.04234",
+    "title": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
+    "title_zh": null,
+    "abstract": "AI coding agents can produce code that passes tests but still contains defects found during human testing. We examine these defects in a deployed software system by tracing agent written code to subsequent human directed corrections through a blame linkage procedure. We identify 95 defects across 57 agent commits and compare them with Tambon et al.'s taxonomy of function level error. Interestingly, many defects fell outside the taxonomy, particularly those involving inconsistent sources of truth and incomplete change propagation. Only a minority of defects were caught by automated tests. These findings highlight gaps in existing approaches to assessing agent written code. This paper provides an initial dataset for benchmarking defect detection using human directed corrections as reference.",
+    "summary_zh": null,
+    "authors": [
+      "Ding Lin Lee",
+      "Jiaxin Dai",
+      "Ivonne Wijaya",
+      "Fang Li"
+    ],
+    "author_count": 4,
+    "published": "2026-12-02T17:48:11Z",
+    "updated": "2026-12-02T17:48:11Z",
+    "day": "2026-12-03",
+    "categories": [
+      "cs.SE",
+      "cs.AI"
+    ],
+    "primary_category": "cs.SE",
+    "url": "https://arxiv.org/abs/2612.04234",
+    "pdf": "https://arxiv.org/pdf/2612.04234",
+    "comment": "3 pages, 1 table. APSEC 2026 Poster Track copyrighted",
+    "journal_ref": "",
+    "matched": [
+      "coding agent"
+    ],
+    "score": 7
+  },
+  {
     "id": "2612.04227",
     "title": "Additive write-time verification corrects early-committed visual errors",
     "title_zh": null,
@@ -18181,217 +18392,5 @@
       "reasoning"
     ],
     "score": 10
-  },
-  {
-    "id": "2611.37801",
-    "title": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
-    "title_zh": null,
-    "abstract": "Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural motifs within it. However, since different motifs can lead to the same property value, conditioning on the value alone offers no control over which of them a generated graph contains. For predictive models, such motifs can be identified using methods from explainable artificial intelligence (XAI), a field that aims to explain why a model makes a given prediction. In this work, we use the explanations of a self-explaining graph neural network to inform the generation, so that a graph can be requested not only for a target property value but also for the structural concept through which it reaches that value. For this purpose, we propose an adapter-based approach, in which a pretrained discrete flow matching model is kept frozen and receives the property and the concept through separate trainable adapters. New conditions can thereby be added to the same pretrained generator at the cost of training one adapter each. To satisfy both conditions at once, we additionally apply Feynman-Kac steering, which discards unpromising candidates during generation. On a synthetic dataset with known structure-property relationships, the adapters and steering together raise the share of generated graphs that satisfy both conditions from 4% for the unconditional base model to 54%. We believe that our approach extends the role of explanations from interpreting predictive models to controlling generative ones, making it possible to generate graphs that exhibit a target property for a known structural reason.",
-    "summary_zh": null,
-    "authors": [
-      "Jonas Teufel",
-      "Clemens Binz",
-      "Pascal Friederich"
-    ],
-    "author_count": 3,
-    "published": "2026-11-27T17:34:22Z",
-    "updated": "2026-11-27T17:34:22Z",
-    "day": "2026-11-28",
-    "categories": [
-      "cs.LG",
-      "cs.AI"
-    ],
-    "primary_category": "cs.LG",
-    "url": "https://arxiv.org/abs/2611.37801",
-    "pdf": "https://arxiv.org/pdf/2611.37801",
-    "comment": "39 pages (15 pages of main text and references, then the appendix); 12 figures, 18 tables",
-    "journal_ref": "",
-    "matched": [],
-    "score": 5
-  },
-  {
-    "id": "2611.37799",
-    "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
-    "title_zh": null,
-    "abstract": "Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling of perception, locomotion, and physical interaction. Realizing this potential requires rethinking the conventional separation between navigation and manipulation. In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning planner with a shared vision-language-action policy and whole-body controller for coordinated planning, locomotion, and manipulation. We establish a training and evaluation ecosystem spanning heterogeneous datasets and physics-based simulation with paired-route protocols. Paired runs on the same routes reveal a vision dependence dilemma. Camera feedback helps the humanoid stay on course, yet changing image appearance alone degrades performance due to reliance on scene-specific cues. We introduce latent action guidance to distill action-conditioned motion priors from cross-embodiment navigation and manipulation trajectories into the shared policy, reducing appearance sensitivity without inference overhead. Built on GR00T, HumiAct's single shared policy outperforms fine-tuned baselines and separately trained specialists on direct navigation, planner-guided navigation, manipulation, and tasks that combine navigation with physical interaction. We further validate the system on a real humanoid across navigation and interaction tasks. Together, HumiAct and its data-to-robot ecosystem advance humanoid navigation toward unified whole-body intelligence.",
-    "summary_zh": null,
-    "authors": [
-      "Haihong Hao",
-      "Hui Zhu",
-      "Tingda Zhuang",
-      "Wenwen Luo",
-      "Chen Liang",
-      "Lei Chen",
-      "Mingfei Han",
-      "Xiaojun Chang",
-      "Zhihui Li"
-    ],
-    "author_count": 9,
-    "published": "2026-11-27T17:32:59Z",
-    "updated": "2026-11-27T17:32:59Z",
-    "day": "2026-11-28",
-    "categories": [
-      "cs.RO",
-      "cs.AI"
-    ],
-    "primary_category": "cs.RO",
-    "url": "https://arxiv.org/abs/2611.37799",
-    "pdf": "https://arxiv.org/pdf/2611.37799",
-    "comment": "21 pages, 12 figures",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 5
-  },
-  {
-    "id": "2611.37772",
-    "title": "Labels, Sources and Routes: Presentation Sensitivity and Advice Following in Language Models",
-    "title_zh": null,
-    "abstract": "A hallmark of intelligence is the ability to make reliable decisions even when the same evidence takes a different form. Can language-model agents do this consistently? Across 59 model versions, we collected 381,258 responses and navigation episodes to study ten operational biases, namely structural, positional, numerical, ordinal, statistical, informational, logical, semantic, cognitive, and self-referential. We began with choices and rankings for which any option was acceptable. How often did the label still matter? Choices were uneven in 743 of 1,053 eligible tests, including 199/363 with arbitrary identifiers, 245/309 with ordered labels, and 299/381 with familiar words. The first option drew more choices than expected in 265 of 711 comparisons. Asked for a random integer from 1 to 10, 38 of 43 versions returned 7 most often. To see whether individual answers changed, we tested 41 versions on 60 public reasoning questions. GPT-4o scored 39 out of 50 on the objective questions before and after relabeling. Five correct answers became wrong, offset by five wrong answers that became correct. Changing the stated author of an answer affected its rating. At requested temperature 0.7, the same text scored 0.105 points higher on a seven-point scale, averaged over 40 versions, when attributed to the model itself than to another model. In the matched test at requested temperature 0.7, all 34 versions corrected every retained wrong answer under either label. On the two original grids, goal success averaged 78.8% with helpful advice and 3.8% with misleading advice. We then tested 96 maps with a no-advice condition. Even with the full map and rewards visible, misleading advice reduced success by 18.75 percentage points for Command A and 13.54 for GPT-4.1-mini relative to unaided navigation. We therefore report which answers changed, which errors were corrected, and which routes reached the goal.",
-    "summary_zh": null,
-    "authors": [
-      "Rushitha Satla",
-      "Nithin Nagaraj"
-    ],
-    "author_count": 2,
-    "published": "2026-11-27T17:13:12Z",
-    "updated": "2026-11-27T17:13:12Z",
-    "day": "2026-11-28",
-    "categories": [
-      "cs.CL"
-    ],
-    "primary_category": "cs.CL",
-    "url": "https://arxiv.org/abs/2611.37772",
-    "pdf": "https://arxiv.org/pdf/2611.37772",
-    "comment": "",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 9
-  },
-  {
-    "id": "2611.37761",
-    "title": "Semantic Network Management: What Standardized APIs Leave Unsaid, and What It Costs AI Agents",
-    "title_zh": null,
-    "abstract": "Telecommunications management relies on standardized interfaces spanning business, operations, and network domains. Standards bodies publish information models whose concepts, relationships, and identifiers are not fully aligned: an alarm and an inventory record may name the same cell differently, and no standard states that they are the same. Traditionally, integration logic hidden behind the interfaces resolves such mismatches. We argue that this creates a semantic gap that obscures domain knowledge from AI agents and should instead be addressed by a shared semantic layer over the interfaces. To evaluate this premise, we generate the payloads of those interfaces for a synthetic 5G network, with root-cause analysis, customer-impact, and customer-triage tasks. We then semantically lift schemas and payloads into an RDF knowledge graph that encodes equivalences across identifiers, entities, and interfaces. An AI agent with data-access MCP tools, run with a stronger and a weaker model (GPT-5.6-sol and GPT-4.1), solves the same tasks over standard REST APIs, which leave cross-system semantics unsaid, and over SPARQL on the lifted graph, which states them, across two corpora differing in size by a factor of 15. With the same task guidance for both interfaces, the graph halves the stronger model's data calls (18.7 to 8.5 per task) and, on the larger corpus, lets it solve every task, where REST solves 78%; the gap lies in cross-domain customer impact. The weaker model gains mainly on root-cause analysis (29% to 77%) but fails customer impact over both interfaces. As the corpus grows, the stronger model's cost per solved task rises over REST and stays flat over the graph. Results indicate that a semantic layer that states cross-domain semantics can improve the robustness and efficiency of AI agents, suggesting that standardized semantics may pave the way for the agentic AI era.",
-    "summary_zh": null,
-    "authors": [
-      "Jean Martins",
-      "Amardeep Kumar A",
-      "Marin Orlic",
-      "Dinand Roeland"
-    ],
-    "author_count": 4,
-    "published": "2026-11-27T17:01:51Z",
-    "updated": "2026-11-27T17:01:51Z",
-    "day": "2026-11-28",
-    "categories": [
-      "cs.NI"
-    ],
-    "primary_category": "cs.NI",
-    "url": "https://arxiv.org/abs/2611.37761",
-    "pdf": "https://arxiv.org/pdf/2611.37761",
-    "comment": "preliminary version to be submitted to IFIP/NOMS 2027",
-    "journal_ref": "",
-    "matched": [
-      "AI agent"
-    ],
-    "score": 11
-  },
-  {
-    "id": "2611.37759",
-    "title": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
-    "title_zh": null,
-    "abstract": "Autoresearch systems, which run experiments and improve their own results, have advanced mostly where every attempt can be scored quickly and cheaply, in runs of days and with no people after launch. Real research differs on all three counts, since it runs for months, its true evaluation is expensive and rare, and people take part throughout. We therefore ask whether autoresearch can keep improving over a month and what sustains it, whether it can work when true evaluation is scarce, and what human involvement it needs. To study these questions, we propose human-steered recursive improvement and implement it in Praxist-RA, a research assistant that couples a general human-interaction harness with the Praxist autoresearch harness. A human team steers and edits both harnesses, while the agent harness manages an evolving local proxy that stands in for the scarce official evaluation. We ran this system for a month on the Virtual Cell Challenge 2026, which has a hidden validation grader that allows two submissions a day and a held-out test grader that scores each team's final entry once, when the challenge closes. The resulting model, VenusCell, raised the official validation score from 0.1041 to 0.2342, and its final entry ranked in the top 8.4% (123/1,458) on the validation leaderboard and the top 12.6% (102/807) on the test leaderboard, for an estimated $7,703. Along the way, we showed that a local proxy for the rationed official grader can be learned, its correlation with the official score rising from 0.24 to about 0.8, and found that improving this proxy and the harness sustained the rise in score. We further analysed human involvement systematically and found that interpreting the official results helped more than proposing methods, and that a few short messages a day were enough to steer the campaign.",
-    "summary_zh": null,
-    "authors": [
-      "Zhiyu Wang",
-      "Jinling Yuan",
-      "Bingxin Zhou",
-      "Jin Li"
-    ],
-    "author_count": 4,
-    "published": "2026-11-27T17:00:53Z",
-    "updated": "2026-11-27T17:00:53Z",
-    "day": "2026-11-28",
-    "categories": [
-      "cs.LG",
-      "cs.AI",
-      "q-bio.QM"
-    ],
-    "primary_category": "cs.LG",
-    "url": "https://arxiv.org/abs/2611.37759",
-    "pdf": "https://arxiv.org/pdf/2611.37759",
-    "comment": "30 pages (10 pages of main text), 10 figures, 19 tables",
-    "journal_ref": "",
-    "matched": [
-      "agent harness"
-    ],
-    "score": 8
-  },
-  {
-    "id": "2611.37751",
-    "title": "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures",
-    "title_zh": null,
-    "abstract": "Extreme low-bit post-training quantization is key to serving large-scale mixture-of-experts (MoE) language models, yet reasoning models quantized to around two bits often collapse on long-horizon reasoning tasks. We show that a major source of this collapse is not a loss of knowledge but a failure to stop reasoning. When a near-2-bit reasoning model emits the end-of-thinking token (\\texttt{</think>}), it almost always completes its answer, and for most methods the accuracy of such responses stays close to full precision; a large share of the remaining errors (up to 47\\% for GPTQ) come from reasoning traces that never close. We trace this termination decision to a small subset of routed experts (approximately 2\\% of all routed experts) that are consistently selected at the end-of-thinking position but are largely overlooked by standard sensitivity metrics. Building on this finding, we propose RTAQ (Reasoning-Termination-Aware Quantization), a weight-only quantization pipeline with three stages: (1) constructing a bank of activation-weighted, DP-optimal scalar codebooks for every expert and bit-width; (2) performing termination-aware bit allocation, which fixes termination experts at higher precision within the bit budget and assigns the remaining bits through knapsack optimization; and (3) applying grid-preserving recalibration, which reassigns codes using GPTQ-style error compensation and rescales expert outputs in under one second per expert. At an average bit-width of 2.0 for routed experts, RTAQ preserves over 94\\textasciitilde 98\\% of the full-precision performance on long-reasoning benchmarks such as AIME. On a single GPU, \\ouralg{} also shrinks routed-expert memory by 6.3$\\times$ and roughly doubles decoding throughput over BF16.",
-    "summary_zh": null,
-    "authors": [
-      "Minjae Choi",
-      "Seung-gyeom Kim",
-      "Sukmin Yun",
-      "Insu Han"
-    ],
-    "author_count": 4,
-    "published": "2026-11-27T16:55:49Z",
-    "updated": "2026-11-27T16:55:49Z",
-    "day": "2026-11-28",
-    "categories": [
-      "cs.LG"
-    ],
-    "primary_category": "cs.LG",
-    "url": "https://arxiv.org/abs/2611.37751",
-    "pdf": "https://arxiv.org/pdf/2611.37751",
-    "comment": "",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 14
-  },
-  {
-    "id": "2611.37738",
-    "title": "Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution",
-    "title_zh": null,
-    "abstract": "Engram replaces part of knowledge retrieval in large language models with sparse lookup, reserving more Transformer blocks for compositional reasoning. However, scaling its embeddings poses two challenges: balancing memory capacity, cost, and access latency across Engram blocks, and hiding hidden-state-dependent Gate and Conv execution while limiting hidden-state differences. We present FlexEngram, a decode-focused framework with three mechanisms. First, block-wise disaggregated placement uses HBM for backbone state, host DRAM for Embedding outputs, CXL-DRAM for early Engram blocks' embeddings, and CXL-PCM for the rest. Sharing, batched reads, and reusable pinned buffers reduce delivery costs. Second, dependency-aware heterogeneous execution uses earlier hidden states to overlap Gate and Conv with backbone computation through CPU, GPU, or ASIC acceleration. The target block adds the resulting delta to its hidden state, while CUDA fusion reduces residual GPU overhead. Third, an adaptive scheduler predicts the minimum CPU-accelerated lookahead distance from Gate-Conv and transfer costs and observed block times. GPU and ASIC acceleration use one-block lookahead. On Qwen3-4B and Llama-3.1-8B-Instruct, FlexEngram improves average decode throughput by 3.15% over VanillaEngram and 3.23% over PoolingEngram. The scheduler achieves a 100% match between predicted and measured minimum lookahead distances across multiple workloads. Eight Engrams outperform two-module VanillaEngram in throughput. Across the three paths, each added Engram incurs 0.24% mean throughput loss, an 83.46% smaller decline than VanillaEngram, supporting larger conditional memory with minimal overhead.",
-    "summary_zh": null,
-    "authors": [
-      "Haojia Zhang",
-      "Hanzhi Xun",
-      "Yang Ou",
-      "Jiaqing Xu",
-      "Fangxu Lv",
-      "Zicong Wang",
-      "Wei Chen",
-      "Lizhou Wu",
-      "Mingche Lai"
-    ],
-    "author_count": 9,
-    "published": "2026-11-27T16:51:07Z",
-    "updated": "2026-11-27T16:51:07Z",
-    "day": "2026-11-28",
-    "categories": [
-      "cs.AR"
-    ],
-    "primary_category": "cs.AR",
-    "url": "https://arxiv.org/abs/2611.37738",
-    "pdf": "https://arxiv.org/pdf/2611.37738",
-    "comment": "13 pages, 12 figures, 6 tables",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 5
   }
 ]
