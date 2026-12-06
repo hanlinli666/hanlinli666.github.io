@@ -1,5 +1,260 @@
 [
   {
+    "title": "从设计系统到 42 个编辑命令：让工具、设计师与设计流程共同构建 QuireKit 的原生 AI PPT",
+    "link": "https://juejin.cn/post/7715342244815618075",
+    "published": "2026-12-06T21:47:11Z",
+    "source": "掘金热榜",
+    "summary": "最初规划 QuireKit 时，PPT 并不在计划里。但做到后面发现，只提供一个 DOCX 编辑器满足不了很多日常场景，于是决定先把 PPTX 补上来。市面上在线 PPT 和 AI PPT 已经很多了，既然做了，按 QuireKit 一贯的习惯还是想做出差异化。 平时天天和 AI 协作，我一直想追求的是 AI 占大头的人机协同 ：人定方向、做取舍，重活交给 AI。既然 AI…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7715342244815618075",
+    "day": "2026-12-07",
+    "matched": [
+      "/\\bAI\\b/"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "上下文工程实战：为大模型 Agent 设计一套不掉链子的上下文系统",
+    "link": "https://juejin.cn/post/7715284568967233586",
+    "published": "2026-12-06T21:47:11Z",
+    "source": "掘金热榜",
+    "summary": "同一个模型，Demo 阶段惊艳，上线两周后开始胡说八道。复盘下来十次有八次不是模型变笨了，而是喂给它的上下文烂了。 这篇文章不聊模型能力，只聊一件被严重低估的工程活： 上下文怎么组装、怎么裁剪、怎么观测 。所有代码都可以直接抄进项目里跑。 提示词工程解决的是\"一句话怎么说更好\"，它假设上下文是静态的、有限的、你完全掌控的。 但一个真实的生产级 Agent，每轮对话的上下文是 动态拼装 出来的：…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7715284568967233586",
+    "day": "2026-12-07",
+    "matched": [
+      "大模型"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "黄金会重演2020年一幕吗",
+    "link": "https://www.toutiao.com/trending/7715970107047789083/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715970107047789083%22%2C%22hot_board_impr_id%22%3A%2220261207054700917749D3925E48BA544E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E9%87%91%E4%BC%9A%E9%87%8D%E6%BC%942020%E5%B9%B4%E4%B8%80%E5%B9%95%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7715970107047789083",
+    "published": "2026-12-06T21:47:11Z",
+    "source": "今日头条热榜",
+    "summary": "",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "toutiao-hot",
+    "id": "https://toutiao.com/trending/7715970107047789083?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715970107047789083%22%2C%22hot_board_impr_id%22%3A%2220261207054700917749D3925E48BA544E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E9%87%91%E4%BC%9A%E9%87%8D%E6%BC%942020%E5%B9%B4%E4%B8%80%E5%B9%95%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7715970107047789083",
+    "day": "2026-12-07",
+    "matched": [
+      "黄金"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例？",
+    "link": "https://www.zhihu.com/question/2112841219906736396",
+    "published": "2026-12-06T21:47:11Z",
+    "source": "知乎热榜",
+    "summary": "Google DeepMind 在 GitHub 上公开了 Formal Papers 和 PaperLib 项目，建立了 42 个按年代划分的论文形式化仓库，利用 AI 将人类数学论文转换为 Lean 4 代码，并通过形式化验证检查数学证明。 目前，该项目已经积累了超过 2.5 万篇论文的形式化成果。当 AI 发现原始数学命题可能存在错误时，还会尝试构造反例、修正定理，并将可复用的数学成果沉淀到公共知识库中。不过，相关错误仍有待进一步人工核实。…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "zhihu-hot",
+    "id": "https://zhihu.com/question/2112841219906736396",
+    "day": "2026-12-07",
+    "matched": [
+      "/\\bAI\\b/"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "published": "2026-12-06T21:42:49Z",
+    "source": "TechCrunch AI",
+    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "techcrunch-ai",
+    "id": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+    "day": "2026-12-07",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "published": "2026-12-06T21:03:40Z",
+    "source": "TechCrunch AI",
+    "summary": "This was probably inevitable.",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "techcrunch-ai",
+    "id": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+    "day": "2026-12-07",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "据悉美国家安全局考虑对AI行业涉密码学工作实施广泛限制",
+    "link": "https://www.cls.cn/detail/2554203",
+    "published": "2026-12-06T20:30:31Z",
+    "source": "财联社·电报",
+    "summary": "【据悉美国家安全局考虑对AI行业涉密码学工作实施广泛限制】财联社12月7日电，据报道，知情人士透露，美国国家安全局（NSA）要求那些利用人工智能从事敏感密码学研究的研究人员必须持有美国安全许可。在NSA的压力下，Anthropic、OpenAI和谷歌已暂停了相关的敏感密码学研究工作。NSA正考虑对人工智能行业内涉及AI技术的密码学工作实施广泛限制。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2554203",
+    "day": "2026-12-07",
+    "matched": [
+      "人工智能"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "published": "2026-12-06T20:29:22Z",
+    "source": "TechCrunch AI",
+    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "techcrunch-ai",
+    "id": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+    "day": "2026-12-07",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "published": "2026-12-06T20:21:36Z",
+    "source": "Hacker News",
+    "summary": "Secretary of Commerce Howard Lutnick stonewalled his own department’s investigators enough that they contacted the FBI. CBS News reports that Lutnick and other senior commerce officials last year…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "hn-frontpage",
+    "id": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "day": "2026-12-07",
+    "matched": [
+      "NVIDIA"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "Apple could build an App Store for AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "published": "2026-12-06T19:11:59Z",
+    "source": "The Verge AI",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "verge-ai",
+    "id": "https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "day": "2026-12-07",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "published": "2026-12-06T16:32:36Z",
+    "source": "TechCrunch AI",
+    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "techcrunch-ai",
+    "id": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+    "day": "2026-12-07",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "YouTube is demonetizing AI music",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "published": "2026-12-06T16:21:15Z",
+    "source": "The Verge AI",
+    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "verge-ai",
+    "id": "https://theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "day": "2026-12-07",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+    "link": "https://www.ithome.com/1/037/793.htm",
+    "published": "2026-12-06T15:44:17Z",
+    "source": "IT之家",
+    "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。 IT之家从文中获悉，古尔曼提到，与 2007 年苹果为移动计算重新设计软件不同，公司内部似乎没有动力为这个新时代重新设计…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/037/793.htm",
+    "day": "2026-12-06",
+    "matched": [
+      "人工智能"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为",
+    "link": "https://www.ithome.com/1/037/788.htm",
+    "published": "2026-12-06T14:58:14Z",
+    "source": "IT之家",
+    "summary": "IT之家 12 月 6 日消息，据彭博社报道，美国司法部长托德・布兰奇当地时间 12 月 6 日在 ABC 新闻《This Week》节目中表示，司法部没有证据表明英伟达或其 CEO 黄仁勋实施了任何犯罪行为。 ▲ 托德・布兰奇 布兰奇称，司法部正对“可能违反美国出口法律的各类公司”展开多项调查，英伟达一直在这些调查中协助司法部。被问及司法部是否掌握黄仁勋或英伟达犯罪的证据时，他表示，正如总统所说， 这个答案绝对是否定的。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/037/788.htm",
+    "day": "2026-12-06",
+    "matched": [
+      "英伟达"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
+    "title": "黄仁勋或许只是开始：消息称美国多家科技公司成立“作战室”，模拟应对质询",
+    "link": "https://www.ithome.com/1/037/786.htm",
+    "published": "2026-12-06T14:37:20Z",
+    "source": "IT之家",
+    "summary": "IT之家 12 月 6 日消息，据 BBC 援引多名知情人士的消息报道称，英伟达 CEO 黄仁勋在参议院遭到的严厉质询，或许只是该国科技巨头即将迎来考验的前奏。 消息人士表示，特朗普的白宫宴会厅翻修工程将受到民主党的严格审查。批评人士认为，各公司向宴会厅翻修项目捐款是为了换取对本届政府的影响力。 该消息人士认为， 所有为该项目出资的公司负责人“至少都将被传唤参加监督听证会”…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/037/786.htm",
+    "day": "2026-12-06",
+    "matched": [
+      "英伟达"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
+  },
+  {
     "title": "财联社12月6日电，美国司法部长布兰奇称，司法部没有证据表明黄仁勋或英伟达曾有什么问题。",
     "link": "https://www.cls.cn/detail/2554165",
     "published": "2026-12-06T14:08:53Z",
@@ -32,6 +287,23 @@
       "昇腾"
     ],
     "first_seen": "2026-12-06T14:16:55Z"
+  },
+  {
+    "title": "韩国将向大学生提供生成式 AI 付费服务的免费使用权",
+    "link": "https://www.ithome.com/1/037/778.htm",
+    "published": "2026-12-06T13:57:51Z",
+    "source": "IT之家",
+    "summary": "IT之家 12 月 6 日消息，据韩联社报道，韩国教育部今日表示，将从明年 3 月起推进“大学生 AI 共同订阅支持项目”， 让大学生无需承担个人费用即可在学业和研究中使用生成式人工智能 。 韩国教育部计划明年全年为该项目向高校提供约 200 亿韩元 （IT之家注：现汇率约合 1.01 亿元人民币） 资助。预计该项目将以政府财政预算作为启动资金，高校同步分担部分订阅费用。 韩国教育部就项目推进背景强调称：“大学生的 AI…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/037/778.htm",
+    "day": "2026-12-06",
+    "matched": [
+      "人工智能"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
   },
   {
     "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
@@ -100,6 +372,23 @@
       "光刻"
     ],
     "first_seen": "2026-12-06T14:16:55Z"
+  },
+  {
+    "title": "LLM UI Smells and How to Avoid Them",
+    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "published": "2026-12-06T13:36:11Z",
+    "source": "Hacker News",
+    "summary": "Instantly share code, notes, and snippets. \"The worst thing you can have in cinema is an unmotivated camera move. If you're panning across a scene, you better be following something moving through…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "hn-frontpage",
+    "id": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "day": "2026-12-06",
+    "matched": [
+      "/\\bLLMs?\\b/"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
   },
   {
     "title": "怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki",
@@ -253,6 +542,23 @@
       "美联储"
     ],
     "first_seen": "2026-12-06T14:16:55Z"
+  },
+  {
+    "title": "剑指亚洲市场！美股即将开启23小时交易时代，流动性风险待解",
+    "link": "https://www.thepaper.cn/newsDetail_forward_34639782",
+    "published": "2026-12-06T13:03:33Z",
+    "source": "澎湃·热新闻",
+    "summary": "美东时间12月6日21时（北京时间12月7日上午10点）起，纳斯达克将正式实施“23/5”交易制度，即每周5个交易日、每天连续交易23小时。 纳斯达克方面表示，这是该交易所自1971年成立以来在交易制度层面的一次重大调整。不少观点认为，此次改革实质是对订单的争夺，争夺的焦点是亚洲市场的需求。 不仅是纳斯达克，全球各大交易所纷纷进行改革，延长交易时间，以进一步吸引全球资金。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "thepaper-hot",
+    "id": "https://thepaper.cn/newsDetail_forward_34639782",
+    "day": "2026-12-06",
+    "matched": [
+      "美股"
+    ],
+    "first_seen": "2026-12-06T21:47:11Z"
   },
   {
     "title": "11000 阶：我国科研人员发布目前精度最高的“地球重力图”",
@@ -9890,312 +10196,6 @@
     "day": "2026-12-02",
     "matched": [
       "AI + 算力"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "韩国央行预计AI热潮将推动潜在经济增速升至2.4%",
-    "link": "https://www.36kr.com/newsflashes/4094577221763841",
-    "published": "2026-12-02T04:57:14Z",
-    "source": "36氪·快讯",
-    "summary": "韩国央行在一份报告中表示，受全球人工智能（AI）热潮推动出口和投资增长的提振，韩国2026至2028年潜在年均经济增速预计将从2021至2025年的2.3%小幅升至2.4%，初步扭转长期下滑趋势。（新浪财经）",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "36kr-flash",
-    "id": "https://36kr.com/newsflashes/4094577221763841",
-    "day": "2026-12-02",
-    "matched": [
-      "人工智能"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "当 AI 帮人下单，货架开放权该由谁掌握？",
-    "link": "https://www.tmtpost.com/8225387.html",
-    "published": "2026-12-02T04:53:00Z",
-    "source": "钛媒体",
-    "summary": "AI购物Agent来袭，亚马逊与Meta Muse都不想放手。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "tmtpost",
-    "id": "https://tmtpost.com/8225387.html",
-    "day": "2026-12-02",
-    "matched": [
-      "AI + Agent"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "瑞银下调2026年末黄金目标价",
-    "link": "https://www.36kr.com/newsflashes/4094536001258246",
-    "published": "2026-12-02T04:17:33Z",
-    "source": "36氪·快讯",
-    "summary": "瑞银贵金属策略师Joni Teves表示，将2026年末黄金目标价从4500美元进一步下调至4250美元，2027年全年均价预测从4800美元下调至4600美元。同时，维持2027年末5000美元的目标价不变，并上调2028年和2029年的全年均价预测。瑞银判断金价长期将回落并企稳于4000美元左右，但短期展望应更为审慎。（新浪财经）",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "36kr-flash",
-    "id": "https://36kr.com/newsflashes/4094536001258246",
-    "day": "2026-12-02",
-    "matched": [
-      "黄金"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "机器人开始求签了，年轻人还想让它干点什么？",
-    "link": "http://www.geekpark.net/news/374784",
-    "published": "2026-12-02T04:16:32Z",
-    "source": "极客公园",
-    "summary": "具身智能正在从「少数人的玩具」，走向大众应用。 作者｜Li Yuan 编辑｜郑玄 神明会眷顾机械臂吗？ 在自变量「具亮计划·全球具身智能黑客松」深圳场，我们遇到了想试一试的两位年轻人。 他们的队名叫「一掷得胜」，带来的项目是「赛博求签与掷圣杯」：把潮汕民俗里的「掷杯」搬上桌面，让机械臂掷下一对月牙形的杯筊。一阴一阳，就算得到神明应允。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "geekpark",
-    "id": "http://geekpark.net/news/374784",
-    "day": "2026-12-02",
-    "matched": [
-      "具身智能"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "DeepSeek开源生产级代码，挑战英伟达基石",
-    "link": "https://www.tmtpost.com/8225358.html",
-    "published": "2026-12-02T04:13:06Z",
-    "source": "钛媒体",
-    "summary": "DeepSeek开源自研的推理框架DeepInfer，或将终结英伟达的“卖铲子”神话。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "tmtpost",
-    "id": "https://tmtpost.com/8225358.html",
-    "day": "2026-12-02",
-    "matched": [
-      "DeepSeek"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "刚刚，安谋科技与清华AIR战略合作启航，聚焦视觉感知前沿技术",
-    "link": "https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html",
-    "published": "2026-12-02T03:53:00Z",
-    "source": "雷峰网",
-    "summary": "12月1日，安谋科技（中国）有限公司（以下简称“安谋科技”）正式宣布与清华大学智能产业研究院（AIR）达成战略合作。双方将围绕 视觉感知模型、AI计算、AI Agent 等关键技术方向展开合作，深化产学研协同创新，推动前沿技术突破与产业应用融合，加速AI技术向具身智能等物理世界应用场景延伸。 安谋科技与清华大学智能产业研究院（AIR）签署战略合作协议 作为国内领先的芯片IP设计与服务提供商，安谋科技在“AI Arm…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "leiphone",
-    "id": "https://leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html",
-    "day": "2026-12-02",
-    "matched": [
-      "具身智能"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-    "link": "https://www.leiphone.com/category/industrynews/2wl3n54Lod7WYjLx.html",
-    "published": "2026-12-02T03:50:00Z",
-    "source": "雷峰网",
-    "summary": "从数字智能走向物理智能，从底层模型创新走向产业基础设施建设，OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地。 近日，OmAI联汇再获资本青睐，宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持。这是公司继此前今年8月份数亿元融资后再度获得资本市场认可，进一步助其加速领跑物理AI基础模型，也充分彰显了其技术路线的前瞻性、商业化能力及长期产业价值。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "leiphone",
-    "id": "https://leiphone.com/category/industrynews/2wl3n54Lod7WYjLx.html",
-    "day": "2026-12-02",
-    "matched": [
-      "人工智能"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "微软更新 Win10/Win11 稳定版 PowerToys 0.102.3290.0，高级粘贴新增 AI 合规提示",
-    "link": "https://www.ithome.com/1/035/544.htm",
-    "published": "2026-12-02T03:43:36Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 2 日消息，微软昨日（12 月 1 日）更新 Windows 10/Windows 11 版 PowerToys，在最新 v0.102.3290.0 稳定版中，修复了 Mouse Without Borders（无边界鼠标）的 IP 映射和剪贴板文件处理问题, 并让生成的诊断报告更便于安全共享。 本次更新最值得关注的变化在于高级粘贴（Advanced Paste）功能，用户启用“使用 AI 粘贴”后，系统会显示…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/035/544.htm",
-    "day": "2026-12-02",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "智感旋转、AI 快捷栏都来了：华为 Mate 80 系列手机开推鸿蒙 HarmonyOS 7.0.0.130 版本",
-    "link": "https://www.ithome.com/1/035/517.htm",
-    "published": "2026-12-02T03:36:30Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 2 日消息，继 MatePad Edge / Mini / Pro Max 等平板推送鸿蒙 HarmonyOS 7.0.0.130 版本后，华为 Mate 80 系列手机也开启了新版本升级推送， 实装智感旋转、AI 快捷栏等功能 。 ▲ IT之家开箱：华为 Mate 80 Pro Max 风驰版图赏 IT之家附华为 Mate 80 系列手机此次更新内容如下： 亮点功能 桌面 1. 桌面新增 AI 快捷栏 ，按住…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/035/517.htm",
-    "day": "2026-12-02",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "谷歌基础设施负责人：对外出售 TPU 芯片，不会让我们在 AI 赛道掉队",
-    "link": "https://www.ithome.com/1/035/508.htm",
-    "published": "2026-12-02T03:33:38Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 2 日消息，据路透社报道，Alphabet 旗下谷歌负责基础设施的负责人当地时间周二否认了一种说法：谷歌对外出售自研 AI 芯片、不再全部留给自家 AI 研发使用，是谷歌落后于竞争对手的原因。 谷歌 AI 基础设施首席技术官阿明 · 瓦赫达特（Amin Vahdat）表示，保持 AI 研究处于前沿仍是公司的首要目标。 “我们的目标就是始终站在前沿，”瓦赫达特在纽约路透社 NEXT…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/035/508.htm",
-    "day": "2026-12-02",
-    "matched": [
-      "AI + 芯片"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "速查：专盯 AI Skills 的新型攻击肆虐网络，超 480 个开源仓库沦陷",
-    "link": "https://www.ithome.com/1/035/502.htm",
-    "published": "2026-12-02T03:30:39Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 2 日消息，AIR Security 于 11 月 27 日发布博文，披露称名为 TrojanPony 的恶意活动正肆虐网络，通过伪装成适用于 Claude Code 的 Agent Skills 和插件， 在 Windows 10、Windows 11 电脑上搜刮密码等敏感信息。 IT之家援引博文介绍，本次恶意活动最早可以追溯到 2026 年 7 月，攻击者仿冒 ponytail、agents-council…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/035/502.htm",
-    "day": "2026-12-02",
-    "matched": [
-      "AI + Agent"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "阿里旗下智能体编程平台 Qoder 发布 QBot：一支 7×24 小时在线的 AI 团队",
-    "link": "https://www.ithome.com/1/035/475.htm",
-    "published": "2026-12-02T03:17:21Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 2 日消息，阿里旗下智能体编程平台 Qoder 今日发布了 QBot，官方称这是一支 7×24 小时在线的 AI 团队，用户可以像和同事交代工作一样，把目标和要求告诉 QBot。它可以在云端持续推进任务，在需要时安排分工，并在需授权或做决定的地方与用户进行确认，最终将结果交付验收。 同时，官方还给 Qoder 国际版和中国版订阅用户（包含个人与企业用户）准备了 1000 QBot 专属 Credits…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/035/475.htm",
-    "day": "2026-12-02",
-    "matched": [
-      "智能体"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-    "link": "https://www.qbitai.com/2026/12/514391.html",
-    "published": "2026-12-02T03:17:08Z",
-    "source": "量子位",
-    "summary": "12月9日，锁定MEET2027智能未来大会",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "qbitai",
-    "id": "https://qbitai.com/2026/12/514391.html",
-    "day": "2026-12-02",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "华为智选车产品总监彭磊：享界 V8 开启全国大规模交付，成交均价达 39 万元",
-    "link": "https://www.ithome.com/1/035/473.htm",
-    "published": "2026-12-02T03:17:03Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 2 日消息，华为智选车产品总监（享界系列）彭磊今日宣布，享界 V8 已经开启了全国大规模交付。彭磊还分享了部分数据信息，IT之家提炼如下： 版本： Ultra+ 与 Ultra 合计超过八成 ，华为乾崑智驾 & L3 级自动驾驶架构设计非常受欢迎； 动力： 纯电占比超过 40% ； 内饰颜色：摩卡棕最受欢迎； 价格： 享界 V8 成交均价达到 39 万元 。 据IT之家此前报道，11 月 21…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/035/473.htm",
-    "day": "2026-12-02",
-    "matched": [
-      "自动驾驶"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "英伟达宣布 RTX Spark 笔记本已支持安装 Linux 系统，首批适配 Ubuntu 和 Omarchy",
-    "link": "https://www.ithome.com/1/035/469.htm",
-    "published": "2026-12-02T03:09:39Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 2 日消息，英伟达官方 12 月 1 日发布博客， 宣布 RTX Spark 笔记本已支持安装 Linux 系统 。 英伟达与开源社区合作，在 RTX Spark 中实现了 Linux 支持。 首批实验性发行版包括 Ubuntu 和 Omarchy （一个 AI 原生 Linux 发行版）。 对于 Ubuntu 系统，RTX Spark 笔记本用户可以查看安装指南中的兼容设备列表，看看自己的电脑是否可以安装。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/035/469.htm",
-    "day": "2026-12-02",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "手机今天也更新：华为 Mate 80 Pro Max 等机型确认将推 HarmonyOS 7.0.0.130 版本",
-    "link": "https://www.ithome.com/1/035/468.htm",
-    "published": "2026-12-02T03:05:02Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 2 日消息，华为 MatePad Edge / Mini / Pro Max 等平板率先推送了鸿蒙 HarmonyOS 7.0.0.130 版本升级，实装 AI 快捷栏功能，同时还带来了多屏协同解锁能力。 ▲ IT之家图赏：华为 MatePad Edge 实拍 IT之家询问华为客户服务获悉，除了平板外， Mate 80 Pro Max、Mate XTs 非凡大师、Pura 90、Pura X Max…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/035/468.htm",
-    "day": "2026-12-02",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "近万人联手叫板世界首富：当地居民抵制马斯克 AI 数据中心 Colossus 3 落地",
-    "link": "https://www.ithome.com/1/035/465.htm",
-    "published": "2026-12-02T02:59:28Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 2 日消息，科技媒体 Wccftech 昨日（12 月 1 日）发布博文，报道称全球首富埃隆 · 马斯克（Elon Musk）旗下 SpaceX 位于美国亚利桑那州科奇斯县的“巨像 3 号”（Colossus 3）数据中心项目遭遇强烈反对。 目前已有 9,365 名当地居民和业主在 iPetitions 平台签署请愿书，要求叫停该项目。 Colossus 3 数据中心项目总投资 500 亿美元 （现汇率约合…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/035/465.htm",
-    "day": "2026-12-02",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-12-02T05:42:25Z"
-  },
-  {
-    "title": "Waymo 为其自动驾驶汽车平台选用 x86 CPU 等 AMD 嵌入式技术",
-    "link": "https://www.ithome.com/1/035/462.htm",
-    "published": "2026-12-02T02:50:58Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 2 日消息，AMD 与 Waymo 双方当地时间本月 1 日宣布达成一项多年战略合作伙伴关系。 Waymo 计划在其自动驾驶汽车平台上配备包括 x86 CPU 在内的 AMD 系列嵌入式技术 。 Waymo 表示，AMD 的嵌入式产品线可提供高性能、高能效的实时表现。该企业将利用这些技术在其自有软件栈上运行感知、规划、实时车辆控制等工作负载，扩展网约车服务范围。 Waymo 工程副总裁 Satish…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/035/462.htm",
-    "day": "2026-12-02",
-    "matched": [
-      "自动驾驶"
     ],
     "first_seen": "2026-12-02T05:42:25Z"
   }
