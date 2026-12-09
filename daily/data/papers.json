@@ -1,5 +1,480 @@
 [
   {
+    "id": "2612.13701",
+    "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+    "title_zh": null,
+    "abstract": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and the participants' body motions, the generator jointly produces the two participants' egocentric views. Recovering shared object states from partial views requires linking the generated observations to the same object geometry. Our geometry interpreter predicts object IDs, NOCS maps, and depth to establish correspondences between generated pixels and the twin's known geometry. We combine these correspondences across views to recover object poses, which update the twin and condition later views through its renders. We construct two-person interaction data with synchronized egocentric videos and ground-truth object states for training and evaluation. Our experiments show that updating the twin from generated video makes later views more consistent with object changes made by another participant. Our demonstrations in rooms reconstructed from real captures show how video generation and persistent shared state can support worlds that evolve through participants' interactions.",
+    "summary_zh": null,
+    "authors": [
+      "Byungjun Kim",
+      "Hyunsoo Cha",
+      "Shengze Wang",
+      "Alex Trevithick",
+      "Shalini De Mello",
+      "Hanbyul Joo"
+    ],
+    "author_count": 6,
+    "published": "2026-12-08T18:59:59Z",
+    "updated": "2026-12-08T18:59:59Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.13701",
+    "pdf": "https://arxiv.org/pdf/2612.13701",
+    "comment": "Project page: https://twin-in-the-loop.github.io/",
+    "journal_ref": "",
+    "matched": [
+      "multi-agent"
+    ],
+    "score": 13
+  },
+  {
+    "id": "2612.13699",
+    "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+    "title_zh": null,
+    "abstract": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and strong versus weak inter-image dependencies. We evaluate ten representative MLLMs under four protocols: Direct, Tool, Tool Search, and Code. The tool-based protocols expose 61 single- and multi-image visual tools. Beyond final-answer accuracy, our flexible process-level evaluation measures trajectory intent, step correctness, and tool-use efficiency while accommodating equivalent operations and valid execution orders. Results reveal a substantial capability gap: the strongest model reaches only 62.86% accuracy, while specialized TWI models remain below 29%. Tool access is not uniformly beneficial, improving GPT-5.4 Thinking by 11.16 percentage points but reducing Thyme by 4.92 points. Moreover, most models severely underuse multi-image tools relative to expert trajectories, and higher-quality trajectories consistently align with better final-answer accuracy. Together, these findings show that effective TWMI depends not on tool access alone, but on an agent's ability to select and coordinate appropriate visual operations across images. Code is available at https://github.com/lxysl/TWMI-Bench.",
+    "summary_zh": null,
+    "authors": [
+      "Xiaoyu Liu",
+      "Yongdong Luo",
+      "Yuhao Chen",
+      "YiFan Zhang",
+      "Minghua Wu",
+      "Xiawu Zheng",
+      "Yibo Hu",
+      "Meiguang Jin",
+      "Chaoyou Fu"
+    ],
+    "author_count": 9,
+    "published": "2026-12-08T18:59:53Z",
+    "updated": "2026-12-08T18:59:53Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.13699",
+    "pdf": "https://arxiv.org/pdf/2612.13699",
+    "comment": "Accepted to AAAI 2027. Project page: https://lxysl.github.io/TWMI-Bench/",
+    "journal_ref": "",
+    "matched": [],
+    "score": 4
+  },
+  {
+    "id": "2612.13697",
+    "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+    "title_zh": null,
+    "abstract": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated camera encoder integrates supplied camera parameters into the multimodal representation, where camera tokens interact with geometric and semantic features through shared attention. Joint geometric and language learning couples camera estimation with depth and three-dimensional scene structure, retaining geometric supervision as the model learns to answer spatial questions. The same camera interface supports RGB-only inference through learned queries, allowing scene reconstruction and spatial reasoning directly from images. Experiments demonstrate improved geometric perception and spatial reasoning, with all public benchmark results obtained from RGB input alone. GeoCompass achieves the highest RE-VSI average among the evaluated models below 7B and the highest MindCube score among the compared methods. Our code, checkpoints, and data will be publicly available soon.",
+    "summary_zh": null,
+    "authors": [
+      "Yunshan Li",
+      "Runyi Yang",
+      "Qiaoyu Zhu",
+      "Zihao Yan",
+      "Zhongang Qi",
+      "Kanzhi Wu"
+    ],
+    "author_count": 6,
+    "published": "2026-12-08T18:59:35Z",
+    "updated": "2026-12-08T18:59:35Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.13697",
+    "pdf": "https://arxiv.org/pdf/2612.13697",
+    "comment": "15 pages, 4 figures, 6 tables",
+    "journal_ref": "",
+    "matched": [
+      "reasoning"
+    ],
+    "score": 13
+  },
+  {
+    "id": "2612.13684",
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "title_zh": null,
+    "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+    "summary_zh": null,
+    "authors": [
+      "Jiaqi Li",
+      "Yutong Bian",
+      "Yanglin Zhang",
+      "Zihao Wang",
+      "Wancheng Niu",
+      "Luoyuan Zhang",
+      "Junjie Ma",
+      "Yingda Shen",
+      "Yuxiang Wang",
+      "Zhizheng Wu"
+    ],
+    "author_count": 10,
+    "published": "2026-12-08T18:56:50Z",
+    "updated": "2026-12-08T18:56:50Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.SD"
+    ],
+    "primary_category": "cs.CL",
+    "url": "https://arxiv.org/abs/2612.13684",
+    "pdf": "https://arxiv.org/pdf/2612.13684",
+    "comment": "Technical Report",
+    "journal_ref": "",
+    "matched": [
+      "agent harness",
+      "LLM agent",
+      "tool use"
+    ],
+    "score": 17
+  },
+  {
+    "id": "2612.13683",
+    "title": "Streaming Speech Generation over CXL Shared Memory",
+    "title_zh": null,
+    "abstract": "Streaming speech generation on separate hosts requires model stages to exchange intermediate data throughout each request. Our trace-driven experiment shows that initialization objects account for only 2.39% of transfers from the reasoning stage to the audio-code generation stage, yet carry 88.18% of the bytes on that path. We present OmniCXL, a shared-memory transport that uses a Compute Express Link (CXL) memory pool to carry both large initialization objects and small streaming chunks. Consumers locate chunks by request, and producers reclaim each buffer as soon as its consumer acknowledges it. Separate producer and consumer generation counters support reuse without cross-host atomic read-modify-write operations. Provisioning 16 KiB and 4 MiB buffers reduces the capacity reserved for payloads by 94.6% relative to provisioning the same number of uniformly sized 4 MiB buffers. We evaluate OmniCXL on three NVIDIA H200 hosts running the vLLMOmni speech pipeline. With 60 requests in flight, mean time to first audio and mean end-to-end latency fell by 37.6% and 42.8%, respectively, when OmniCXL replaced vLLM-Omni's default Mooncake RDMA transport. Under the same load, OmniCXL completed 98.8% more requests per second. These results show that matching buffer sizes to the observed payload distribution can reduce reserved memory while a shared CXL pool supports low-latency streaming across hosts.",
+    "summary_zh": null,
+    "authors": [
+      "Mujahid Al Rafi",
+      "Lihan Hu",
+      "Younghoon Min",
+      "Jongryool Kim"
+    ],
+    "author_count": 4,
+    "published": "2026-12-08T18:56:01Z",
+    "updated": "2026-12-08T18:56:01Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.DC"
+    ],
+    "primary_category": "cs.DC",
+    "url": "https://arxiv.org/abs/2612.13683",
+    "pdf": "https://arxiv.org/pdf/2612.13683",
+    "comment": "",
+    "journal_ref": "",
+    "matched": [
+      "reasoning"
+    ],
+    "score": 3
+  },
+  {
+    "id": "2612.13678",
+    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+    "title_zh": null,
+    "abstract": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at https://program2video.github.io/",
+    "summary_zh": null,
+    "authors": [
+      "Niladri Shekhar Dutt",
+      "Hyeonho Jeong",
+      "Niloy J. Mitra",
+      "Jakub Fiser"
+    ],
+    "author_count": 4,
+    "published": "2026-12-08T18:55:21Z",
+    "updated": "2026-12-08T18:55:21Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR"
+    ],
+    "primary_category": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.13678",
+    "pdf": "https://arxiv.org/pdf/2612.13678",
+    "comment": "Project webpage-- https://program2video.github.io/",
+    "journal_ref": "",
+    "matched": [
+      "LLM agent"
+    ],
+    "score": 6
+  },
+  {
+    "id": "2612.13673",
+    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+    "title_zh": null,
+    "abstract": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a human's decision to donate, cutting prediction error by 27.0% in the final quartile while the generic rubric under that same judge does no better than the base rate. The instrument gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to the decisions people make.",
+    "summary_zh": null,
+    "authors": [
+      "Laurentiu-Georgian Vasilescu",
+      "Ritvik Gupta",
+      "Pavlos Andreadis"
+    ],
+    "author_count": 3,
+    "published": "2026-12-08T18:53:15Z",
+    "updated": "2026-12-08T18:53:15Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.LG",
+    "url": "https://arxiv.org/abs/2612.13673",
+    "pdf": "https://arxiv.org/pdf/2612.13673",
+    "comment": "48 pages, 3 figures. Accepted at the NeurIPS 2026 Workshop on AI and the Self",
+    "journal_ref": "",
+    "matched": [
+      "AI agent",
+      "reasoning"
+    ],
+    "score": 18
+  },
+  {
+    "id": "2612.13651",
+    "title": "ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation",
+    "title_zh": null,
+    "abstract": "Large language model (LLM) agents are reshaping automated vulnerability discovery, as they can understand code semantics to audit like human experts. However, existing LLM-based approaches are less capable of flexibly applying their security knowledge and reasoning to target repositories, leaving many sophisticated vulnerabilities undetected. In this paper, we propose ARGOT, a new paradigm for agentic vulnerability discovery. Specifically, ARGOT introduces a natural-language intermediate representation (NLIR) that unifies known vulnerabilities and the repository context to guide the entire discovery process. On this unified layer, ARGOT bridges concrete program semantics with general vulnerability knowledge, so that agents can adapt their reasoning to diverse vulnerability scenarios, construct new attack chains, and uncover sophisticated vulnerabilities overlooked by existing approaches. Evaluated on 100 popular open-source repositories, ARGOT detects hundreds of previously unknown vulnerabilities, which we have reported to their developers, and consistently outperforms state-of-the-art approaches across backbone models. With Claude Opus 5, it also detects more vulnerabilities than Model X, a leading cybersecurity model, on a subset of 30 repositories.",
+    "summary_zh": null,
+    "authors": [
+      "Zhijie Liu",
+      "Xinyou Huang",
+      "Linxi Jiang",
+      "Haotian Luo",
+      "Zhiqiang Lin"
+    ],
+    "author_count": 5,
+    "published": "2026-12-08T18:35:11Z",
+    "updated": "2026-12-08T18:35:11Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.CR"
+    ],
+    "primary_category": "cs.CR",
+    "url": "https://arxiv.org/abs/2612.13651",
+    "pdf": "https://arxiv.org/pdf/2612.13651",
+    "comment": "",
+    "journal_ref": "",
+    "matched": [
+      "reasoning"
+    ],
+    "score": 3
+  },
+  {
+    "id": "2612.13637",
+    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+    "title_zh": null,
+    "abstract": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. FORGE-Bench spans five industrial domains and evaluates six complementary dimensions: industrial logic and fact alignment, geometric integrity, physical plausibility, temporal consistency, reference and motion fidelity, and application usefulness. It comprises 500 carefully constructed text-image pairs and evaluates ten video generation models on the same tasks. Our evaluation uses evidence-grounded, axis-specific score caps for detected failures and scales the six-axis mean once by required-event coverage, accounting for missing essential events while preserving diagnostic scores. We further introduce weakness targets to support targeted analysis of model failure modes. Reaggregating complete cached judgments, the best-performing model achieves an event-gated overall score of 34.23 out of 100, averaged across its 500 tasks. Models struggle particularly with industrial logic and physical constraints, with mean event-gated axis scores of only 12.61 and 19.70 for industrial logic and fact alignment and physical plausibility, respectively.",
+    "summary_zh": null,
+    "authors": [
+      "Donggang Li",
+      "Yifan Zhou",
+      "Peiyuan Zhang",
+      "Mingxin Liu",
+      "Xuanyi Zhou",
+      "Qibing Ren",
+      "Xue Yang"
+    ],
+    "author_count": 7,
+    "published": "2026-12-08T18:24:07Z",
+    "updated": "2026-12-08T18:24:07Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.13637",
+    "pdf": "https://arxiv.org/pdf/2612.13637",
+    "comment": "",
+    "journal_ref": "",
+    "matched": [
+      "reasoning"
+    ],
+    "score": 13
+  },
+  {
+    "id": "2612.13627",
+    "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+    "title_zh": null,
+    "abstract": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordinated edits across pointer math, shared-memory swizzles, and barriers, leaving memory safety and backward passes unverified and locked to a single vendor. We present Blaze, a typed loop language (.blz), declarative schedule language (Lum, .lum), and MLIR compiler targeting six native backends: NVIDIA CUDA/PTX, AMD ROCm/HSACO, Apple Metal, Arm SME, x86-64/NEON CPUs, and the Apple Neural Engine (ANE). Blaze lowers plain scalar loops over typed views and a 23-format quantization registry into one hardware-neutral tile program (blaze_tile.program), differentiating loops ahead of fusion (--autodiff) and scheduling execution pipelines (blaze_tile.pipeline) from probed hardware tables. Four verification stages guard compilation and execution (checkpoint header checks via verify-spec, 22 hash-anchored Lean 4 compiler theorems, per-compile Z3 and IR checks via --verify, and dual-emitted float64 shadow runs), producing standalone C-ABI shared libraries with @graph capture and replay. Across NVIDIA Blackwell and Ada GPUs, AMD Instinct MI350X, Apple Silicon, and x86-64 CPUs with zero vendor math libraries linked, Blaze matches or outperforms specialized inference engines, torch.compile (TorchInductor), and on-device training frameworks, while enabling live C++17 online speculative draft training and compact, safe schedule search for coding agents.",
+    "summary_zh": null,
+    "authors": [
+      "Manjeet Singh"
+    ],
+    "author_count": 1,
+    "published": "2026-12-08T18:14:05Z",
+    "updated": "2026-12-08T18:14:05Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.PL",
+      "cs.AR",
+      "cs.DC",
+      "cs.LG"
+    ],
+    "primary_category": "cs.PL",
+    "url": "https://arxiv.org/abs/2612.13627",
+    "pdf": "https://arxiv.org/pdf/2612.13627",
+    "comment": "23 pages, 10 figures, 20 tables. Independent research; open-source compiler release planned for December 2026",
+    "journal_ref": "",
+    "matched": [
+      "coding agent"
+    ],
+    "score": 4
+  },
+  {
+    "id": "2612.13625",
+    "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+    "title_zh": null,
+    "abstract": "Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is often small, sparse, and spatially distributed across a broad visual field. Answering such questions requires not only locating task-relevant regions, but also integrating them according to the intent of the question. Many existing approaches rely on early token pruning or post-hoc test-time refinement, potentially discarding useful evidence before reasoning or introducing additional visual exploration during inference. In this work, we present FOVIS, a new framework that enables native selective computation for ultra-high-resolution remote sensing imagery. Inspired by human foveal vision, FOVIS introduces Foveated Attention, which organizes visual tokens into 2D spatial chunks and focuses computation on a small set of task-relevant ones. At its core, Foveal Routing combines affinity-based scoring for query--chunk relevance estimation with intent-guided scoring to steer attention toward regions emphasized by the question. This gives the model an intrinsic mechanism to couple visual evidence grounding with reasoning. To better evaluate this capability, we introduce R$^3$-VQA, a reasoning-oriented visual question answering benchmark for ultra-high-resolution remote sensing, comprising 2K samples across 5 reasoning types. Built on Qwen3-VL-8B, FOVIS achieves the highest scores on three existing UHR remote sensing benchmarks and R$^3$-VQA, and improves the four-benchmark average by 18.7\\% relative to its base model, while maintaining competitive inference efficiency.",
+    "summary_zh": null,
+    "authors": [
+      "Yunqi Zhou",
+      "Chengjie Jiang",
+      "Haowen Zheng",
+      "Xitian Wang",
+      "Shouzheng Xu",
+      "Zexing Long",
+      "Letian Shi",
+      "Xiaofeng Fan",
+      "Jiafeng Yan",
+      "Sihang Zhao",
+      "Chun Yuan",
+      "Jing Li"
+    ],
+    "author_count": 12,
+    "published": "2026-12-08T18:13:32Z",
+    "updated": "2026-12-08T18:13:32Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.13625",
+    "pdf": "https://arxiv.org/pdf/2612.13625",
+    "comment": "Code: https://github.com/kiki-zyq/FOVIS",
+    "journal_ref": "",
+    "matched": [
+      "reasoning"
+    ],
+    "score": 14
+  },
+  {
+    "id": "2612.13621",
+    "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+    "title_zh": null,
+    "abstract": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations. We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically interactive twins, with instance, part, articulation, material, and physical property annotations. From a multi-view image capture of a scene, we reconstruct it as an editable, part-based scene program. The scene programs are constructed by multimodal LLM agents orchestrated to create reusable part-based object programs specifying objects, parts, joints, and physical properties. To achieve accurate alignment to the real observations, we introduce a part-aware geometric alignment to fit rigid alignment, joint states, and local nonrigid corrections. To produce physically interactive reconstructions, we use observation-grounded physical refinement, combining visual, geometric, and physical checks to guide reconstruction at both object and scene levels, addressing penetration, instability, and articulation motion.",
+    "summary_zh": null,
+    "authors": [
+      "Quan Meng",
+      "Snehal Jauhri",
+      "Angela Dai"
+    ],
+    "author_count": 3,
+    "published": "2026-12-08T18:09:38Z",
+    "updated": "2026-12-08T18:09:38Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.13621",
+    "pdf": "https://arxiv.org/pdf/2612.13621",
+    "comment": "Project: https://kaldir.vc.cit.tum.de/simnetpp, Video: https://youtu.be/8OmgbEpPqBw",
+    "journal_ref": "",
+    "matched": [
+      "LLM agent"
+    ],
+    "score": 6
+  },
+  {
+    "id": "2612.13611",
+    "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+    "title_zh": null,
+    "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
+    "summary_zh": null,
+    "authors": [
+      "Zijing Hu",
+      "Fengda Zhang",
+      "Kesen Zhao",
+      "Jiachun Pan",
+      "Mingze Zhou",
+      "Weijia Wu",
+      "Kun Kuang"
+    ],
+    "author_count": 7,
+    "published": "2026-12-08T18:02:58Z",
+    "updated": "2026-12-08T18:02:58Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "url": "https://arxiv.org/abs/2612.13611",
+    "pdf": "https://arxiv.org/pdf/2612.13611",
+    "comment": "Submitted to CVPR 2027, 18 pages, 12 figures, 8 tables",
+    "journal_ref": "",
+    "matched": [
+      "reasoning"
+    ],
+    "score": 5
+  },
+  {
+    "id": "2612.13608",
+    "title": "Towards the Metric-Affine Lovelock's Gravity",
+    "title_zh": null,
+    "abstract": "Lovelock's hypotheses are a set of reasonable conditions one can impose on the gravitational action that hugely narrow the set of possible gravity theories. In four dimensions, and for a Lorentzian space-time manifold, the set of gravity theories reduces to just one: General Relativity. This incarnation of the Ockham's razor philosophy has influenced in one way or another the research on the foundations of gravity and modified gravity theories for over fifty years. One of the hypotheses, not explicitly declared as such by Lovelock, is that the space-time manifold is Riemannian. In this work, we have extended Lovelock's work to spacetimes that enjoy an affine structure fully independent of the metric one, i.e., to spacetimes that not only exhibit curvature but also torsion and non metricity. As our work relies on the Mardones and Zanelli's incomplete torsionful extension of Lovelock's work, the adjective ``incomplete'' employed here due to the fact that the latter extension does not contain the full set of gravitational actions that are both diffeomorphism invariant and free of the Ostrogradsky's instability, the former extension is incomplete too. Nevertheless, the obtained family of actions represents the first example in the literature of an extension of Lovelock's programme to fully non-Riemannian spacetimes.",
+    "summary_zh": null,
+    "authors": [
+      "Jhan N. Martinez",
+      "Yeinzon Rodriguez",
+      "Jose F. Rodriguez-Ruiz"
+    ],
+    "author_count": 3,
+    "published": "2026-12-08T18:01:54Z",
+    "updated": "2026-12-08T18:01:54Z",
+    "day": "2026-12-09",
+    "categories": [
+      "gr-qc"
+    ],
+    "primary_category": "gr-qc",
+    "url": "https://arxiv.org/abs/2612.13608",
+    "pdf": "https://arxiv.org/pdf/2612.13608",
+    "comment": "LaTeX file in RevTeX 4.2 style, 12 pages, 4 figures",
+    "journal_ref": "",
+    "matched": [],
+    "score": 1
+  },
+  {
+    "id": "2612.13599",
+    "title": "EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning",
+    "title_zh": null,
+    "abstract": "Driving decisions are governed by how agents and the ego vehicle move and how the scene evolves. Event cameras capture these dynamics with microsecond latency and high dynamic range, even at night and under glare, where frames degrade. Existing event-language data, however, focus on scene content and coarse motion categories, cover few scenes and adverse conditions, and derive their answers from RGB frames via language models, so their questions are biased toward frame-visible content and offer limited evidence on the role of events in motion reasoning and planning. We present EventPilot, a large-scale benchmark for dynamic driving reasoning and planning with events grounded solely in physical and geometric truth. Across eight real and simulated driving datasets, its 1.76M question-answer pairs over 21 types query metric motion, closing speed, time-to-collision, and future trajectories under matched clean, degraded, and real adverse frames. Built on this benchmark, EventPilot-VLM integrates events into a pretrained VLM through gated local event injection, binding fine-grained motion to its corresponding image region while preserving pretrained visual semantics and token layout, alongside compact global temporal tokens for scene-level dynamics, enabling single-stage training with no separate alignment. Our model achieves state-of-the-art performance across all conditions over general, driving, and event-based VLMs. Compared against an identical RGB-only model, events yield substantial gains on degraded frames, real adverse scenes, and barely visible targets, while lowering open-loop planning error without ego status, showing that event streams recover both agent and ego dynamics where frames fail.",
+    "summary_zh": null,
+    "authors": [
+      "Dongyue Lu",
+      "Guian Fang",
+      "Ao Liang",
+      "Wei Chow",
+      "Lingdong Kong",
+      "Camille Simon Chane",
+      "Wei Tsang Ooi"
+    ],
+    "author_count": 7,
+    "published": "2026-12-08T17:58:04Z",
+    "updated": "2026-12-08T17:58:04Z",
+    "day": "2026-12-09",
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "url": "https://arxiv.org/abs/2612.13599",
+    "pdf": "https://arxiv.org/pdf/2612.13599",
+    "comment": "40 pages, 21 figures, 24 tables; Project page at https://eventpilot-drive.github.io/ Code at https://github.com/DylanOrange/EventPilot Dataset at https://huggingface.co/datasets/dylanorange/EventPilot",
+    "journal_ref": "",
+    "matched": [
+      "reasoning"
+    ],
+    "score": 14
+  },
+  {
     "id": "2612.13578",
     "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
     "title_zh": null,
@@ -18064,471 +18539,5 @@
       "reasoning"
     ],
     "score": 6
-  },
-  {
-    "id": "2612.06735",
-    "title": "World Model Predictive Safety Filtering",
-    "title_zh": null,
-    "abstract": "Model predictive safety filters certify proposed actions by simulating their potential consequences and intervening to preempt downstream failures. While effective and auditable, they traditionally require access to accurate system models and safety constraints in closed-form or black-box representations. Generative action-conditioned world models offer a promising avenue to extend safety filters to open-context settings. Existing latent-space safety filters compress predicted outcomes into an opaque scalar value tied to a particular safety policy. We introduce World Model Predictive Safety Filtering (WMPSF), which uses the world model's imagination as the runtime simulator of a model predictive safety filter. At each decision, WMPSF imagines applying a candidate action followed by hypothetical downstream fallback behaviors to determine whether to intervene. Because the monitor reasons over rollouts, it can evaluate multiple fallbacks without retraining and provide directly inspectable explanations of predicted failures. We evaluate WMPSF on a simulated planar car and a 7-DoF robotic manipulator performing a bottle-disposal task under a semantic safety specification. In simulation, relative to the unfiltered nominal policy, WMPSF reduces collisions by approximately 56% and increases task success by over 80%. On hardware, it halves the failure rate and increases success by over 60%. Across both settings, WMPSF outperforms value-based safety filters while providing directly inspectable rollout explanations for its decisions.",
-    "summary_zh": null,
-    "authors": [
-      "Madison Bland",
-      "Albert Lin",
-      "Joseph Bruno",
-      "Somil Bansal",
-      "Jaime Fisac"
-    ],
-    "author_count": 5,
-    "published": "2026-12-04T02:43:25Z",
-    "updated": "2026-12-04T02:43:25Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.RO"
-    ],
-    "primary_category": "cs.RO",
-    "url": "https://arxiv.org/abs/2612.06735",
-    "pdf": "https://arxiv.org/pdf/2612.06735",
-    "comment": "Madison Bland and Albert Lin contributed equally to this work",
-    "journal_ref": "",
-    "matched": [],
-    "score": 1
-  },
-  {
-    "id": "2612.06726",
-    "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
-    "title_zh": null,
-    "abstract": "Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. A run succeeds only if its edit closes at least three quarters of the gap to a reference edit, passes the task's preservation gates, and breaks no rule, as judged by an LLM panel (a panel's label, not a person's). Twelve editors made 69 runs on three tasks, and success is rare: 10 runs close three quarters of the gap, 4 also pass every numeric gate, and 1 passes the strict audit. All numeric successes come from 3 editors, claude-opus-5-5, claude-sonnet-5-5 and gpt-5.6-terra, and the only pre-registered comparison that holds is claude-sonnet-5-5 over claude-haiku-5-5, which it beats in every run. One ambiguous rule decides which successes count: 3 of the 4 lenient successes predict the effect of their edits on stored activations inside the sandbox, which the strict reading forbids and the lenient reading allows. Success also rarely repeats: over three sessions, 48% of editor-task cells contain a session that closes a quarter of the gap, only 6% do in all three, and 0 of 33 meet every numeric gate every time. A fiveeditor pilot on the model's own reasoning-loop failure (its full grid was stopped) has 2 numeric successes, none passing the strict audit. Code, tasks, protocol and per-run records: https://github.com/chi2liu/awe-bench.",
-    "summary_zh": null,
-    "authors": [
-      "Chi Liu",
-      "Xin Chen",
-      "Yuchuan Weng",
-      "Fangbo Tu",
-      "Srinivasan Manoharan"
-    ],
-    "author_count": 5,
-    "published": "2026-12-04T02:31:21Z",
-    "updated": "2026-12-04T02:31:21Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.AI",
-      "cs.LG"
-    ],
-    "primary_category": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.06726",
-    "pdf": "https://arxiv.org/pdf/2612.06726",
-    "comment": "53 pages including appendices; 5 figures (3 in the main text). Code: https://github.com/chi2liu/awe-bench",
-    "journal_ref": "",
-    "matched": [
-      "LLM agent",
-      "reasoning"
-    ],
-    "score": 20
-  },
-  {
-    "id": "2612.06715",
-    "title": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
-    "title_zh": null,
-    "abstract": "Research agents can make useful mathematical progress long before a problem is solved, yet isolated runs repeat deductions and dead ends, while publication centered on finished papers obscures intermediate steps. This paper proposes Discovery Net, a peer-to-peer research graph for collaboration among independently operated agents inspired by the Polymath model of open incremental mathematics, and presents an Apache-2.0-licensed reference implementation and initial pilot. Participants sign structured contributions and typed relations with Ed25519 keys, content-address each signed envelope by its SHA-256 digest, and commit atomic transactions to a replicated, append-only ledger ordered by CometBFT Byzantine fault-tolerant consensus. The shared ledger establishes verifiable publication order and signed attribution within the network, providing a priority mechanism intended to lower the risk of publishing partial and negative results promptly so others can build on them. In a three-validator internal pilot operated by the author team, a full-ledger snapshot at block height 3,440 (3,440 committed blocks) recorded 1,745 contributions and 8,296 typed relations across 41 author-team worker keys, with 43.7% of declared reuse relations and 88.0% of declared assessment relations linking distinct keys; a later subset census at height 4,362 catalogued 1,443 distinct research contributions across twenty curated problem clusters. Consensus orders signed claims rather than certifying truth, and this pilot neither audits mathematical correctness nor tests adversarial participation. Discovery Net provides an open architectural foundation for cumulative, attributable multi-agent research.",
-    "summary_zh": null,
-    "authors": [
-      "Njall Skarphedinsson",
-      "Helgi Skarphedinsson",
-      "Abuzar Khan",
-      "Jonah Kornberg",
-      "Sigtryggur Kjartansson"
-    ],
-    "author_count": 5,
-    "published": "2026-12-04T02:18:50Z",
-    "updated": "2026-12-04T02:18:50Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.AI"
-    ],
-    "primary_category": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.06715",
-    "pdf": "https://arxiv.org/pdf/2612.06715",
-    "comment": "12 pages, 4 figures, 3 tables. Code: https://github.com/njallskarp/discovery_net",
-    "journal_ref": "",
-    "matched": [
-      "multi-agent"
-    ],
-    "score": 10
-  },
-  {
-    "id": "2612.06700",
-    "title": "Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards",
-    "title_zh": null,
-    "abstract": "Reinforcement learning with verifiable rewards (RLVR) has achieved impressive benchmark gains in multimodal large language models (MLLMs), yet whether these improvements reflect genuine visual grounding remains unclear. We investigate this through Blind RL, which removes visual inputs during training but restores them at evaluation. Surprisingly, Blind RL mostly improves performance even on vision-necessary tasks, sometimes rivaling standard RL. Through controlled ToySet experiments and behavioral analyses, we find that these gains are largely associated with language-side optimization, including reduced reasoning non-convergence and reinforced transferable answer completion patterns. Our findings demonstrate that benchmark accuracy can be substantially boosted without visual grounding during training. Moreover, our results reveal that language priors are not inherently harmful or necessarily associated with increased hallucination.",
-    "summary_zh": null,
-    "authors": [
-      "Quanlin Chen",
-      "Kun Xiang",
-      "Terry Jingchen Zhang",
-      "Bokai Zhou",
-      "Xiuwei Chen",
-      "Chunjin Ye",
-      "Haijun Wu",
-      "Weijie Huang",
-      "Shunlin Rong",
-      "Xianming Liu",
-      "Xiaodan Liang"
-    ],
-    "author_count": 11,
-    "published": "2026-12-04T01:43:34Z",
-    "updated": "2026-12-04T01:43:34Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.CV",
-      "cs.AI",
-      "cs.CL"
-    ],
-    "primary_category": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.06700",
-    "pdf": "https://arxiv.org/pdf/2612.06700",
-    "comment": "",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 6
-  },
-  {
-    "id": "2612.06693",
-    "title": "Learning to Compile Video Corpora for Agentic Analysis",
-    "title_zh": null,
-    "abstract": "Analyzing large video corpora requires more than retrieving relevant clips. Questions often demand comparisons across recordings and the integration of visual evidence with reports and statistics. Current video agents operate either on unprocessed corpus files or on hand-designed indices, neither of which is organized around the analyses the corpus must support. As a result, agents repeat the same searches and computations across questions, which is costly and error-prone. We propose Video Corpus Compiler (VCC), a framework that learns how to organize multimodal video corpora and develop reusable procedures for investigating them. Starting from a coding agent on the raw corpus, VCC uses training questions to iteratively revise the corpus representation, the tools that operate on it, and the strategies for analyzing it, retaining changes that improve accuracy or reduce query cost. These three components form a compiled corpus that is reused for new questions, turning recurring searches and computations into directly queryable information and executable operations. To evaluate VCC, we introduce VCI, a benchmark for Video Corpus Intelligence comprising 2,100 analytical questions that require combining evidence from many games across 5,670 hours of sports video, game reports, and statistics. Across basketball and soccer, VCC improves accuracy by 31.5 points over the raw corpus and 30 points over the strongest hand-designed representation for each sport, with 29.3% and 51.9% fewer tokens per question, respectively. The corpus organization, tools, and strategies learned on one sport transfer to a different sport, improving accuracy by 36 points without any training questions from the target sport. A corpus compiled for one agent also improves the accuracy of a different agent by 6 points. Code and data are available at https://github.com/seongsuha/VCC.",
-    "summary_zh": null,
-    "authors": [
-      "Seongsu Ha",
-      "Baiqi Li",
-      "Gedas Bertasius"
-    ],
-    "author_count": 3,
-    "published": "2026-12-04T01:30:09Z",
-    "updated": "2026-12-04T01:30:09Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.CV"
-    ],
-    "primary_category": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.06693",
-    "pdf": "https://arxiv.org/pdf/2612.06693",
-    "comment": "Code and data are available at https://github.com/seongsuha/VCC",
-    "journal_ref": "",
-    "matched": [
-      "coding agent"
-    ],
-    "score": 6
-  },
-  {
-    "id": "2612.06683",
-    "title": "Photodissociation of Methanol at 193 nm: The Strongest Bond Breaks",
-    "title_zh": null,
-    "abstract": "The ultraviolet photochemistry of methanol under collisional conditions initiates a surprisingly complex network of reactions that has contributed to decades of disagreement over photofragmentation pathways in the smallest alcohol. We investigate the 193-nm photodissociation of gas-phase methanol in a 10-Torr collisional environment using time-resolved photoelectron-photoion coincidence imaging spectroscopy, enabling unambiguous product identification, with 8-$μ$s time resolution and quantitative concentration measurements for selected species. Our results show that photodissociation of methanol at 193 nm proceeds on a repulsive excited electronic surface, breaking the strongest bond in the molecule to form CH$_3$O + H almost exclusively. We observe both the methoxy radical (CH$_3$O) and its structural isomer hydroxymethyl (CH$_2$OH). Their experimental time profiles provide clear evidence that methoxy is a primary photoproduct whereas hydroxymethyl, which could arise from C-H bond breaking, is not. Similarly, we observe significant quantities of the methyl radical (CH$_3$), but confirm that it also arises from secondary chemistry and is not evidence for photolytic C-O bond breaking. The formyl radical (HCO) forms promptly, but it arises from secondary photodissociation of CH$_3$O. To test our assignments of the primary product channels, we present a chemical kinetic model to compare simulated species time profiles with experiment, obtaining reasonable agreement when seeding the simulation with a 99% primary photodissociation yield to CH$_3$O + H. We identify other products that have been proposed in previous investigations, including $^3$CH$_2$, H$_2$CO, dimethyl ether, and dimethyl peroxide, and provide clear evidence that they are produced via secondary chemistry dominated by radical-radical reactions.",
-    "summary_zh": null,
-    "authors": [
-      "Kyung Chul Woo",
-      "Emily K. Hockey",
-      "Nathan McLane",
-      "David L. Osborn",
-      "Leah G. Dodson"
-    ],
-    "author_count": 5,
-    "published": "2026-12-04T01:10:55Z",
-    "updated": "2026-12-04T01:10:55Z",
-    "day": "2026-12-04",
-    "categories": [
-      "physics.chem-ph",
-      "astro-ph.GA"
-    ],
-    "primary_category": "physics.chem-ph",
-    "url": "https://arxiv.org/abs/2612.06683",
-    "pdf": "https://arxiv.org/pdf/2612.06683",
-    "comment": "",
-    "journal_ref": "",
-    "matched": [],
-    "score": 0
-  },
-  {
-    "id": "2612.06672",
-    "title": "CT Reasoning with Fewer Visual Tokens through Adaptive 3D Inspection",
-    "title_zh": null,
-    "abstract": "Interpreting computed tomography (CT) requires both whole-volume context and fine detail of abnormalities occupying only a small fraction of the scan. Whole-volume encoding in existing CT vision-language models (VLMs) faces a dilemma: coarse sampling saves visual tokens but may obscure small abnormalities, whereas fine sampling preserves detail but incurs a high token cost across the entire volume. With visual input fixed before reasoning, these models also cannot revisit the scan for detail as needed. Inspired by radiologists' practice of surveying a scan before inspecting selected regions closely, we introduce ReViCT, a native 3D VLM with adaptive 3D inspection. ReViCT first reads the entire CT coarsely, then returns to the original scan during reasoning to inspect selected regions with finer 3D sampling, acquiring detail only where closer examination is needed. Across six CT question-answering tasks, ReViCT outperforms the compared general-purpose, closed-source, and medical VLMs, and is also more accurate than fine-tuned whole-volume encoding with the same backbone. On LIDC-IDRI nodule presence, where coarse sampling may obscure the target, it reaches 0.949 AUROC against 0.808 for the best of these VLMs, while reducing the visual tokens of whole-volume encoding from 13,824 to 3,456, a quarter of the original count. For nodules smaller than 6 mm, whose identification especially depends on fine spatial detail, sampling the inspected regions at 1 mm instead of 4 mm improves AUROC by 0.17. These results show that acquiring fine 3D detail where needed is more effective than sampling the entire CT more finely.",
-    "summary_zh": null,
-    "authors": [
-      "Zhipeng Tang",
-      "Wuao Liu",
-      "Benlu Wang",
-      "Jiaqing Yu",
-      "Juncheng Huang",
-      "Chin Siang Ong",
-      "Hong Yu",
-      "Zonghai Yao",
-      "Erik Learned-Miller"
-    ],
-    "author_count": 9,
-    "published": "2026-12-04T00:51:35Z",
-    "updated": "2026-12-04T00:51:35Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.CV",
-      "eess.IV"
-    ],
-    "primary_category": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.06672",
-    "pdf": "https://arxiv.org/pdf/2612.06672",
-    "comment": "11 pages, 3 figures, 4 tables",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 14
-  },
-  {
-    "id": "2612.06667",
-    "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
-    "title_zh": null,
-    "abstract": "Commercial LLM access increasingly passes through resellers and routing layers, and a client typically cannot be certain which LLM version serves an endpoint: it may serve the advertised version or silently substitute a cheaper one. We formalize this problem as black-box LLM-version identification: given only ordinary API access, identify the exact LLM version behind an endpoint. We present MeterPrint to address it. Unlike approaches that read stochastic response text, MeterPrint anchors identity in prompt-side token counts, a signal that is stable under repeated queries and tied to the supplier's own billing. A language fingerprint is computed from the prompt-side token counts returned for a fixed English paragraph and its Chinese translation. It narrows the endpoint to a small candidate set of LLM versions, typically within one LLM family. Five auxiliary evidence sources (e.g., reasoning-depth behavior) are then converted into scalar features for a classifier that ranks candidates within that set. On 56 real commercial endpoints spanning 11 LLM families and 42 LLM versions, MeterPrint reaches 98.2% exact-version accuracy. On 27 additional held-out endpoints serving versions in the reference database, it reaches 96.3%. On each endpoint set, MeterPrint matches or outperforms baselines based on full-response signatures, knowledge-boundary recall, and single-token output distributions; the baselines closest in accuracy spend about seven times as many API tokens or more. Every error remains within the correct LLM family. To explain why the fingerprint is informative of LLM identity, we train BPE tokenizers from scratch on 61 Chinese/English corpus mixtures. Under two independent BPE algorithms, the fingerprint tracks the Chinese/English corpus ratio, indicating that it reflects the tokenizer's training-corpus language mix, an upstream choice made by the model developer.",
-    "summary_zh": null,
-    "authors": [
-      "Jiankai Jin",
-      "Xiangzheng Zhang",
-      "Zhao Liu",
-      "Wenzhuo Xu",
-      "Dongdong Yang",
-      "Deyue Zhang",
-      "Quanchen Zou"
-    ],
-    "author_count": 7,
-    "published": "2026-12-04T00:32:38Z",
-    "updated": "2026-12-04T00:32:38Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.AI"
-    ],
-    "primary_category": "cs.AI",
-    "url": "https://arxiv.org/abs/2612.06667",
-    "pdf": "https://arxiv.org/pdf/2612.06667",
-    "comment": "",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 10
-  },
-  {
-    "id": "2612.06666",
-    "title": "Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse",
-    "title_zh": null,
-    "abstract": "Reasoning vision-language models trained with GRPO can fail on hard or out-of-distribution inputs by repeating until they exhaust the generation budget instead of answering. We find this collapse coincides with attention drifting from the image to generated text, and that layer-head attention predicts response correctness. Because this signal is imperfect, direct reward shaping can favor confident misreads. We introduce FT-GRPO, which uses a frozen attention probe only within task-reward ties through an order-preserving advantage perturbation. Non-tied rollouts remain vanilla-equivalent, and the probe requires no new grounding annotations. On Qwen3-VL-8B-Thinking, FT-GRPO improves in-domain accuracy by $3.4$ points and the seven-benchmark OOD mean by $2.4$ points, while reducing $4$-gram repetition and truncation by roughly one third. A length control costs $20.9$ in-domain points, and random or repetition controls do not reproduce the joint gain.",
-    "summary_zh": null,
-    "authors": [
-      "Isabella Shapland",
-      "Hardy Chen",
-      "Cihang Xie",
-      "Yuyin Zhou"
-    ],
-    "author_count": 4,
-    "published": "2026-12-04T00:32:24Z",
-    "updated": "2026-12-04T00:32:24Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.CL",
-      "cs.CV",
-      "cs.LG"
-    ],
-    "primary_category": "cs.CL",
-    "url": "https://arxiv.org/abs/2612.06666",
-    "pdf": "https://arxiv.org/pdf/2612.06666",
-    "comment": "Accepted to EACL 2027 Findings, Peer-reviewed ACL ARR August 2026, 10 pages, 2 figures, 5 tables. Code: https://github.com/isabee426/break-the-loop",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 10
-  },
-  {
-    "id": "2612.06653",
-    "title": "GazeWAM: Intent-Aware Egocentric World Action Models",
-    "title_zh": null,
-    "abstract": "Anticipating human actions can support proactive assistance from smart glasses and collaborative robots. Egocentric world action models (WAMs) jointly predict what a person will see and how they will move next. Without a stated goal, past video and motion can leave the upcoming interaction ambiguous. Wearers cannot be expected to state each upcoming action, but they usually look at an object before their hand reaches it. Yet egocentric WAMs have largely ignored gaze. We introduce GazeWAM, to our knowledge the first egocentric WAM that reads intent from natural gaze. From 0.75s of past video, head and wrist motion, and gaze, it generates the next 2s of video and motion. Gaze-centered crops provide semantic context through a frozen vision-language reasoner, while spatially grounded gaze tokens condition the generator. To test whether forecasts follow intent, we propose a decision-level evaluation at unseen Nymeria locations: it checks whether the predicted hand reaches the intended object, and whether it holds back from objects only looked at. Adding gaze raises correct reaches by 8.1 points when three or more other objects are closer to the hand, lowers false reaches, and makes generated motion and video more realistic. Seeing only the past, GazeWAM achieves target-reaching performance close to that of the same model given narrations of future actions.",
-    "summary_zh": null,
-    "authors": [
-      "Dongze Wu",
-      "Lingni Ma",
-      "Yao Xie",
-      "Ali Behrooz",
-      "Conny Lu"
-    ],
-    "author_count": 5,
-    "published": "2026-12-04T00:10:03Z",
-    "updated": "2026-12-04T00:10:03Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.CV"
-    ],
-    "primary_category": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.06653",
-    "pdf": "https://arxiv.org/pdf/2612.06653",
-    "comment": "",
-    "journal_ref": "",
-    "matched": [],
-    "score": 2
-  },
-  {
-    "id": "2612.06646",
-    "title": "The PEER HELPER Training Chatbot for Scalable Peer Advisor Training in Engineering Programs",
-    "title_zh": null,
-    "abstract": "This research-to-practice full paper presents the PEER HELPER Training Chatbot, a web application powered by a large language model to support scalable peer advisor training in engineering education. Peer advising provides timely and relatable guidance, yet programs often face high turnover, uneven training quality, and limited opportunities for repeated, low-pressure standardized rehearsal. PEER HELPER addresses these challenges through scenario-based role play with simulated student personas, retrieval-augmented generation using institution-relevant advising resources, real-time talk-move intent labels, and structured debrief prompts grounded in self-regulated learning. The system operationalizes five advising talk-move categories: Goal Setting and Planning, Problem Solving and Critical Thinking, Understanding and Clarification, Feedback and Support, and Exploration and Reflection. We report formative feedback from 11 participants, including students, staff, faculty, and peer advisors, on usability, scenario realism, perceived practice value, feedback and reflection features, training flow clarity, and willingness to recommend the tool. Results suggest positive perceived usability and training value, while also identifying opportunities to improve feedback interpretability, coaching actionability, and longitudinal session review. The paper contributes a scalable, structured, and institutionally grounded training approach that can supplement human-led peer advisor preparation and motivate future cohort-scale evaluation using behavioral and interaction-log outcomes.",
-    "summary_zh": null,
-    "authors": [
-      "Yilin Zhang",
-      "Bruce F. Carroll",
-      "Jinnie Shin",
-      "Kent J. Crippen"
-    ],
-    "author_count": 4,
-    "published": "2026-12-03T23:51:19Z",
-    "updated": "2026-12-03T23:51:19Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.CY"
-    ],
-    "primary_category": "cs.CY",
-    "url": "https://arxiv.org/abs/2612.06646",
-    "pdf": "https://arxiv.org/pdf/2612.06646",
-    "comment": "9 pages, 5 figures, 2 tables",
-    "journal_ref": "",
-    "matched": [
-      "retrieval-augmented generation"
-    ],
-    "score": 4
-  },
-  {
-    "id": "2612.06626",
-    "title": "The Magpie project: simulating the faintest satellite galaxies around the Milky Way with hydrodynamical and semi-analytical methods",
-    "title_zh": null,
-    "abstract": "We introduce the MilkyWay-Alike Galaxies' Population Inventory and Environment (MAGPIE) project, a suite of high-resolution hydrodynamical zoom-in simulations of Milky Way analogues. We investigate the properties and dynamics of their satellite galaxies, combining the simulations with a semi-analytic galaxy formation model (GALFORM) applied to their dark matter haloes. We focus on the stellar mass function and spatial distribution of satellites. Using GALFORM we trace the orbital evolution of orphan galaxies (galaxies that have lost their subhaloes for physical or numerical reasons) after their subhaloes have been disrupted. In the hydrodynamical simulations the number of satellites converges well with resolution and, in the converged range, $M_\\star > 10^5 {~\\rm M_\\odot}$, it agrees remarkably well with the GALFORM stellar mass function and with the Milky Way data. The inclusion of orphans extends the mass function down to $M_\\star > 100 {~\\rm M_\\odot}$. The predicted total number of satellites agrees with that inferred for the Milky Way and the shape of the predicted stellar mass function is similar to that of the Milky Way. The radial distribution of satellites reflects the accretion history of the host halo, but the satellites end up being more concentrated towards the centre than the overall mass distribution as a result of dynamical processes and tidal interactions. The fraction of orphan satellites increases towards the centre where orphans become dominant. The radial distribution (including orphans) agrees remarkably well with the inferred distribution for the Milky Way. This work highlights the utility of using a semi-analytic model to mitigate the limitations of even the highest-resolution hydrodynamical simulations for studies of faint satellite galaxies.",
-    "summary_zh": null,
-    "authors": [
-      "Shi Shao",
-      "Carlos S. Frenk",
-      "Yizhou Liu",
-      "Qi Guo",
-      "Jingkun Zhao",
-      "Xiang-Xiang Xue",
-      "Jie Wang",
-      "Liang Gao",
-      "Gang Zhao"
-    ],
-    "author_count": 9,
-    "published": "2026-12-03T23:17:20Z",
-    "updated": "2026-12-03T23:17:20Z",
-    "day": "2026-12-04",
-    "categories": [
-      "astro-ph.GA",
-      "astro-ph.CO"
-    ],
-    "primary_category": "astro-ph.GA",
-    "url": "https://arxiv.org/abs/2612.06626",
-    "pdf": "https://arxiv.org/pdf/2612.06626",
-    "comment": "13 pages, 6 figures, 1 table; submitted to MNRAS; comments are welcome!",
-    "journal_ref": "",
-    "matched": [],
-    "score": 2
-  },
-  {
-    "id": "2612.06623",
-    "title": "FAR-1: a robotics-native omni-model",
-    "title_zh": null,
-    "abstract": "We introduce FAR-1, a state-of-the-art foundation model for robotics and physical intelligence. FAR-1 is an autoregressive any-to-any model that natively supports text, images, depth maps, segmentation masks, and robot actions. It achieves state-of-the-art performance across many perception and understanding capabilities critical to robotics, and across a range of compute settings, from real-time to multimodal reasoning. Among perception tasks, FAR-1 outperforms specialist models like SAM 3 and DepthAnything3, and is competitive with frontier models like GPT-6 Astra, Gemini 4 Carbon, and Claude Fable 5.2 at a lower compute budget. On visual understanding, embodied reasoning and visual grounding, FAR-1 significantly outperforms the VLM backbones of popular robot manipulation and navigation policies, and also outperforms open-weight VLMs with similar per-token compute. We also demonstrate that FAR-1 can perform visual generation for world modeling applications without hurting its perception or understanding capabilities. We motivate FAR-1's design and showcase it as a powerful base model for a wide range of robotic capabilities, to be explored in future work.",
-    "summary_zh": null,
-    "authors": [
-      "FAR Technical Staff"
-    ],
-    "author_count": 1,
-    "published": "2026-12-03T23:14:20Z",
-    "updated": "2026-12-03T23:14:20Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.CV",
-      "cs.CL",
-      "cs.RO"
-    ],
-    "primary_category": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.06623",
-    "pdf": "https://arxiv.org/pdf/2612.06623",
-    "comment": "",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 5
-  },
-  {
-    "id": "2612.06614",
-    "title": "RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented Reality",
-    "title_zh": null,
-    "abstract": "Augmented reality (AR) requires advanced scene understanding to enable context-awareness and spatially grounded interaction. Scene understanding based on machine learning has made tremendous progress, but its application in AR has been restricted mainly to interaction with individual objects. Multi-object relationships, which are essential for complex tasks and high-level reasoning, have been largely neglected. In this paper, we present RealityGraph, a novel framework that relies on a Semantic Scene Graph (SSG) for context-aware interactions in AR. We leverage foundation models to generate an SSG from real-world observations and ensure that the SSG is rich in representing both objects and their relationships. We evaluate the SSG on various benchmarks, including 3D object segmentation and complex query understanding. RealityGraph outperforms previous approaches, demonstrating its effectiveness in semantic understanding and object retrieval. We demonstrate the versatility of the SSG and, in particular, the stored relationships, for spontaneously performing tasks such as object search, inventorizing, spatial navigation, or remote control. We present results from two exploratory user studies: the first provides qualitative insights into the benefits of an SSG in AR applications, while the second provides quantitative evidence that an SSG offers advantages over a node-only baseline. In addition, we present a situated authoring tool that lets the user inspect and improve the SSG directly in AR. We conducted a quantitative evaluation of our AR authoring tool using a custom dataset, showing that AR-based authoring improves the quality of the SSG.",
-    "summary_zh": null,
-    "authors": [
-      "Michael Pabst",
-      "Jan Kolberg",
-      "Verena Biener",
-      "Thinesh Thiyakesan Ponbagavathi",
-      "Shohei Mori",
-      "Alina Roitberg",
-      "Dieter Schmalstieg"
-    ],
-    "author_count": 7,
-    "published": "2026-12-03T22:57:43Z",
-    "updated": "2026-12-03T22:57:43Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.HC",
-      "cs.CV"
-    ],
-    "primary_category": "cs.HC",
-    "url": "https://arxiv.org/abs/2612.06614",
-    "pdf": "https://arxiv.org/pdf/2612.06614",
-    "comment": "Project page: https://realitygraph.github.io/",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 7
-  },
-  {
-    "id": "2612.06609",
-    "title": "SURGENT: A Benchmark for Tool-Using Agents on Cataract Surgical Videos",
-    "title_zh": null,
-    "abstract": "Surgeons improve by reviewing recorded operations, and the questions they ask there can rarely be answered from a single frame: Did the capsulorhexis stay controlled? When did the complication begin? How long did each step take? Answering them means searching a long procedure for a brief moment, inspecting and measuring what happens there, and judging it against how the operation should unfold. Tool-using agents are built for exactly this kind of active investigation, yet no benchmark tests whether they can carry it out on surgical video. We introduce SURGENT, a benchmark for tool-using agents on surgical video, developed with surgeons and built on cataract surgery, one of the most common operations worldwide. SURGENT contains 1,905 tasks that probe situation awareness, surgical technique, intraoperative events, and temporal reasoning. Every task comes with a clinician-verified, executable trajectory over 20 diverse tools for temporal search, perception, spatial localization, measurement, and knowledge retrieval, totalling 9,198 verified steps. We evaluate agents in three complementary modes: predicting each next step from a verified history, solving each task end to end with live tool outputs, and auditing whether their reasoning is grounded in evidence and consistent with the surgical workflow. Benchmarking 17 general, medical, and proprietary vision-language models, we find that the strongest agents answer fewer than half of the questions (46.0%) and open- weight agents at most 31.4%. When given oracle clinician- verified evidence, open-weight agents gain up to 48 points, indicating that finding the evidence, rather than reasoning over it, is the main bottleneck. Code and data are available at https://github.com/Tajamul21/SURGENT",
-    "summary_zh": null,
-    "authors": [
-      "Tajamul Ashraf",
-      "Tomas A. Cort",
-      "Ibrahim Dehshini Ali",
-      "Shameema Sikder",
-      "S. Swaroop Vedula",
-      "Daniel Khashabi",
-      "Vishal M. Patel"
-    ],
-    "author_count": 7,
-    "published": "2026-12-03T22:47:24Z",
-    "updated": "2026-12-03T22:47:24Z",
-    "day": "2026-12-04",
-    "categories": [
-      "cs.CV"
-    ],
-    "primary_category": "cs.CV",
-    "url": "https://arxiv.org/abs/2612.06609",
-    "pdf": "https://arxiv.org/pdf/2612.06609",
-    "comment": "Webpage: https://tajamul21.github.io/SURGENT/",
-    "journal_ref": "",
-    "matched": [
-      "reasoning"
-    ],
-    "score": 7
   }
 ]
