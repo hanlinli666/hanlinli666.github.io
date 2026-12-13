@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-13T06:23:25Z",
+  "run_at": "2026-12-13T08:32:05Z",
   "stages": {
     "sources": 34,
-    "sources_ok": 31,
-    "raw": 632,
-    "after_keywords": 35,
-    "merged": 635,
+    "sources_ok": 28,
+    "raw": 572,
+    "after_keywords": 31,
+    "merged": 631,
     "written": 600,
-    "body_filled": 0,
-    "new_today": 44
+    "body_filled": 3,
+    "new_today": 63
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
       "ok": true,
       "raw": 20,
       "kept": 0,
-      "ms": 553,
+      "ms": 2091,
       "mirror": "https://hub.slarker.me",
       "error": ""
     },
@@ -26,23 +26,23 @@
       "id": "miit-yjzj",
       "name": "工信部·意见征集",
       "level": "L1",
-      "ok": true,
-      "raw": 19,
+      "ok": false,
+      "raw": 0,
       "kept": 0,
-      "ms": 36128,
-      "mirror": "https://hub.slarker.me",
-      "error": ""
+      "ms": 62124,
+      "mirror": "",
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/miit/yjzj :: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "miit-zcwj",
       "name": "工信部·政策文件",
       "level": "L1",
-      "ok": true,
-      "raw": 10,
+      "ok": false,
+      "raw": 0,
       "kept": 0,
-      "ms": 7308,
-      "mirror": "https://hub.slarker.me",
-      "error": ""
+      "ms": 64029,
+      "mirror": "",
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/miit/zcwj :: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "mofcom-home",
@@ -51,7 +51,7 @@
       "ok": true,
       "raw": 7,
       "kept": 0,
-      "ms": 571,
+      "ms": 727,
       "mirror": "",
       "error": ""
     },
@@ -72,8 +72,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 5,
-      "ms": 43440,
+      "kept": 2,
+      "ms": 610,
       "mirror": "https://rsshub.rssforever.com",
       "error": ""
     },
@@ -84,7 +84,7 @@
       "ok": true,
       "raw": 20,
       "kept": 1,
-      "ms": 16,
+      "ms": 113,
       "mirror": "",
       "error": ""
     },
@@ -92,12 +92,12 @@
       "id": "cls-telegraph",
       "name": "财联社·电报",
       "level": "L2",
-      "ok": true,
-      "raw": 20,
-      "kept": 3,
-      "ms": 250,
-      "mirror": "https://hub.slarker.me",
-      "error": ""
+      "ok": false,
+      "raw": 0,
+      "kept": 0,
+      "ms": 62690,
+      "mirror": "",
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/cls/telegraph :: HTTP Error 503: Service Unavailable"
     },
     {
       "id": "deepmind",
@@ -106,7 +106,7 @@
       "ok": true,
       "raw": 15,
       "kept": 1,
-      "ms": 87,
+      "ms": 108,
       "mirror": "",
       "error": ""
     },
@@ -114,12 +114,12 @@
       "id": "geekpark",
       "name": "极客公园",
       "level": "L2",
-      "ok": true,
-      "raw": 30,
+      "ok": false,
+      "raw": 0,
       "kept": 0,
-      "ms": 15012,
+      "ms": 68645,
       "mirror": "",
-      "error": ""
+      "error": "GET failed after 1 attempts: https://www.geekpark.net/rss :: The read operation timed out"
     },
     {
       "id": "google-ai",
@@ -128,7 +128,7 @@
       "ok": true,
       "raw": 15,
       "kept": 4,
-      "ms": 120,
+      "ms": 269,
       "mirror": "",
       "error": ""
     },
@@ -138,8 +138,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 1,
-      "ms": 1702,
+      "kept": 0,
+      "ms": 1462,
       "mirror": "",
       "error": ""
     },
@@ -150,7 +150,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 1339,
+      "ms": 1433,
       "mirror": "",
       "error": "HTTP Error 404: Not Found"
     },
@@ -161,7 +161,7 @@
       "ok": true,
       "raw": 40,
       "kept": 8,
-      "ms": 509,
+      "ms": 476,
       "mirror": "",
       "error": ""
     },
@@ -171,8 +171,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 0,
-      "ms": 2847,
+      "kept": 2,
+      "ms": 5569,
       "mirror": "",
       "error": ""
     },
@@ -183,7 +183,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 43,
+      "ms": 98,
       "mirror": "",
       "error": ""
     },
@@ -194,7 +194,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 25,
+      "ms": 61,
       "mirror": "",
       "error": ""
     },
@@ -205,7 +205,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 218,
+      "ms": 309,
       "mirror": "",
       "error": ""
     },
@@ -216,7 +216,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 1608,
+      "ms": 1875,
       "mirror": "",
       "error": ""
     },
@@ -227,7 +227,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 1050,
+      "ms": 702,
       "mirror": "",
       "error": ""
     },
@@ -238,7 +238,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 2030,
+      "ms": 1307,
       "mirror": "",
       "error": ""
     },
@@ -249,7 +249,7 @@
       "ok": true,
       "raw": 20,
       "kept": 5,
-      "ms": 21,
+      "ms": 56,
       "mirror": "",
       "error": ""
     },
@@ -259,8 +259,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 0,
-      "ms": 1097,
+      "kept": 1,
+      "ms": 1297,
       "mirror": "",
       "error": ""
     },
@@ -268,12 +268,12 @@
       "id": "tmtpost",
       "name": "钛媒体",
       "level": "L2",
-      "ok": false,
-      "raw": 0,
-      "kept": 0,
-      "ms": 31068,
+      "ok": true,
+      "raw": 19,
+      "kept": 1,
+      "ms": 3678,
       "mirror": "",
-      "error": "GET failed after 1 attempts: https://www.tmtpost.com/rss.xml :: The read operation timed out"
+      "error": ""
     },
     {
       "id": "verge-ai",
@@ -282,7 +282,7 @@
       "ok": true,
       "raw": 10,
       "kept": 1,
-      "ms": 11,
+      "ms": 56,
       "mirror": "",
       "error": ""
     },
@@ -293,7 +293,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 267,
+      "ms": 120,
       "mirror": "",
       "error": "GET failed after 1 attempts: https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30 :: <urlopen error [Errno -2] Name or service not known>"
     },
@@ -304,7 +304,7 @@
       "ok": true,
       "raw": 50,
       "kept": 0,
-      "ms": 37085,
+      "ms": 3027,
       "mirror": "https://rsshub.rssforever.com",
       "error": ""
     },
@@ -315,7 +315,7 @@
       "ok": true,
       "raw": 12,
       "kept": 0,
-      "ms": 925,
+      "ms": 1073,
       "mirror": "",
       "error": ""
     },
@@ -325,8 +325,8 @@
       "level": "L3",
       "ok": true,
       "raw": 13,
-      "kept": 1,
-      "ms": 78,
+      "kept": 0,
+      "ms": 4377,
       "mirror": "",
       "error": ""
     },
@@ -336,8 +336,8 @@
       "level": "L3",
       "ok": true,
       "raw": 50,
-      "kept": 4,
-      "ms": 931,
+      "kept": 3,
+      "ms": 1625,
       "mirror": "",
       "error": ""
     },
@@ -348,7 +348,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 21,
+      "ms": 54,
       "mirror": "",
       "error": ""
     },
@@ -359,7 +359,7 @@
       "ok": true,
       "raw": 20,
       "kept": 0,
-      "ms": 54,
+      "ms": 90,
       "mirror": "",
       "error": ""
     },
@@ -370,7 +370,7 @@
       "ok": true,
       "raw": 50,
       "kept": 1,
-      "ms": 815,
+      "ms": 595,
       "mirror": "",
       "error": ""
     },
@@ -380,18 +380,18 @@
       "level": "L3",
       "ok": true,
       "raw": 30,
-      "kept": 0,
-      "ms": 607,
+      "kept": 1,
+      "ms": 1083,
       "mirror": "",
       "error": ""
     }
   ],
   "events": {
-    "run_at": "2026-12-13T06:25:15Z",
+    "run_at": "2026-12-13T08:32:07Z",
     "items": 600,
     "events": 260,
-    "translated": 1,
-    "new_today": 42,
+    "translated": 0,
+    "new_today": 56,
     "model": "glm-4.7-flash"
   }
 }
