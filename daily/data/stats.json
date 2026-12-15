@@ -1,26 +1,26 @@
 {
-  "run_at": "2026-12-15T11:22:32Z",
+  "run_at": "2026-12-15T15:14:18Z",
   "stages": {
     "sources": 34,
-    "sources_ok": 29,
-    "raw": 584,
-    "after_keywords": 69,
-    "merged": 669,
+    "sources_ok": 30,
+    "raw": 605,
+    "after_keywords": 47,
+    "merged": 647,
     "written": 600,
-    "body_filled": 12,
-    "new_today": 118
+    "body_filled": 8,
+    "new_today": 150
   },
   "sources": [
     {
       "id": "gov-zuixin",
       "name": "国务院·最新政策",
       "level": "L1",
-      "ok": false,
-      "raw": 0,
+      "ok": true,
+      "raw": 20,
       "kept": 0,
-      "ms": 93843,
-      "mirror": "",
-      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/zhengce/zuixin :: HTTP Error 503: Service Unavailable"
+      "ms": 40566,
+      "mirror": "https://hub.slarker.me",
+      "error": ""
     },
     {
       "id": "miit-yjzj",
@@ -29,9 +29,9 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 94920,
+      "ms": 120740,
       "mirror": "",
-      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/miit/yjzj :: HTTP Error 503: Service Unavailable"
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/miit/yjzj :: The read operation timed out"
     },
     {
       "id": "miit-zcwj",
@@ -40,7 +40,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 49995,
+      "ms": 24343,
       "mirror": "https://hub.slarker.me",
       "error": ""
     },
@@ -51,7 +51,7 @@
       "ok": true,
       "raw": 7,
       "kept": 0,
-      "ms": 3895,
+      "ms": 290,
       "mirror": "",
       "error": ""
     },
@@ -62,7 +62,7 @@
       "ok": true,
       "raw": 16,
       "kept": 0,
-      "ms": 1200,
+      "ms": 1958,
       "mirror": "",
       "error": ""
     },
@@ -72,8 +72,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 1,
-      "ms": 831,
+      "kept": 5,
+      "ms": 486,
       "mirror": "https://rsshub.rssforever.com",
       "error": ""
     },
@@ -84,7 +84,7 @@
       "ok": true,
       "raw": 20,
       "kept": 0,
-      "ms": 147,
+      "ms": 21,
       "mirror": "",
       "error": ""
     },
@@ -94,8 +94,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 2,
-      "ms": 514,
+      "kept": 1,
+      "ms": 214,
       "mirror": "https://hub.slarker.me",
       "error": ""
     },
@@ -106,7 +106,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 186,
+      "ms": 668,
       "mirror": "",
       "error": ""
     },
@@ -117,7 +117,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 1012,
+      "ms": 3960,
       "mirror": "",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -127,8 +127,8 @@
       "level": "L2",
       "ok": true,
       "raw": 15,
-      "kept": 0,
-      "ms": 267,
+      "kept": 2,
+      "ms": 123,
       "mirror": "",
       "error": ""
     },
@@ -138,8 +138,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 8,
-      "ms": 1241,
+      "kept": 1,
+      "ms": 870,
       "mirror": "",
       "error": ""
     },
@@ -150,7 +150,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 1275,
+      "ms": 1126,
       "mirror": "",
       "error": "HTTP Error 404: Not Found"
     },
@@ -160,8 +160,8 @@
       "level": "L2",
       "ok": true,
       "raw": 40,
-      "kept": 13,
-      "ms": 362,
+      "kept": 10,
+      "ms": 315,
       "mirror": "",
       "error": ""
     },
@@ -171,8 +171,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 9,
-      "ms": 9945,
+      "kept": 7,
+      "ms": 4042,
       "mirror": "",
       "error": ""
     },
@@ -183,7 +183,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 106,
+      "ms": 57,
       "mirror": "",
       "error": ""
     },
@@ -194,7 +194,7 @@
       "ok": true,
       "raw": 10,
       "kept": 1,
-      "ms": 122,
+      "ms": 16,
       "mirror": "",
       "error": ""
     },
@@ -205,7 +205,7 @@
       "ok": true,
       "raw": 15,
       "kept": 1,
-      "ms": 297,
+      "ms": 209,
       "mirror": "",
       "error": ""
     },
@@ -215,8 +215,8 @@
       "level": "L2",
       "ok": true,
       "raw": 10,
-      "kept": 7,
-      "ms": 4243,
+      "kept": 0,
+      "ms": 2111,
       "mirror": "",
       "error": ""
     },
@@ -227,7 +227,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 2048,
+      "ms": 800,
       "mirror": "",
       "error": ""
     },
@@ -238,7 +238,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 1440,
+      "ms": 1654,
       "mirror": "",
       "error": ""
     },
@@ -248,8 +248,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 4,
-      "ms": 78,
+      "kept": 8,
+      "ms": 22,
       "mirror": "",
       "error": ""
     },
@@ -260,7 +260,7 @@
       "ok": true,
       "raw": 20,
       "kept": 0,
-      "ms": 1092,
+      "ms": 694,
       "mirror": "",
       "error": ""
     },
@@ -269,9 +269,9 @@
       "name": "钛媒体",
       "level": "L2",
       "ok": true,
-      "raw": 16,
-      "kept": 6,
-      "ms": 3367,
+      "raw": 17,
+      "kept": 2,
+      "ms": 3042,
       "mirror": "",
       "error": ""
     },
@@ -281,8 +281,8 @@
       "level": "L2",
       "ok": true,
       "raw": 10,
-      "kept": 0,
-      "ms": 104,
+      "kept": 2,
+      "ms": 19,
       "mirror": "",
       "error": ""
     },
@@ -293,7 +293,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 49,
+      "ms": 267,
       "mirror": "",
       "error": "GET failed after 1 attempts: https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30 :: <urlopen error [Errno -2] Name or service not known>"
     },
@@ -304,8 +304,8 @@
       "ok": true,
       "raw": 50,
       "kept": 2,
-      "ms": 50097,
-      "mirror": "https://rsshub.rssforever.com",
+      "ms": 99680,
+      "mirror": "https://hub.slarker.me",
       "error": ""
     },
     {
@@ -314,8 +314,8 @@
       "level": "L3",
       "ok": true,
       "raw": 11,
-      "kept": 1,
-      "ms": 154,
+      "kept": 0,
+      "ms": 1379,
       "mirror": "",
       "error": ""
     },
@@ -325,8 +325,8 @@
       "level": "L3",
       "ok": true,
       "raw": 20,
-      "kept": 3,
-      "ms": 5367,
+      "kept": 0,
+      "ms": 62,
       "mirror": "",
       "error": ""
     },
@@ -336,8 +336,8 @@
       "level": "L3",
       "ok": true,
       "raw": 50,
-      "kept": 5,
-      "ms": 1623,
+      "kept": 3,
+      "ms": 337,
       "mirror": "",
       "error": ""
     },
@@ -348,7 +348,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 87,
+      "ms": 23,
       "mirror": "",
       "error": ""
     },
@@ -359,7 +359,7 @@
       "ok": true,
       "raw": 20,
       "kept": 1,
-      "ms": 91,
+      "ms": 187,
       "mirror": "",
       "error": ""
     },
@@ -369,8 +369,8 @@
       "level": "L3",
       "ok": true,
       "raw": 50,
-      "kept": 0,
-      "ms": 681,
+      "kept": 1,
+      "ms": 497,
       "mirror": "",
       "error": ""
     },
@@ -380,18 +380,18 @@
       "level": "L3",
       "ok": true,
       "raw": 29,
-      "kept": 5,
-      "ms": 1515,
+      "kept": 0,
+      "ms": 648,
       "mirror": "",
       "error": ""
     }
   ],
   "events": {
-    "run_at": "2026-12-15T11:22:50Z",
+    "run_at": "2026-12-15T15:15:00Z",
     "items": 600,
     "events": 260,
-    "translated": 5,
-    "new_today": 124,
+    "translated": 14,
+    "new_today": 158,
     "model": "glm-4.7-flash"
   }
 }
