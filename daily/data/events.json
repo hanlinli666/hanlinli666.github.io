@@ -1,5 +1,310 @@
 [
   {
+    "id": "e_3c67592268",
+    "title_zh": "大模型多轮对话上下文管理：滑动窗口、Token 预算与摘要压缩的实现对比",
+    "event_summary": "大模型接口是无状态的，多轮对话全靠每次把历史消息带上，聊久了要么超长报错，要么又慢又贵。本文对比 4 种上下文管理策略：全量发送、固定轮数、Token 预算裁剪、摘要 + 最近几轮，并给出可直接使用的 JS 实现。 优点是简单，模型能看到完整上下文。缺点也很明显：上下文无限增长，迟早超长；而且每轮都要为前面所有内容付费，第 50 轮的请求要把前 49 轮再读一遍。…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "大模型"
+    ],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": "2026-12-16T17:03:44Z",
+    "published": "2026-12-16T17:03:44Z",
+    "primary_url": "https://juejin.cn/post/7719405653012217890",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "大模型多轮对话上下文管理：滑动窗口、Token 预算与摘要压缩的实现对比",
+        "url": "https://juejin.cn/post/7719405653012217890",
+        "published": "2026-12-16T17:03:44Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_7d6adafceb",
+    "title_zh": "如何为 Agent 编写好用的工具：核心原理与实战拆解",
+    "event_summary": "借助模型上下文协议（Model Context Protocol，简称 MCP），我们可以为大语言模型（LLM）Agent 装上几十甚至上百个工具，去解决真实世界里的复杂任务。但问题也随之而来： 怎样才能让这些工具真正趁手好用、发挥出最大威力？ 在这篇文章中，我们将分享 Anthropic 在各类 Agent…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "Agent + 工具"
+    ],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": "2026-12-16T17:03:44Z",
+    "published": "2026-12-16T17:03:44Z",
+    "primary_url": "https://juejin.cn/post/7719391659331584000",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "如何为 Agent 编写好用的工具：核心原理与实战拆解",
+        "url": "https://juejin.cn/post/7719391659331584000",
+        "published": "2026-12-16T17:03:44Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_43063a6306",
+    "title_zh": "据悉OpenAI高管曾讨论最早2月提交IPO文件",
+    "event_summary": "【据悉OpenAI高管曾讨论最早2月提交IPO文件】财联社12月17日电，据报道，OpenAI高管曾讨论春季IPO事宜，讨论过最快2月份递交IPO申请。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "OpenAI"
+    ],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": null,
+    "published": "2026-12-16T16:49:06Z",
+    "primary_url": "https://www.cls.cn/detail/2564291",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "据悉OpenAI高管曾讨论最早2月提交IPO文件",
+        "url": "https://www.cls.cn/detail/2564291",
+        "published": "2026-12-16T16:49:06Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_b58f395e0b",
+    "title_zh": "OpenAI 认为智能体需要变得更简单",
+    "event_summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and -…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": null,
+    "published": "2026-12-16T16:33:19Z",
+    "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "The Verge AI",
+        "level": "L2",
+        "title": "OpenAI 认为智能体需要变得更简单",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "published": "2026-12-16T16:33:19Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_8396fd0ce3",
+    "title_zh": "高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议",
+    "event_summary": "【高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议】财联社12月17日电，Anthropic PBC正与贷款机构洽谈筹集约170亿美元资金，用于购买英伟达芯片。这将是英伟达今年早些时候宣布的5000亿美元合作计划下的首笔此类交易。据知情人士透露，高盛集团、阿波罗全球管理和黑石集团正就安排这笔芯片交易进行磋商。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "Anthropic"
+    ],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": null,
+    "published": "2026-12-16T16:21:06Z",
+    "primary_url": "https://www.cls.cn/detail/2564288",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议",
+        "url": "https://www.cls.cn/detail/2564288",
+        "published": "2026-12-16T16:21:06Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_f314c16795",
+    "title_zh": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+    "event_summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium ，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。 模型定价： 输入：每百万 Tokens 6 美元 （IT之家注：现汇率约合 40.3 元人民币） 输出：每百万 Tokens 30 美元 （现汇率约合…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": null,
+    "published": "2026-12-16T16:16:02Z",
+    "primary_url": "https://www.ithome.com/1/043/183.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+        "url": "https://www.ithome.com/1/043/183.htm",
+        "published": "2026-12-16T16:16:02Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_221c2491a9",
+    "title_zh": "财联社12月17日电，据报道，美国启动一项计划，监测人工智能如何影响经济。劳工部将与Anthropic、英伟达等多家公司合作。",
+    "event_summary": "财联社12月17日电，据报道，美国启动一项计划，监测人工智能如何影响经济。劳工部将与Anthropic、英伟达等多家公司合作。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "人工智能"
+    ],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": null,
+    "published": "2026-12-16T16:09:50Z",
+    "primary_url": "https://www.cls.cn/detail/2564285",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "财联社12月17日电，据报道，美国启动一项计划，监测人工智能如何影响经济。劳工部将与Anthropic、英伟达等多家公司合作。",
+        "url": "https://www.cls.cn/detail/2564285",
+        "published": "2026-12-16T16:09:50Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_486cd75f8f",
+    "title_zh": "利用 Gemini Titanium 推进前沿网络防御",
+    "event_summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Distinguished Research Scientist, Google DeepMind The world has seen a surge in AI-assisted…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": "2026-12-16T16:03:28Z",
+    "published": "2026-12-16T16:00:35Z",
+    "primary_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "source_count": 3,
+    "links": [
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "谷歌推出Gemini Titanium",
+        "url": "https://www.cls.cn/detail/2564266",
+        "published": "2026-12-16T16:03:09Z"
+      },
+      {
+        "source": "Google DeepMind",
+        "level": "L2",
+        "title": "利用 Gemini Titanium 推进前沿网络防御",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "published": "2026-12-16T16:00:35Z"
+      },
+      {
+        "source": "Hacker News",
+        "level": "L3",
+        "title": "Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "published": "2026-12-16T16:03:28Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_69edeba3e5",
+    "title_zh": "财联社12月16日电，Arm称，正与合作伙伴共同推进模型硬件标准在更多设备及开发者工具中的应用，并为开源该标准做准备。",
+    "event_summary": "财联社12月16日电，Arm称，正与合作伙伴共同推进模型硬件标准在更多设备及开发者工具中的应用，并为开源该标准做准备。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "模型 + 开源"
+    ],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": null,
+    "published": "2026-12-16T15:59:28Z",
+    "primary_url": "https://www.cls.cn/detail/2564250",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "财联社12月16日电，Arm称，正与合作伙伴共同推进模型硬件标准在更多设备及开发者工具中的应用，并为开源该标准做准备。",
+        "url": "https://www.cls.cn/detail/2564250",
+        "published": "2026-12-16T15:59:28Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_7ed0983a6a",
+    "title_zh": "财联社12月16日电，美国30年期国债收益率上涨6个基点，升至日内高点5.29%。",
+    "event_summary": "财联社12月16日电，美国30年期国债收益率上涨6个基点，升至日内高点5.29%。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "国债"
+    ],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": null,
+    "published": "2026-12-16T15:22:25Z",
+    "primary_url": "https://www.cls.cn/detail/2564238",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "财联社12月16日电，美国30年期国债收益率上涨6个基点，升至日内高点5.29%。",
+        "url": "https://www.cls.cn/detail/2564238",
+        "published": "2026-12-16T15:22:25Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_07fc61cf5d",
+    "title_zh": "Opensky – OpenAI Skydive 的开源替代方案",
+    "event_summary": "Opensky is a free AI desktop agent for macOS, Windows and Linux. Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Use ChatGPT through…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "OpenAI"
+    ],
+    "first_seen_at": "2026-12-16T17:03:44Z",
+    "hot_seen_at": "2026-12-16T15:19:06Z",
+    "published": "2026-12-16T15:19:06Z",
+    "primary_url": "https://github.com/saadkamal/opensky",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "Hacker News",
+        "level": "L3",
+        "title": "Opensky – OpenAI Skydive 的开源替代方案",
+        "url": "https://github.com/saadkamal/opensky",
+        "published": "2026-12-16T15:19:06Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
     "id": "e_d6e8f221d6",
     "title_zh": "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？",
     "event_summary": "最近 DeepSeek-V4.1-Flash-1214 等新模型迭代，一个很明显的变化是生成速度飙得极快，峰值已经逼近 500 tokens/s，不少本地推理或专用芯片甚至开始讨论一千甚至上万 tokens/s的速度了。 但人眼正常阅读速度也就每秒十几个字，连 200 tokens/s 都早就看不过来了。现在每次发新模型，大家基本只盯着 Benchmark 跑分和榜单排名，很少认真讨论速度。继续把推理速度卷到 500…",
@@ -53,7 +358,7 @@
   },
   {
     "id": "e_09e0afba49",
-    "title_zh": "Ramp’s valuation nearly doubles in six months with $3B raise",
+    "title_zh": "Ramp 估值在 6 个月内几乎翻倍，融资 30 亿美元",
     "event_summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -69,16 +374,16 @@
       {
         "source": "TechCrunch AI",
         "level": "L2",
-        "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+        "title": "Ramp 估值在 6 个月内几乎翻倍，融资 30 亿美元",
         "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
         "published": "2026-12-16T15:54:58Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_abd11cb3bd",
-    "title_zh": "Photoshop and Lightroom will let you disable generative AI",
+    "title_zh": "Photoshop 和 Lightroom 将允许你禁用生成式 AI",
     "event_summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features…",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -94,19 +399,19 @@
       {
         "source": "The Verge AI",
         "level": "L2",
-        "title": "Photoshop and Lightroom will let you disable generative AI",
+        "title": "Photoshop 和 Lightroom 将允许你禁用生成式 AI",
         "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
         "published": "2026-12-16T15:45:27Z"
       },
       {
         "source": "TechCrunch AI",
         "level": "L2",
-        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "title": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI",
         "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
         "published": "2026-12-16T14:00:00Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_5fa920abce",
@@ -162,7 +467,7 @@
   },
   {
     "id": "e_389fc7a534",
-    "title_zh": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "title_zh": "Meta 在 180 亿美元和解后增加青少年安全功能，包括 15 分钟休息提醒",
     "event_summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -178,12 +483,12 @@
       {
         "source": "TechCrunch AI",
         "level": "L2",
-        "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+        "title": "Meta 在 180 亿美元和解后增加青少年安全功能，包括 15 分钟休息提醒",
         "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
         "published": "2026-12-16T15:34:04Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_c3cc3d9031",
@@ -295,7 +600,7 @@
   },
   {
     "id": "e_04eaf1bdfd",
-    "title_zh": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+    "title_zh": "中国称特朗普和习近平同意在芯片方面“合作”",
     "event_summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -313,12 +618,12 @@
       {
         "source": "Ars Technica",
         "level": "L2",
-        "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "title": "中国称特朗普和习近平同意在芯片方面“合作”",
         "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
         "published": "2026-12-16T15:14:56Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_bbc2090d89",
@@ -455,7 +760,7 @@
   },
   {
     "id": "e_a37920c922",
-    "title_zh": "The Download: The internet’s bot takeover and introducing AI @ Work",
+    "title_zh": "下载：互联网机器人的接管与介绍 AI @ Work",
     "event_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never…",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -471,12 +776,12 @@
       {
         "source": "MIT Technology Review",
         "level": "L2",
-        "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+        "title": "下载：互联网机器人的接管与介绍 AI @ Work",
         "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
         "published": "2026-12-16T14:10:00Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_76d68e0ca6",
@@ -532,7 +837,7 @@
   },
   {
     "id": "e_e5d3209b73",
-    "title_zh": "Modernizing enterprise infrastructure for AI",
+    "title_zh": "为 AI 现代化企业基础设施",
     "event_summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that…",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -548,12 +853,12 @@
       {
         "source": "MIT Technology Review",
         "level": "L2",
-        "title": "Modernizing enterprise infrastructure for AI",
+        "title": "为 AI 现代化企业基础设施",
         "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
         "published": "2026-12-16T13:30:00Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_697e252691",
@@ -634,7 +939,7 @@
   },
   {
     "id": "e_c08d0e268c",
-    "title_zh": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "title_zh": "各州起诉 AI 公司，要求停止“极度危险”的 AI 开发",
     "event_summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a…",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -650,12 +955,12 @@
       {
         "source": "The Verge AI",
         "level": "L2",
-        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+        "title": "各州起诉 AI 公司，要求停止“极度危险”的 AI 开发",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
         "published": "2026-12-16T13:13:06Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_7310ebc14f",
@@ -693,7 +998,7 @@
   },
   {
     "id": "e_466db88afb",
-    "title_zh": "Making data security an advantage in the AI era",
+    "title_zh": "在 AI 时代将数据安全转化为优势",
     "event_summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming…",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -709,16 +1014,16 @@
       {
         "source": "MIT Technology Review",
         "level": "L2",
-        "title": "Making data security an advantage in the AI era",
+        "title": "在 AI 时代将数据安全转化为优势",
         "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
         "published": "2026-12-16T13:00:00Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_3e457bc640",
-    "title_zh": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+    "title_zh": "ChatGPT 的 Skydive 是 AI 计算机未来的狂野愿景",
     "event_summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how…",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -734,12 +1039,12 @@
       {
         "source": "The Verge AI",
         "level": "L2",
-        "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+        "title": "ChatGPT 的 Skydive 是 AI 计算机未来的狂野愿景",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
         "published": "2026-12-16T13:00:00Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_2e5cd64aa6",
@@ -903,7 +1208,7 @@
   },
   {
     "id": "e_cae0bbd1e3",
-    "title_zh": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+    "title_zh": "他的律师是 ChatGPT，他何时可以展示机密证据",
     "event_summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -919,16 +1224,16 @@
       {
         "source": "Ars Technica",
         "level": "L2",
-        "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+        "title": "他的律师是 ChatGPT，他何时可以展示机密证据",
         "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
         "published": "2026-12-16T12:15:53Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_91d0dd82b0",
-    "title_zh": "AI shopping is glitchy, messy, and maybe great for business",
+    "title_zh": "AI 购物存在故障、混乱，但这可能对商业有利",
     "event_summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the…",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -944,12 +1249,12 @@
       {
         "source": "The Verge AI",
         "level": "L2",
-        "title": "AI shopping is glitchy, messy, and maybe great for business",
+        "title": "AI 购物存在故障、混乱，但这可能对商业有利",
         "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
         "published": "2026-12-16T12:00:00Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_04e27e1680",
@@ -1061,7 +1366,7 @@
   },
   {
     "id": "e_f539c31fd3",
-    "title_zh": "Introducing AI @ Work",
+    "title_zh": "介绍 AI @ Work",
     "event_summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the…",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -1077,12 +1382,12 @@
       {
         "source": "MIT Technology Review",
         "level": "L2",
-        "title": "Introducing AI @ Work",
+        "title": "介绍 AI @ Work",
         "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
         "published": "2026-12-16T10:00:00Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_2ed28f7035",
@@ -2073,7 +2378,7 @@
   },
   {
     "id": "e_8d286c5d2a",
-    "title_zh": "AI attack tools are making margin calls on tech debt",
+    "title_zh": "AI 攻击工具正在对技术债务进行追加保证金通知",
     "event_summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks.…",
     "source_level": "L3",
     "policy_stage": "不适用",
@@ -2089,16 +2394,16 @@
       {
         "source": "Hacker News",
         "level": "L3",
-        "title": "AI attack tools are making margin calls on tech debt",
+        "title": "AI 攻击工具正在对技术债务进行追加保证金通知",
         "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
         "published": "2026-12-16T03:26:39Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_467051d5f6",
-    "title_zh": "Way faster lossless compression with LLMs",
+    "title_zh": "使用 LLM 实现更快的无损压缩",
     "event_summary": "We’re about to be swamped with agent logs. The agent logs OpenAI reported in the HuggingFace incident were ~10,000x the size of all Wikipedia text . Outside frontier labs, agent logs that are used…",
     "source_level": "L3",
     "policy_stage": "不适用",
@@ -2114,12 +2419,12 @@
       {
         "source": "Hacker News",
         "level": "L3",
-        "title": "Way faster lossless compression with LLMs",
+        "title": "使用 LLM 实现更快的无损压缩",
         "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
         "published": "2026-12-16T01:42:12Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_939eff62a2",
@@ -2142,8 +2447,8 @@
         "source": "今日头条热榜",
         "level": "L3",
         "title": "特朗普：美国愿向中国出口更多芯片",
-        "url": "https://www.toutiao.com/trending/7719755409858235945/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719755409858235945%22%2C%22hot_board_impr_id%22%3A%2220261217000013E27713F01402EE2478E1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7719755409858235945",
-        "published": "2026-12-16T16:01:33Z"
+        "url": "https://www.toutiao.com/trending/7719755409858235945/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719755409858235945%22%2C%22hot_board_impr_id%22%3A%2220261217010247467F55758DF8C54316A6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7719755409858235945",
+        "published": "2026-12-16T17:03:44Z"
       },
       {
         "source": "百度热搜",
@@ -2700,7 +3005,7 @@
   },
   {
     "id": "e_bdbf3bef21",
-    "title_zh": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "title_zh": "Meta 在强制下线 WhatsApp 上的 Instinct 后将 Muse 带到印度",
     "event_summary": "Muse app will be available only on iOS in India at launch",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -2716,12 +3021,12 @@
       {
         "source": "TechCrunch AI",
         "level": "L2",
-        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "title": "Meta 在强制下线 WhatsApp 上的 Instinct 后将 Muse 带到印度",
         "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
         "published": "2026-12-16T03:42:00Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_b0c33a3814",
@@ -3578,114 +3883,6 @@
     "needs_translation": false
   },
   {
-    "id": "e_6f00d0bb6e",
-    "title_zh": "前微软 Windows Phone 负责人乔北峰携子做“科学实验”：用 AI 整合跨平台聊天记录",
-    "event_summary": "IT之家 12 月 16 日消息，据外媒 The Verge 今天（16 日）凌晨报道，微软前高管乔北峰与儿子亚历山大共同开发了一款应用 ——Galileo，希望 把散落在各个平台上的聊天记录汇集成一个数据库 ，方便用户随时调用其中的信息，或围绕这些内容提问。 IT之家注：乔北峰曾负责微软 Windows Phone 和 Windows 10 的用户体验，2023 年退休。 他与在斯坦福大学攻读硕士学位的儿子亚历山大借助…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "AI + 应用"
-    ],
-    "first_seen_at": "2026-12-16T01:06:05Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T00:23:20Z",
-    "primary_url": "https://www.ithome.com/1/042/546.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "前微软 Windows Phone 负责人乔北峰携子做“科学实验”：用 AI 整合跨平台聊天记录",
-        "url": "https://www.ithome.com/1/042/546.htm",
-        "published": "2026-12-16T00:23:20Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_196afdb6dc",
-    "title_zh": "美联储威廉姆斯：预计人工智能建设将持续推进",
-    "event_summary": "美联储威廉姆斯表示，预计人工智能建设将持续推进，并将成为推动良好增长的重要动力；网络安全始终是关注重点，值得思考。（财联社）",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "人工智能"
-    ],
-    "first_seen_at": "2026-12-16T01:06:05Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T00:22:09Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4114153389704967",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "美联储威廉姆斯：预计人工智能建设将持续推进",
-        "url": "https://www.36kr.com/newsflashes/4114153389704967",
-        "published": "2026-12-16T00:22:09Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_c8e3b64705",
-    "title_zh": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
-    "event_summary": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常 · 国行 Switch 将于 12 月 31 日停止维修 · 问界新 M7 上市，增程版 28.98 万元起 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "DeepSeek"
-    ],
-    "first_seen_at": "2026-12-16T01:06:05Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T00:18:55Z",
-    "primary_url": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "爱范儿",
-        "level": "L2",
-        "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
-        "url": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
-        "published": "2026-12-16T00:18:55Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_33de0c204b",
-    "title_zh": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
-    "event_summary": "IT之家 12 月 16 日消息，OpenAI 工程师 @samirism 昨日（12 月 15 日）在 X 平台发布推文，称应用户反馈需求，更新 dotmail 功能， 让 ChatGPT dot 可以代表用户主动向他人发送电子邮件。 IT之家曾于本月报道，OpenAI 推出 dotmail 功能，为 AI 智能体 dot 配备专属的电子邮箱地址。用户可以直接通过邮件向它们派发任务、转发消息，或者将它们添加到邮件会话中。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "智能体"
-    ],
-    "first_seen_at": "2026-12-16T01:06:05Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T00:14:21Z",
-    "primary_url": "https://www.ithome.com/1/042/545.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
-        "url": "https://www.ithome.com/1/042/545.htm",
-        "published": "2026-12-16T00:14:21Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
     "id": "e_784e80ccae",
     "title_zh": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
     "event_summary": "IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告， 分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互数据 ，数据源覆盖 151 个国家 / 地区及超过 1500 个州、省和地区，规模达 1.0 版本的 4 倍。 IT之家附该报告核心数据如下： 一、年轻人引领全球 AI 普及 该报告数据显示，全球已有近 100 个国家 / 地区进入…",
@@ -3741,7 +3938,7 @@
   },
   {
     "id": "e_ee80c8b267",
-    "title_zh": "Go Contributions in the LLM Era",
+    "title_zh": "LLM 时代的 Go 贡献",
     "event_summary": "The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have…",
     "source_level": "L3",
     "policy_stage": "不适用",
@@ -3757,12 +3954,12 @@
       {
         "source": "Hacker News",
         "level": "L3",
-        "title": "Go Contributions in the LLM Era",
+        "title": "LLM 时代的 Go 贡献",
         "url": "https://go.dev/blog/llm-era",
         "published": "2026-12-15T14:53:47Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_4003730d8f",
@@ -3841,7 +4038,7 @@
   },
   {
     "id": "e_ff2380d1c0",
-    "title_zh": "Gemini Decision 2: A frontier decision model",
+    "title_zh": "Gemini Decision 2：一个前沿决策模型",
     "event_summary": "Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10…",
     "source_level": "L2",
     "policy_stage": "不适用",
@@ -3857,12 +4054,12 @@
       {
         "source": "Google DeepMind",
         "level": "L2",
-        "title": "Gemini Decision 2: A frontier decision model",
+        "title": "Gemini Decision 2：一个前沿决策模型",
         "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
         "published": "2026-12-15T09:55:26Z"
       }
     ],
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "id": "e_b998739adf",
@@ -6702,195 +6899,6 @@
         "title": "投资日历：周二资本市场大事提醒",
         "url": "https://www.cls.cn/detail/2562101",
         "published": "2026-12-15T00:04:51Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_f4a7ae2f23",
-    "title_zh": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
-    "event_summary": "· 法拉第未来拟整体出售汽车业务，贾跃亭称辜负了投资人的信任 · 豆包手机助手将下线系统级智能体服务，努比亚客服回应两款手机补偿方案 · 希捷未来四个季度的机械硬盘产能已售罄 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "智能体"
-    ],
-    "first_seen_at": "2026-12-15T00:17:57Z",
-    "hot_seen_at": null,
-    "published": "2026-12-15T00:04:35Z",
-    "primary_url": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "爱范儿",
-        "level": "L2",
-        "title": "早报｜DeepSeek V4.1 Flash更新，昇腾参与训练/OpenAI推出Skydive：开口就能操作Mac/苹果国行AI正式上线",
-        "url": "https://www.ifanr.com/1701326?utm_source=rss&utm_medium=rss&utm_campaign",
-        "published": "2026-12-15T00:04:35Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_52946fda6b",
-    "title_zh": "OpenAI发布新模型，32只概念股12月以来日均成交额环比增长10%以上",
-    "event_summary": "为保障您的访问安全，系统正在检测当前网络环境，该过程通常需要几秒钟，请耐心等待",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "OpenAI"
-    ],
-    "first_seen_at": "2026-12-15T00:17:57Z",
-    "hot_seen_at": null,
-    "published": "2026-12-15T00:02:35Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4112720939648772",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "OpenAI发布新模型，32只概念股12月以来日均成交额环比增长10%以上",
-        "url": "https://www.36kr.com/newsflashes/4112720939648772",
-        "published": "2026-12-15T00:02:35Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_791ce84455",
-    "title_zh": "险资谋划2027年投资：看好A股估值优势，聚焦“六张网”等领域",
-    "event_summary": "临近年底，保险资金正筹谋2027年投资机会。近日从业内交流了解到，部分险资机构认为在经历今年的大幅波动后，A股市场估值水平处于历史相对低位，明年具有较好投资机会，将重点投资“六张网”、AI应用、消费等领域。（上证报）",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "AI + 应用"
-    ],
-    "first_seen_at": "2026-12-15T00:17:57Z",
-    "hot_seen_at": null,
-    "published": "2026-12-15T00:00:46Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4112719737325313",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "险资谋划2027年投资：看好A股估值优势，聚焦“六张网”等领域",
-        "url": "https://www.36kr.com/newsflashes/4112719737325313",
-        "published": "2026-12-15T00:00:46Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_0f90db2031",
-    "title_zh": "谷歌发布新版Gemini智能体",
-    "event_summary": "当地时间12月14日，谷歌发布面向个人用户的新版Gemini智能体。这款智能体依托持续对话线程，无需反复切换模式：用户可以查询信息、交办购票、比价、致电商家咨询等任务，交由它在后台执行。它会在每天早晨推送个性化简报，汇总优先事项、日程冲突以及邮箱重点更新；仅在必要时主动提醒，例如账单逾期预警、日程重复安排、待回复紧急邮件等。智能体运行时会以动态图标直观展示状态，可切换为Gmail、日历、购物等对应应用标识。新版智能体即日起面向美国、加拿…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "智能体"
-    ],
-    "first_seen_at": "2026-12-15T00:17:57Z",
-    "hot_seen_at": null,
-    "published": "2026-12-14T23:59:39Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4112717700924933",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "谷歌发布新版Gemini智能体",
-        "url": "https://www.36kr.com/newsflashes/4112717700924933",
-        "published": "2026-12-14T23:59:39Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_b7904c4bf4",
-    "title_zh": "苹果无限期推迟手表AI对话功能",
-    "event_summary": "苹果公司周一宣布，因隐私问题担忧，无限期推迟智能手表上的Siri Recap和Live Rewind功能，以便进一步完善并回应客户和更广泛社区的反馈。这两项人工智能特性原本计划随watchOS 27.3更新在本周发布，可让手表收听对话并生成要点总结或前15秒的转录文本。（财联社）",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "人工智能"
-    ],
-    "first_seen_at": "2026-12-15T00:17:57Z",
-    "hot_seen_at": null,
-    "published": "2026-12-14T23:54:46Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4112712092174087",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "苹果无限期推迟手表AI对话功能",
-        "url": "https://www.36kr.com/newsflashes/4112712092174087",
-        "published": "2026-12-14T23:54:46Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_8374727e36",
-    "title_zh": "财联社12月15日电，日本10年期国债收益率下跌3.5个基点至2.5%。",
-    "event_summary": "财联社12月15日电，日本10年期国债收益率下跌3.5个基点至2.5%。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "国债"
-    ],
-    "first_seen_at": "2026-12-15T00:17:57Z",
-    "hot_seen_at": null,
-    "published": "2026-12-14T23:53:38Z",
-    "primary_url": "https://www.cls.cn/detail/2562103",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "财联社·电报",
-        "level": "L2",
-        "title": "财联社12月15日电，日本10年期国债收益率下跌3.5个基点至2.5%。",
-        "url": "https://www.cls.cn/detail/2562103",
-        "published": "2026-12-14T23:53:38Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_be6a3870cb",
-    "title_zh": "中信建投：美联储加息路径逐渐清晰，黄金股底部抬升",
-    "event_summary": "36氪获悉，中信建投研报指出，12月美联储如期兑现25bp加息至4.00%—4.25%，点阵图2027年利率预测较9月大幅上调显鹰派，经过累计50bp加息过后，叠加11月美国通胀环比下降，2027年加息2次的路径逐渐清晰，金价底部也有望随之探明。金价目前面临的不确定性冲击来自于美国科技股的动荡引发的流动性冲击的可能，类似于10月，若再出现，金价难免承压。但若出现则直接映射经济增长预期的破坏，货币收紧也将放缓，那么，黄金在受冲击过后仍是市…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "美联储"
-    ],
-    "first_seen_at": "2026-12-15T00:17:57Z",
-    "hot_seen_at": null,
-    "published": "2026-12-14T23:52:13Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4112711331104260",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "中信建投：美联储加息路径逐渐清晰，黄金股底部抬升",
-        "url": "https://www.36kr.com/newsflashes/4112711331104260",
-        "published": "2026-12-14T23:52:13Z"
       }
     ],
     "needs_translation": false

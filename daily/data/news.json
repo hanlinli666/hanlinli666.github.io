@@ -1,5 +1,192 @@
 [
   {
+    "title": "大模型多轮对话上下文管理：滑动窗口、Token 预算与摘要压缩的实现对比",
+    "link": "https://juejin.cn/post/7719405653012217890",
+    "published": "2026-12-16T17:03:44Z",
+    "source": "掘金热榜",
+    "summary": "大模型接口是无状态的，多轮对话全靠每次把历史消息带上，聊久了要么超长报错，要么又慢又贵。本文对比 4 种上下文管理策略：全量发送、固定轮数、Token 预算裁剪、摘要 + 最近几轮，并给出可直接使用的 JS 实现。 优点是简单，模型能看到完整上下文。缺点也很明显：上下文无限增长，迟早超长；而且每轮都要为前面所有内容付费，第 50 轮的请求要把前 49 轮再读一遍。…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7719405653012217890",
+    "day": "2026-12-17",
+    "matched": [
+      "大模型"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "如何为 Agent 编写好用的工具：核心原理与实战拆解",
+    "link": "https://juejin.cn/post/7719391659331584000",
+    "published": "2026-12-16T17:03:44Z",
+    "source": "掘金热榜",
+    "summary": "借助模型上下文协议（Model Context Protocol，简称 MCP），我们可以为大语言模型（LLM）Agent 装上几十甚至上百个工具，去解决真实世界里的复杂任务。但问题也随之而来： 怎样才能让这些工具真正趁手好用、发挥出最大威力？ 在这篇文章中，我们将分享 Anthropic 在各类 Agent…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7719391659331584000",
+    "day": "2026-12-17",
+    "matched": [
+      "Agent + 工具"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "特朗普：美国愿向中国出口更多芯片",
+    "link": "https://www.toutiao.com/trending/7719755409858235945/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719755409858235945%22%2C%22hot_board_impr_id%22%3A%2220261217010247467F55758DF8C54316A6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7719755409858235945",
+    "published": "2026-12-16T17:03:44Z",
+    "source": "今日头条热榜",
+    "summary": "",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "toutiao-hot",
+    "id": "https://toutiao.com/trending/7719755409858235945?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719755409858235945%22%2C%22hot_board_impr_id%22%3A%2220261217010247467F55758DF8C54316A6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7719755409858235945",
+    "day": "2026-12-17",
+    "matched": [
+      "芯片 + 出口"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "OpenAI：如人类跟不上AI就该放慢研发",
+    "link": "https://www.toutiao.com/trending/7719873707312680474/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719873707312680474%22%2C%22hot_board_impr_id%22%3A%2220261217010247467F55758DF8C54316A6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22OpenAI%EF%BC%9A%E5%A6%82%E4%BA%BA%E7%B1%BB%E8%B7%9F%E4%B8%8D%E4%B8%8AAI%E5%B0%B1%E8%AF%A5%E6%94%BE%E6%85%A2%E7%A0%94%E5%8F%91%22%7D&rank=&style_id=40132&topic_id=7719873707312680474",
+    "published": "2026-12-16T17:03:44Z",
+    "source": "今日头条热榜",
+    "summary": "",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "toutiao-hot",
+    "id": "https://toutiao.com/trending/7719873707312680474?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719873707312680474%22%2C%22hot_board_impr_id%22%3A%2220261217010247467F55758DF8C54316A6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22OpenAI%EF%BC%9A%E5%A6%82%E4%BA%BA%E7%B1%BB%E8%B7%9F%E4%B8%8D%E4%B8%8AAI%E5%B0%B1%E8%AF%A5%E6%94%BE%E6%85%A2%E7%A0%94%E5%8F%91%22%7D&rank=&style_id=40132&topic_id=7719873707312680474",
+    "day": "2026-12-17",
+    "matched": [
+      "OpenAI"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "据悉OpenAI高管曾讨论最早2月提交IPO文件",
+    "link": "https://www.cls.cn/detail/2564291",
+    "published": "2026-12-16T16:49:06Z",
+    "source": "财联社·电报",
+    "summary": "【据悉OpenAI高管曾讨论最早2月提交IPO文件】财联社12月17日电，据报道，OpenAI高管曾讨论春季IPO事宜，讨论过最快2月份递交IPO申请。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2564291",
+    "day": "2026-12-17",
+    "matched": [
+      "OpenAI"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "published": "2026-12-16T16:33:19Z",
+    "source": "The Verge AI",
+    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and -…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "verge-ai",
+    "id": "https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "day": "2026-12-17",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议",
+    "link": "https://www.cls.cn/detail/2564288",
+    "published": "2026-12-16T16:21:06Z",
+    "source": "财联社·电报",
+    "summary": "【高盛、阿波罗考虑为Anthropic达成170亿美元芯片债务协议】财联社12月17日电，Anthropic PBC正与贷款机构洽谈筹集约170亿美元资金，用于购买英伟达芯片。这将是英伟达今年早些时候宣布的5000亿美元合作计划下的首笔此类交易。据知情人士透露，高盛集团、阿波罗全球管理和黑石集团正就安排这笔芯片交易进行磋商。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2564288",
+    "day": "2026-12-17",
+    "matched": [
+      "Anthropic"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+    "link": "https://www.ithome.com/1/043/183.htm",
+    "published": "2026-12-16T16:16:02Z",
+    "source": "IT之家",
+    "summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium ，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。 模型定价： 输入：每百万 Tokens 6 美元 （IT之家注：现汇率约合 40.3 元人民币） 输出：每百万 Tokens 30 美元 （现汇率约合…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/043/183.htm",
+    "day": "2026-12-17",
+    "matched": [
+      "/\\bAI\\b/"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "财联社12月17日电，据报道，美国启动一项计划，监测人工智能如何影响经济。劳工部将与Anthropic、英伟达等多家公司合作。",
+    "link": "https://www.cls.cn/detail/2564285",
+    "published": "2026-12-16T16:09:50Z",
+    "source": "财联社·电报",
+    "summary": "财联社12月17日电，据报道，美国启动一项计划，监测人工智能如何影响经济。劳工部将与Anthropic、英伟达等多家公司合作。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2564285",
+    "day": "2026-12-17",
+    "matched": [
+      "人工智能"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "Gemini Titanium",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "published": "2026-12-16T16:03:28Z",
+    "source": "Hacker News",
+    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Distinguished Research Scientist, Google DeepMind The world has seen a surge in AI-assisted…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "hn-frontpage",
+    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "day": "2026-12-17",
+    "matched": [
+      "Gemini"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "谷歌推出Gemini Titanium",
+    "link": "https://www.cls.cn/detail/2564266",
+    "published": "2026-12-16T16:03:09Z",
+    "source": "财联社·电报",
+    "summary": "【谷歌推出Gemini Titanium】财联社12月17日电，谷歌推出Gemini Titanium，称这是具备最先进网络防御性能的前沿网络安全模型。Gemini Titanium定价为每百万输入次元6美元，每百万输出次元30美元。通过新的Fairwind Beacon层级，已获批合作伙伴可使用Titanium。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2564266",
+    "day": "2026-12-17",
+    "matched": [
+      "Gemini"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
     "title": "shanraisshan/claude-code-best-practice",
     "link": "https://github.com/shanraisshan/claude-code-best-practice",
     "published": "2026-12-16T16:01:33Z",
@@ -153,6 +340,57 @@
     "first_seen": "2026-12-16T16:01:33Z"
   },
   {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "published": "2026-12-16T16:00:35Z",
+    "source": "Google DeepMind",
+    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Distinguished Research Scientist, Google DeepMind The world has seen a surge in AI-assisted…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "deepmind",
+    "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "day": "2026-12-17",
+    "matched": [
+      "*"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "财联社12月16日电，Arm称，正与合作伙伴共同推进模型硬件标准在更多设备及开发者工具中的应用，并为开源该标准做准备。",
+    "link": "https://www.cls.cn/detail/2564250",
+    "published": "2026-12-16T15:59:28Z",
+    "source": "财联社·电报",
+    "summary": "财联社12月16日电，Arm称，正与合作伙伴共同推进模型硬件标准在更多设备及开发者工具中的应用，并为开源该标准做准备。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2564250",
+    "day": "2026-12-16",
+    "matched": [
+      "模型 + 开源"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "published": "2026-12-16T15:54:59Z",
+    "source": "Hacker News",
+    "summary": "",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "hn-frontpage",
+    "id": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+    "day": "2026-12-16",
+    "matched": [
+      "/\\bAI\\b/"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
     "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
     "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
     "published": "2026-12-16T15:54:58Z",
@@ -270,6 +508,40 @@
       "原油"
     ],
     "first_seen": "2026-12-16T16:01:33Z"
+  },
+  {
+    "title": "财联社12月16日电，美国30年期国债收益率上涨6个基点，升至日内高点5.29%。",
+    "link": "https://www.cls.cn/detail/2564238",
+    "published": "2026-12-16T15:22:25Z",
+    "source": "财联社·电报",
+    "summary": "财联社12月16日电，美国30年期国债收益率上涨6个基点，升至日内高点5.29%。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2564238",
+    "day": "2026-12-16",
+    "matched": [
+      "国债"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
+  },
+  {
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "link": "https://github.com/saadkamal/opensky",
+    "published": "2026-12-16T15:19:06Z",
+    "source": "Hacker News",
+    "summary": "Opensky is a free AI desktop agent for macOS, Windows and Linux. Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Use ChatGPT through…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "hn-frontpage",
+    "id": "https://github.com/saadkamal/opensky",
+    "day": "2026-12-16",
+    "matched": [
+      "OpenAI"
+    ],
+    "first_seen": "2026-12-16T17:03:44Z"
   },
   {
     "title": "谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能",
@@ -2631,74 +2903,6 @@
     "day": "2026-12-16",
     "matched": [
       "大模型"
-    ],
-    "first_seen": "2026-12-16T01:06:05Z"
-  },
-  {
-    "title": "前微软 Windows Phone 负责人乔北峰携子做“科学实验”：用 AI 整合跨平台聊天记录",
-    "link": "https://www.ithome.com/1/042/546.htm",
-    "published": "2026-12-16T00:23:20Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 16 日消息，据外媒 The Verge 今天（16 日）凌晨报道，微软前高管乔北峰与儿子亚历山大共同开发了一款应用 ——Galileo，希望 把散落在各个平台上的聊天记录汇集成一个数据库 ，方便用户随时调用其中的信息，或围绕这些内容提问。 IT之家注：乔北峰曾负责微软 Windows Phone 和 Windows 10 的用户体验，2023 年退休。 他与在斯坦福大学攻读硕士学位的儿子亚历山大借助…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/042/546.htm",
-    "day": "2026-12-16",
-    "matched": [
-      "AI + 应用"
-    ],
-    "first_seen": "2026-12-16T01:06:05Z"
-  },
-  {
-    "title": "美联储威廉姆斯：预计人工智能建设将持续推进",
-    "link": "https://www.36kr.com/newsflashes/4114153389704967",
-    "published": "2026-12-16T00:22:09Z",
-    "source": "36氪·快讯",
-    "summary": "美联储威廉姆斯表示，预计人工智能建设将持续推进，并将成为推动良好增长的重要动力；网络安全始终是关注重点，值得思考。（财联社）",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "36kr-flash",
-    "id": "https://36kr.com/newsflashes/4114153389704967",
-    "day": "2026-12-16",
-    "matched": [
-      "人工智能"
-    ],
-    "first_seen": "2026-12-16T01:06:05Z"
-  },
-  {
-    "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
-    "link": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "2026-12-16T00:18:55Z",
-    "source": "爱范儿",
-    "summary": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常 · 国行 Switch 将于 12 月 31 日停止维修 · 问界新 M7 上市，增程版 28.98 万元起 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ifanr",
-    "id": "https://ifanr.com/1701805",
-    "day": "2026-12-16",
-    "matched": [
-      "DeepSeek"
-    ],
-    "first_seen": "2026-12-16T01:06:05Z"
-  },
-  {
-    "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
-    "link": "https://www.ithome.com/1/042/545.htm",
-    "published": "2026-12-16T00:14:21Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 16 日消息，OpenAI 工程师 @samirism 昨日（12 月 15 日）在 X 平台发布推文，称应用户反馈需求，更新 dotmail 功能， 让 ChatGPT dot 可以代表用户主动向他人发送电子邮件。 IT之家曾于本月报道，OpenAI 推出 dotmail 功能，为 AI 智能体 dot 配备专属的电子邮箱地址。用户可以直接通过邮件向它们派发任务、转发消息，或者将它们添加到邮件会话中。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/042/545.htm",
-    "day": "2026-12-16",
-    "matched": [
-      "智能体"
     ],
     "first_seen": "2026-12-16T01:06:05Z"
   },
@@ -9992,210 +10196,6 @@
     "day": "2026-12-12",
     "matched": [
       "OpenAI"
-    ],
-    "first_seen": "2026-12-12T10:41:50Z"
-  },
-  {
-    "title": "蚂蚁集团董事长井贤栋谈香港科创优势，AI时代将加大在港战略投入",
-    "link": "https://www.36kr.com/newsflashes/4108805090445065",
-    "published": "2026-12-12T05:32:40Z",
-    "source": "36氪·快讯",
-    "summary": "12月12日，在香港举行的 ATEC2026科技精英赛总决赛上，蚂蚁集团董事长井贤栋表示：香港是探索前沿科技、开展国际合作的重要平台，在科研成果走向产业应用和全球市场的过程中具有独特价值。蚂蚁集团将在 AI 时代加大在港战略投入，围绕AI科研、AI应用等领域开展探索，参与香港人工智能产业生态建设。近年来，蚂蚁持续投入 AI 基础研究与应用探索，希望让 AI…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "36kr-flash",
-    "id": "https://36kr.com/newsflashes/4108805090445065",
-    "day": "2026-12-12",
-    "matched": [
-      "人工智能"
-    ],
-    "first_seen": "2026-12-12T10:41:50Z"
-  },
-  {
-    "title": "中国人形机器人，会重演无人机的“大疆时刻”吗？",
-    "link": "https://www.tmtpost.com/8238044.html",
-    "published": "2026-12-12T05:31:37Z",
-    "source": "钛媒体",
-    "summary": "下个月，当中国厂商把最新款运到CES，按美国FCC新规，不仅在美商业销售被彻底叫停，连现场开机演示都面临极高合规风险。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "tmtpost",
-    "id": "https://tmtpost.com/8238044.html",
-    "day": "2026-12-12",
-    "matched": [
-      "机器人"
-    ],
-    "first_seen": "2026-12-12T10:41:50Z"
-  },
-  {
-    "title": "摩根士丹利邢自强：中国AI行业或将走出一条差异化发展路径",
-    "link": "https://www.36kr.com/newsflashes/4108684099192324",
-    "published": "2026-12-12T05:14:33Z",
-    "source": "36氪·快讯",
-    "summary": "在“《财经》年会2027：预测与战略暨2026财富管理论坛”上，摩根士丹利中国首席经济学家邢自强在主题演讲中表示，中国AI行业或将走出一条差异化发展路径。他认为，AI革命下半场将进入万千工厂、寻常企业和码头物流。 邢自强指出，中国拥有大量工厂，在具身智能的应用场景、数据及制造等环节具备诸多优势。他预计，未来几年中国在芯片上游硬件设备领域将出现更多“DeepSeek时刻”。（证券时报）",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "36kr-flash",
-    "id": "https://36kr.com/newsflashes/4108684099192324",
-    "day": "2026-12-12",
-    "matched": [
-      "具身智能"
-    ],
-    "first_seen": "2026-12-12T10:41:50Z"
-  },
-  {
-    "title": "蚂蚁集团董事长井贤栋：AI时代将加大在港战略投入",
-    "link": "https://www.36kr.com/newsflashes/4108683578721795",
-    "published": "2026-12-12T04:59:54Z",
-    "source": "36氪·快讯",
-    "summary": "12月12日，在香港举行的 ATEC2026科技精英赛总决赛上，蚂蚁集团董事长井贤栋表示：香港是探索前沿科技、开展国际合作的重要平台，在科研成果走向产业应用和全球市场的过程中具有独特价值。蚂蚁集团将在AI时代加大在港战略投入，围绕AI科研、AI应用等领域开展探索，参与香港人工智能产业生态建设。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "36kr-flash",
-    "id": "https://36kr.com/newsflashes/4108683578721795",
-    "day": "2026-12-12",
-    "matched": [
-      "人工智能"
-    ],
-    "first_seen": "2026-12-12T10:41:50Z"
-  },
-  {
-    "title": "Kimi与华为昇腾完成K3.1Pro超节点训推适配",
-    "link": "https://www.36kr.com/newsflashes/4108672777209608",
-    "published": "2026-12-12T04:28:02Z",
-    "source": "36氪·快讯",
-    "summary": "《科创板日报》记者从2026昇腾开源软件大会上获悉，目前Kimi已经与华为昇腾合作，完成K3.1Pro大模型的超节点训推适配与协同优化，包括0 Day 推理适配以及128卡昇腾Atlas 950 SuperPOD LORA 的训练微调验证，基于昇腾打通了训练、推理与系统优化的完整链路。 (科创板日报）",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "36kr-flash",
-    "id": "https://36kr.com/newsflashes/4108672777209608",
-    "day": "2026-12-12",
-    "matched": [
-      "大模型"
-    ],
-    "first_seen": "2026-12-12T10:41:50Z"
-  },
-  {
-    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-    "link": "https://www.qbitai.com/2026/12/516713.html",
-    "published": "2026-12-12T04:21:43Z",
-    "source": "量子位",
-    "summary": "当通用大模型能够直接操控机器人，一个足够强的模型配上一具机械躯体，能解决机器人在物理世界中遇到的所有问题吗？ 过去几个月，AI连续把能力推到新的边界： AI正接连在数学、密码学等领域长期悬而未决的难题上取得突破。 同时，通用智能正在向机器人专用模型承担的领域延伸 。 数字空间的智能正在向物理世界外溢，这已是行业共识。 这些进展引发了具身行业的新一轮讨论：…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "qbitai",
-    "id": "https://qbitai.com/2026/12/516713.html",
-    "day": "2026-12-12",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-12-13T00:18:03Z"
-  },
-  {
-    "title": "华为徐直军：未来几年AIDC将迎来全面发展，华为将全面推进800V直流供电解决方案的成熟与应用",
-    "link": "https://www.36kr.com/newsflashes/4108645218158083",
-    "published": "2026-12-12T04:13:57Z",
-    "source": "36氪·快讯",
-    "summary": "36氪获悉，华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，网络互联与交换是AI的血脉，没有联接的数据中心是信息孤岛，AI将带动整个数据中心网络建设和海外5G发展进入快车道，我们将持续打造高质量、先进的联接产品，保持稳步增长，领先全球。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "36kr-flash",
-    "id": "https://36kr.com/newsflashes/4108645218158083",
-    "day": "2026-12-12",
-    "matched": [
-      "AI + 应用"
-    ],
-    "first_seen": "2026-12-12T10:41:50Z"
-  },
-  {
-    "title": "具身机器人的人才战：大脑在升值，算法年薪高达300万元",
-    "link": "https://www.tmtpost.com/8236799.html",
-    "published": "2026-12-12T03:06:00Z",
-    "source": "钛媒体",
-    "summary": "大脑决定差异化，但差异化的价值兑现载体，在可预见的未来仍然是整机和核心硬件。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "tmtpost",
-    "id": "https://tmtpost.com/8236799.html",
-    "day": "2026-12-12",
-    "matched": [
-      "机器人"
-    ],
-    "first_seen": "2026-12-12T10:41:50Z"
-  },
-  {
-    "title": "OpenAI 计划于 2027 年初进行 IPO",
-    "link": "https://www.tmtpost.com/8237829.html",
-    "published": "2026-12-12T02:57:00Z",
-    "source": "钛媒体",
-    "summary": "OpenAI拟2027年初IPO，将面对公开市场估值清算。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "tmtpost",
-    "id": "https://tmtpost.com/8237829.html",
-    "day": "2026-12-12",
-    "matched": [
-      "OpenAI"
-    ],
-    "first_seen": "2026-12-12T10:41:50Z"
-  },
-  {
-    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-    "link": "https://www.qbitai.com/2026/12/516705.html",
-    "published": "2026-12-12T02:52:20Z",
-    "source": "量子位",
-    "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "qbitai",
-    "id": "https://qbitai.com/2026/12/516705.html",
-    "day": "2026-12-12",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-12-13T00:18:03Z"
-  },
-  {
-    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-    "link": "https://www.qbitai.com/2026/12/516677.html",
-    "published": "2026-12-12T02:40:24Z",
-    "source": "量子位",
-    "summary": "梦瑶 发自 凹非寺 量子位 | 公众号QbitAI 如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名！！ （开玩笑啦.jpg） 讲真，其实自打 Personal Agent 概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent。 直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我 尽孝 了。。。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "qbitai",
-    "id": "https://qbitai.com/2026/12/516677.html",
-    "day": "2026-12-12",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-12-13T00:18:03Z"
-  },
-  {
-    "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
-    "link": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "2026-12-12T01:00:13Z",
-    "source": "爱范儿",
-    "summary": "· iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 · Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺 · 任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ifanr",
-    "id": "https://ifanr.com/1700690",
-    "day": "2026-12-12",
-    "matched": [
-      "/\\bAI\\b/"
     ],
     "first_seen": "2026-12-12T10:41:50Z"
   }
