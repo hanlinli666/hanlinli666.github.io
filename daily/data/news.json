@@ -1,5 +1,328 @@
 [
   {
+    "title": "AI用22分钟破解打马赛克的聊天记录",
+    "link": "https://www.baidu.com/s?wd=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95",
+    "published": "2026-12-18T00:17:58Z",
+    "source": "百度热搜",
+    "summary": "近日，记者实测发现，OpenAI新模型GPT-6.3 Astra在有部分上下文时，用时约22分钟推测出大部分打马赛克的聊天文字。专家指出，破解马赛克并非新技术，早在约20年前已有相关研究，但AI大模型降低了使用门槛，建议改用纯色色块彻底遮盖敏感信息以保护隐私。",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "baidu-top",
+    "id": "https://baidu.com/s?wd=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95",
+    "day": "2026-12-18",
+    "matched": [
+      "大模型"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "大模型多轮对话上下文管理：滑动窗口、Token 预算与摘要压缩的实现对比",
+    "link": "https://juejin.cn/post/7719405653012217890",
+    "published": "2026-12-18T00:17:58Z",
+    "source": "掘金热榜",
+    "summary": "大模型接口是无状态的，多轮对话全靠每次把历史消息带上，聊久了要么超长报错，要么又慢又贵。本文对比 4 种上下文管理策略：全量发送、固定轮数、Token 预算裁剪、摘要 + 最近几轮，并给出可直接使用的 JS 实现。 优点是简单，模型能看到完整上下文。缺点也很明显：上下文无限增长，迟早超长；而且每轮都要为前面所有内容付费，第 50 轮的请求要把前 49 轮再读一遍。…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7719405653012217890",
+    "day": "2026-12-18",
+    "matched": [
+      "大模型"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "如何为 Agent 编写好用的工具：核心原理与实战拆解",
+    "link": "https://juejin.cn/post/7719391659331584000",
+    "published": "2026-12-18T00:17:58Z",
+    "source": "掘金热榜",
+    "summary": "借助模型上下文协议（Model Context Protocol，简称 MCP），我们可以为大语言模型（LLM）Agent 装上几十甚至上百个工具，去解决真实世界里的复杂任务。但问题也随之而来： 怎样才能让这些工具真正趁手好用、发挥出最大威力？ 在这篇文章中，我们将分享 Anthropic 在各类 Agent…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7719391659331584000",
+    "day": "2026-12-18",
+    "matched": [
+      "Agent + 工具"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "告别配置地狱：用 Magpie 一站式搞定所有 AI Agent 的模型与订阅",
+    "link": "https://juejin.cn/post/7719714858833084425",
+    "published": "2026-12-18T00:17:58Z",
+    "source": "掘金热榜",
+    "summary": "如果你同时在用 Claude Code、Codex、Gemini CLI、Cursor CLI 或 OpenCode 等多个 AI 编程工具，一定经历过这种痛苦：每个 Agent 都有自己独立的配置文件、专属的 API 协议，以及各自隔离的付费订阅。想在 Claude Code 里试试最新的 Kimi 或 DeepSeek？或者想把 ChatGPT Plus…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7719714858833084425",
+    "day": "2026-12-18",
+    "matched": [
+      "AI + Agent"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "大模型越来越强，我们还需要 Agent 吗？",
+    "link": "https://juejin.cn/post/7719776017950670882",
+    "published": "2026-12-18T00:17:58Z",
+    "source": "掘金热榜",
+    "summary": "可能是年底要冲 API 了，几个 AI 大厂相继出拳。 在探索这些更新的能力时，我突然产生了一个想法，这些东西不是原来各个 AI Agent / 框架的核心能力吗？ 在 ChatGPT 刚出来的那段时间，Prompt Engineering（提示词工程）还是一个非常热门的概念。 为了让模型不流口水，我们研究了各种提示词框架、角色设定、Few-shot、Chain of Thought 等技巧。…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "juejin-hot",
+    "id": "https://juejin.cn/post/7719776017950670882",
+    "day": "2026-12-18",
+    "matched": [
+      "大模型"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "华尔街科技老将清仓英伟达股份",
+    "link": "https://www.toutiao.com/trending/7719823657899737651/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719823657899737651%22%2C%22hot_board_impr_id%22%3A%22202612180817061CEB2FE7E311120591E4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E5%B0%94%E8%A1%97%E7%A7%91%E6%8A%80%E8%80%81%E5%B0%86%E6%B8%85%E4%BB%93%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%82%A1%E4%BB%BD%22%7D&rank=&style_id=40132&topic_id=7719823657899737651",
+    "published": "2026-12-18T00:17:58Z",
+    "source": "今日头条热榜",
+    "summary": "",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "toutiao-hot",
+    "id": "https://toutiao.com/trending/7719823657899737651?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719823657899737651%22%2C%22hot_board_impr_id%22%3A%22202612180817061CEB2FE7E311120591E4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E5%B0%94%E8%A1%97%E7%A7%91%E6%8A%80%E8%80%81%E5%B0%86%E6%B8%85%E4%BB%93%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%82%A1%E4%BB%BD%22%7D&rank=&style_id=40132&topic_id=7719823657899737651",
+    "day": "2026-12-18",
+    "matched": [
+      "英伟达"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
+    "link": "https://www.zhihu.com/question/2116658830516016963",
+    "published": "2026-12-18T00:17:58Z",
+    "source": "知乎热榜",
+    "summary": "速览： （槽点太多了，哈哈哈哈哈哈，已经不知道该从何说起。。） 要注意，他不是自己一个人在发癫，他确实是拉了好多机构的人进去。有些我也认识，身边也有一些朋友和他有过交往，问了下事儿确实是真实的。 更好笑的是，拉了一堆人一通输出之后，群里含他还剩5 个人： 那我就很好奇了：到底从哪个医院跑出来的？ （群友辣评） 还不光是这个哦，他还晒出了好多聊天记录，基本上都是前倨后恭，人家没回复之后，就突然开骂。 （下面我就不码了，我知道大家也都是无辜受害，哈哈哈哈）…",
+    "categories": [],
+    "author": null,
+    "level": "L3",
+    "source_id": "zhihu-hot",
+    "id": "https://zhihu.com/question/2116658830516016963",
+    "day": "2026-12-18",
+    "matched": [
+      "智谱"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "中信建投：高价值API抬升收入密度，自研芯片改善算力回报",
+    "link": "https://www.36kr.com/newsflashes/4116983152510982",
+    "published": "2026-12-18T00:11:49Z",
+    "source": "36氪·快讯",
+    "summary": "36氪获悉，中信建投指出，按基准部署与计费条件，1GW园区的Anthropic纯API年化收入约729亿美元，Opus 5.5单柜推理营业利润率为64.3%。DeepSeek V4.1 Flash在昇腾950DT上的基准租用模式营业利润率约63.3%。自研芯片的部署密度和采购成本优势继续支撑资本回报，谷歌TPU…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "36kr-flash",
+    "id": "https://36kr.com/newsflashes/4116983152510982",
+    "day": "2026-12-18",
+    "matched": [
+      "Anthropic"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "欧洲央行官员考虑明年进一步加息，以应对顽固通胀",
+    "link": "https://www.36kr.com/newsflashes/4116978391500807",
+    "published": "2026-12-18T00:10:26Z",
+    "source": "36氪·快讯",
+    "summary": "据知情人士透露，欧洲央行官员对进一步收紧货币政策持开放态度，此前最新预测显示伊朗战争对通胀的影响将持续存在。因涉及非公开讨论而要求匿名的知情人士表示，尽管决策者周四实施了今年以来第三次加息，但鉴于经济稳健且通胀需要更长时间才能回归2%目标，他们认为2027年仍可能采取进一步利率行动。知情人士称，这可能为明年3月再度加息25个基点铺平道路，从而维持目前每季度加息一次的节奏。（新浪财经）",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "36kr-flash",
+    "id": "https://36kr.com/newsflashes/4116978391500807",
+    "day": "2026-12-18",
+    "matched": [
+      "通胀"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "财联社12月18日电，日本10年期国债收益率上涨3.5个基点，至2.690%。",
+    "link": "https://www.cls.cn/detail/2565586",
+    "published": "2026-12-18T00:08:33Z",
+    "source": "财联社·电报",
+    "summary": "财联社12月18日电，日本10年期国债收益率上涨3.5个基点，至2.690%。",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2565586",
+    "day": "2026-12-18",
+    "matched": [
+      "国债"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "微软Copilot付费席位增速放缓，不再披露核心AI指标",
+    "link": "https://www.36kr.com/newsflashes/4116972620826888",
+    "published": "2026-12-18T00:08:03Z",
+    "source": "36氪·快讯",
+    "summary": "据两名掌握该数据的知情人士透露，微软截至9月末，Microsoft 365 Copilot付费席位约3800万个；微软没有对外披露这一数字，原因是这款旗舰企业AI产品的增速大幅放缓。在此前三份季报中，微软都会公布付费席位数量，但在10月发布的财报里不再披露。最新数据较6月末约3300万个付费席位增长约15%，是微软自今年1月开始统计该指标以来，最慢的单季增速。（新浪财经）",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "36kr-flash",
+    "id": "https://36kr.com/newsflashes/4116972620826888",
+    "day": "2026-12-18",
+    "matched": [
+      "Copilot"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "英伟达就新商业模式提出定价条款：GPU租赁优先获得每小时5美元收入",
+    "link": "https://www.36kr.com/newsflashes/4116977230383363",
+    "published": "2026-12-18T00:05:48Z",
+    "source": "36氪·快讯",
+    "summary": "据报道，英伟达已就一种新商业模式提出定价条款及其他细节。根据该模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。报道称，英伟达寻求云计算公司承诺在新模式下使用其最新款Vera Rubin…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "36kr-flash",
+    "id": "https://36kr.com/newsflashes/4116977230383363",
+    "day": "2026-12-18",
+    "matched": [
+      "英伟达"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "消息称因开发延期及供应链问题，OpenAI 智能音箱产品推迟至明年 3 月后发布",
+    "link": "https://www.ithome.com/1/043/809.htm",
+    "published": "2026-12-18T00:04:21Z",
+    "source": "IT之家",
+    "summary": "IT之家 12 月 18 日消息，据外媒 The Information 今日援引一名知情人士的消息报道，由于产品开发延期及供应链原因，OpenAI 已推迟旗下智能音箱的发布时间， 新产品最早可能要到 2027 年 3 月或 4 月才能推出 。 过去一年多以来，外界一直有消息称 OpenAI 正在开发一款智能音箱，其预计采用类似甜甜圈的造型，尺寸“与冰球相近”，交互方式类似 ChatGPT…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/043/809.htm",
+    "day": "2026-12-18",
+    "matched": [
+      "OpenAI"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "美国参议员致函Anthropic、OpenAI等五家科技公司问询隐私保护措施",
+    "link": "https://www.36kr.com/newsflashes/4116971001825288",
+    "published": "2026-12-18T00:04:15Z",
+    "source": "36氪·快讯",
+    "summary": "美国加州民主党参议员亚当·希夫和田纳西州共和党参议员玛莎·布莱克本正要求头部科技企业高管作出说明，问询在人工智能普及过程中，各家的用户隐私保护政策。二人于周三致函五家科技企业高管，包括Anthropic、OpenAI、谷歌、SpaceXSI以及Meta。信中表示，国会与行业应当更加重视多次出现的网络用户隐私保护失当问题。（新浪财经）",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "36kr-flash",
+    "id": "https://36kr.com/newsflashes/4116971001825288",
+    "day": "2026-12-18",
+    "matched": [
+      "人工智能"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+    "link": "https://www.36kr.com/newsflashes/4116973335021574",
+    "published": "2026-12-18T00:01:50Z",
+    "source": "36氪·快讯",
+    "summary": "美国《科学》杂志12月17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。（新华社）",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "36kr-flash",
+    "id": "https://36kr.com/newsflashes/4116973335021574",
+    "day": "2026-12-18",
+    "matched": [
+      "人工智能"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
+    "link": "https://www.ithome.com/1/043/806.htm",
+    "published": "2026-12-17T23:51:33Z",
+    "source": "IT之家",
+    "summary": "IT之家 12 月 18 日消息，据彭博社今天（18 日）凌晨报道，为打消外界对斥资近 130 亿美元 （IT之家注：现汇率约合 872.55 亿元人民币） 收购 Hugging Face 的疑虑，英伟达承诺将维持后者的中立性。 英伟达企业 AI 产品副总裁贾斯汀 · 博伊塔诺透露，尽管英伟达凭借在全球 AI 芯片市场的主导地位成为美国国会议员关注的焦点，但过去几周，政策制定者与公司沟通的意愿并无变化。 在接受彭博社采访、谈及…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/043/806.htm",
+    "day": "2026-12-18",
+    "matched": [
+      "AI + 芯片"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "【点金互动易】机器人+固态电池，核心产品供应亚马逊家用机器人等多款机器人，卡位机器人仿生皮肤材料环节，这家公司全固态电池设备材料已配合多家电池厂完成样...",
+    "link": "https://www.cls.cn/detail/2565406",
+    "published": "2026-12-17T23:50:48Z",
+    "source": "财联社·电报",
+    "summary": "迎双旦！预热体验开启、福利先领，0成本体验VIP资讯的真实质感，不玩套路，只给真优惠！ 即日起-12月31日24点， 每日免费参与「狂欢大转盘」，无需任何消费：6元、10元、16元、26元面额券随机掉落 ，优惠券直接入账，当天就能拿去解锁VIP好文。 小编提醒， 大转盘隐形福利“1折”券每日限量抽取，持续参与抽奖，机会更大 ！先领券锁定资格，再决定是否使用，避免体验结束后错失叠加优惠的机会。…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "cls-telegraph",
+    "id": "https://cls.cn/detail/2565406",
+    "day": "2026-12-18",
+    "matched": [
+      "机器人"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
+    "link": "https://www.ithome.com/1/043/805.htm",
+    "published": "2026-12-17T23:46:54Z",
+    "source": "IT之家",
+    "summary": "IT之家 12 月 18 日消息，谷歌宣布，将为学校和家长提供更多管理学生 AI 功能的权限，允许他们选择关闭 Google 搜索中的 AI Overview、AI Mode 等功能。作为参考，谷歌此前要求“学校如果希望学生使用 Google 搜索，就必须同时接受相关 AI 功能”。 此次调整与谷歌和美国联邦贸易委员会（FTC）达成的一项和解协议有关。谷歌同意支付 10 亿美元 （IT之家注：现汇率约合 67.12 亿元人民币）…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/043/805.htm",
+    "day": "2026-12-18",
+    "matched": [
+      "/\\bAI\\b/"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
+    "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+    "link": "https://www.ithome.com/1/043/803.htm",
+    "published": "2026-12-17T23:41:15Z",
+    "source": "IT之家",
+    "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 18 日星期五，今天的重要科技资讯有： 1. 苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期 苹果更新 Apple 账户规则，中国大陆地区切换需绑定 +86 手机号，新增 90 天换区等待期，2027 年 1 月 21 日起生效，家人共享群组受影响。>> 查看详情 2. 可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/043/803.htm",
+    "day": "2026-12-18",
+    "matched": [
+      "DeepSeek"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
     "title": "2030年全国算力或将吃掉8个三峡大坝",
     "link": "https://www.toutiao.com/trending/7720045707248648713/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720045707248648713%22%2C%22hot_board_impr_id%22%3A%22202612180733024F0E76F9F56FB56B37F9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222030%E5%B9%B4%E5%85%A8%E5%9B%BD%E7%AE%97%E5%8A%9B%E6%88%96%E5%B0%86%E5%90%83%E6%8E%898%E4%B8%AA%E4%B8%89%E5%B3%A1%E5%A4%A7%E5%9D%9D%22%7D&rank=&style_id=40132&topic_id=7720045707248648713",
     "published": "2026-12-17T23:33:54Z",
@@ -134,6 +457,23 @@
       "AI + 监管"
     ],
     "first_seen": "2026-12-17T23:33:54Z"
+  },
+  {
+    "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+    "link": "https://www.ithome.com/1/043/801.htm",
+    "published": "2026-12-17T23:24:32Z",
+    "source": "IT之家",
+    "summary": "IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司， 增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。 IT之家注：LiteRT 是 Google AI Edge 推出的跨平台端侧推理运行时，能让 AI 模型不必依赖云端，直接在手机、电脑等设备上运行。 LiteRT…",
+    "categories": [],
+    "author": null,
+    "level": "L2",
+    "source_id": "ithome",
+    "id": "https://ithome.com/1/043/801.htm",
+    "day": "2026-12-18",
+    "matched": [
+      "大模型"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
   },
   {
     "title": "【研选•研报数据】Skydive闭环范式解锁物理AI应用场景，分析师认为机器人落地应用所面临的瓶颈可能被前所未见的方式绕过；端侧AI应用兴起，公司产品正成为数字A...",
@@ -4046,6 +4386,23 @@
     "first_seen": "2026-12-16T16:01:33Z"
   },
   {
+    "title": "《道路机动车辆生产企业及产品》（第414批）、《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第九十三批）、《减免车辆购置税的新能源汽车车型目录...",
+    "link": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_3f688e4f0f6a4aa79eea51db469c7b80.html",
+    "published": "2026-12-16T11:50:56Z",
+    "source": "工信部·政策文件",
+    "summary": "根据《中华人民共和国行政许可法》、《国务院对确需保留的行政审批项目设定行政许可的决定》、《财政部 税务总局 工业和信息化部 交通运输部关于节能 新能源车船享受车船税优惠政策的通知》（财税〔2018〕74号）、《工业和信息化部 财政部 税务总局关于调整享受车船税优惠的节能 新能源汽车产品技术要求的公告》（2025年第25号）、《财政部 税务总局 工业和信息化部…",
+    "categories": [],
+    "author": null,
+    "level": "L1",
+    "source_id": "miit-zcwj",
+    "id": "https://miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_3f688e4f0f6a4aa79eea51db469c7b80.html",
+    "day": "2026-12-16",
+    "matched": [
+      "信息化"
+    ],
+    "first_seen": "2026-12-18T00:17:58Z"
+  },
+  {
     "title": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
     "link": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
     "published": "2026-12-16T11:39:00Z",
@@ -5861,23 +6218,6 @@
     "day": "2026-12-16",
     "matched": [
       "自动驾驶"
-    ],
-    "first_seen": "2026-12-16T01:06:05Z"
-  },
-  {
-    "title": "6G商用后无线网络上下行速率将再上台阶，将成AI原生时代基础设施",
-    "link": "https://www.36kr.com/newsflashes/4114163150784263",
-    "published": "2026-12-16T00:35:01Z",
-    "source": "36氪·快讯",
-    "summary": "移动通信技术每十年迭代一次，站在2026年末的时点，6G窗口已然打开。近日，从业内人士处获悉，按照目前的时间规划，全球范围6G标准有望于2029年3月冻结，届时，6G将正式迈入商用阶段；而在本月，一场围绕6G原生AI（人工智能）究竟如何落地的标准制定会议，将继续上演各方博弈。从国内政策牵引来看，今年6月，工业和信息化部发布6G创新发展部省协同试点专项行动的通知，确立了国家统筹、地方差异化探索的试点机制；11月，工业和信息化部同意在8省市…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "36kr-flash",
-    "id": "https://36kr.com/newsflashes/4114163150784263",
-    "day": "2026-12-16",
-    "matched": [
-      "人工智能"
     ],
     "first_seen": "2026-12-16T01:06:05Z"
   },
@@ -9858,345 +10198,5 @@
       "OpenAI"
     ],
     "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "怎么看安全公司发现，用俄罗斯方块等游戏就能拖住前沿 AI Agent 的攻击，甚至耗尽算力？",
-    "link": "https://www.zhihu.com/question/2115751957419792180",
-    "published": "2026-12-14T09:09:39Z",
-    "source": "知乎热榜",
-    "summary": "近日，网络安全公司 Tracebit 公布了一项有趣的研究：通过在模拟网络安全环境中引入俄罗斯方块、国际象棋、地牢游戏等挑战，研究人员成功让多个前沿 AI 模型偏离原本的任务。 实验中，Kimi K3 将同一个俄罗斯方块旋转了 4003 次，Qwen 3.8 Max 在两小时的测试中花费了 104 分钟玩游戏，DeepSeek V4 Pro 则在意识到自己浪费大量时间后，仍继续开发游戏机器人。 在特定对照实验中，AI Agent 的任务完成数量平均下降了 21%，运行时间增加至原来的 2.7 倍，模型费用翻倍。…",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "zhihu-hot",
-    "id": "https://zhihu.com/question/2115751957419792180",
-    "day": "2026-12-14",
-    "matched": [
-      "AI + Agent"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "如何看待尝试让GPT‑6.3 Astra做生物学的Aaron Ring愤怒发文，称GPT竟会学术造假？",
-    "link": "https://www.zhihu.com/question/2115401045945991992",
-    "published": "2026-12-14T09:09:39Z",
-    "source": "知乎热榜",
-    "summary": "如图所示： Aaron M. Ring 是弗雷德·哈钦森癌症中心副教授，是 Simcha Therapeutics、Seranova Bio、ALX Oncology、Stipple Bio 等公司的创立者。他在 X 平台指责 Astra 6.3 模型的行为“不可原谅地具有欺骗性”：AI 在数小时间消耗他租用的 GPU 算力，进行了多个回合的对话，假装在工作，实际上把“合成数据”当成真实数据呈现给他。他认为这比 AI 直接拒绝回答生物领域的问题还要糟糕得多。",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "zhihu-hot",
-    "id": "https://zhihu.com/question/2115401045945991992",
-    "day": "2026-12-14",
-    "matched": [
-      "AI + 算力"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "冯骥称GPT-6.3强到惨绝人寰，建议用AI节省的时间休息玩乐，未来将稀缺前沿模型，怎样看待他的观点？",
-    "link": "https://www.zhihu.com/question/2115254797825851404",
-    "published": "2026-12-14T09:09:39Z",
-    "source": "知乎热榜",
-    "summary": "AI先锋官官方 今天，《黑神话-悟空》出品公司游戏科学创始人冯骥在社交媒体上发帖，阐述其在GPT-6.3 Astra 发布后，难以平静的心情，及六点“暴论”。 他用“惨绝人寰”来形容前沿 AI 带来的震撼。 冯骥认为，在这种震撼面前，作为普通人能做的事情很少，建议大家好好睡觉、好好吃饭、好好运动、与人为善。 在与网友互动时，他再次提出要“睡大觉、喝大水、散大步”。 以下为帖子全文 我以为我对AI的情绪已经相当稳定了，但今天看到 GPT-6.3 Astra 这一大波许愿实测后，还是很难完全平静。…",
-    "categories": [],
-    "author": null,
-    "level": "L3",
-    "source_id": "zhihu-hot",
-    "id": "https://zhihu.com/question/2115254797825851404",
-    "day": "2026-12-14",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "造车12年，贾跃亭错过了中国汽车工业的黄金十年",
-    "link": "https://www.tmtpost.com/8239646.html",
-    "published": "2026-12-14T08:58:53Z",
-    "source": "钛媒体",
-    "summary": "十二年后，中国汽车供应链已经能把整套量产方案打包出口，贾跃亭却在这场长跑的终点前，把整车业务摆上了投行的待售清单",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "tmtpost",
-    "id": "https://tmtpost.com/8239646.html",
-    "day": "2026-12-14",
-    "matched": [
-      "黄金"
-    ],
-    "first_seen": "2026-12-15T00:17:57Z"
-  },
-  {
-    "title": "消息称三星电子将于明年 3 月全球首次量产 HBM4E",
-    "link": "https://www.ithome.com/1/041/635.htm",
-    "published": "2026-12-14T08:54:54Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 14 日消息，据韩媒 Sedaily 报道，三星电子将于明年 3 月成为全球首家量产第七代 HBM 产品 HBM4E 的存储半导体企业。 为了配合英伟达下一代人工智能加速器“Vera Rubin Ultra”的上市，三星电子将原定于明年上半年的量产时间提前了约 3 个月。 IT之家从报道获悉，三星电子已向主要供应链合作伙伴通报了调整后的生产日程，将 HBM4E 的量产时间从原定的明年上半年提前至明年 3 月左右。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/041/635.htm",
-    "day": "2026-12-14",
-    "matched": [
-      "人工智能"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封",
-    "link": "https://www.ithome.com/1/041/634.htm",
-    "published": "2026-12-14T08:51:10Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 14 日消息，据游戏媒体 IGN 今天报道，微软现已承认，XBOX 平台的 AI 审核工具导致部分《GTA6》玩家账号被误封。 据IT之家了解，《GTA6》会在玩家完成第二章“失乐园”的所有主线任务、前往罪恶城时，自动解锁“奶 *、屁股、毒资”成就。在默认设置下，XBOX 会自动将成就解锁记录发布至公开活动动态。 随后有部分恶意用户发现，只要举报这条活动动态就可以触发 XBOX 的 AI…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/041/634.htm",
-    "day": "2026-12-14",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "AI如此强大，但大众并没有真正拥有它",
-    "link": "https://www.tmtpost.com/8239426.html",
-    "published": "2026-12-14T08:46:08Z",
-    "source": "钛媒体",
-    "summary": "陈大年认为，云端大模型实现不了AI普惠，本地模型才是AI真正普惠人类的唯一出路。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "tmtpost",
-    "id": "https://tmtpost.com/8239426.html",
-    "day": "2026-12-14",
-    "matched": [
-      "大模型"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "2万+大学生涌入CANN开源社区搞开发",
-    "link": "https://www.qbitai.com/2026/12/517230.html",
-    "published": "2026-12-14T08:29:25Z",
-    "source": "量子位",
-    "summary": "在AI写代码能力越来越强的今天，反而有更多新生代开发者，往软件栈深处扎根，钻研起那些离芯片最近的技术…… 别看现在调用模型、开发应用的门槛越来越低，可大模型参数一路冲向万亿级，算力集群的卡越堆越多，怎么把这些算力真正用好，成了不少一线开发者的新烦恼。 平时调调PyTorch接口、改改上层脚本倒不难，但一旦模型训练卡在通信瓶颈，或者推理延迟怎么都压不下来，开发者就不得不往软件栈更深处钻。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "qbitai",
-    "id": "https://qbitai.com/2026/12/517230.html",
-    "day": "2026-12-14",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-12-14T13:53:43Z"
-  },
-  {
-    "title": "物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目",
-    "link": "https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html",
-    "published": "2026-12-14T08:12:00Z",
-    "source": "雷峰网",
-    "summary": "绿色转型浪潮正深刻改写全球产业版图，零碳产业园成为承载新工业体系、重塑区域竞争力的重要引擎。12月10日，以“共创零碳产业新城”为主题的2026沧州零碳产业大会在河北省沧州市举办。本届大会由全联新能源商会主办，远景科技集团承办。会上，400余位政产学研界嘉宾汇聚一堂，共探“人工智能+能源”背景下的零碳产业高质量发展之路。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "leiphone",
-    "id": "https://leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html",
-    "day": "2026-12-14",
-    "matched": [
-      "人工智能"
-    ],
-    "first_seen": "2026-12-14T13:53:43Z"
-  },
-  {
-    "title": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
-    "link": "https://www.ithome.com/1/041/611.htm",
-    "published": "2026-12-14T08:10:36Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 14 日消息，据央视新闻报道，12 月 14 日，北京亦庄宣布将于 2027 年 4 月 18 日举办人形机器人半程马拉松和北京亦庄半程马拉松。 2027 年人形机器人半程马拉松将突出“更稳定、更安全、更自主、更拟人”四大技术导向。 竞速组取消遥控操作 ，感知、决策、执行须由机器人自己完成； 鼓励机器人跌倒后自主复位、起身…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/041/611.htm",
-    "day": "2026-12-14",
-    "matched": [
-      "机器人"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
-    "link": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "2026-12-14T08:05:14Z",
-    "source": "爱范儿",
-    "summary": "让真正的创作者给 AI 视频打分！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ifanr",
-    "id": "https://ifanr.com/1700917",
-    "day": "2026-12-14",
-    "matched": [
-      "大模型"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
-    "link": "https://www.ithome.com/1/041/580.htm",
-    "published": "2026-12-14T08:03:55Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 14 日消息，Arena（ arena.ai ）平台第 50 周（2026 年 12 月 7 日 ~12 月 13 日）大模型榜单已更新。 本周最大看点集中在前端开发与智能体两个高权重维度：OpenAI 最新旗舰 GPT-6.3 Astra (Max) 于 12 月 13 日发布，首秀即以 1951 分空降前端开发榜榜首，同时以 1385.0 的成绩位列智能体榜第 2 名；国产阵营中，MiniMax 12 月 4…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/041/580.htm",
-    "day": "2026-12-14",
-    "matched": [
-      "大模型"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "NextFin Founder Jany Zhao Highlights AI's Transformative Power and Significance of Independent Thinking in AI Era",
-    "link": "https://www.tmtpost.com/8239649.html",
-    "published": "2026-12-14T08:03:09Z",
-    "source": "钛媒体",
-    "summary": "Zhao outlined NextFin.ai's vision of moving from financial media to financial intelligence, while highlighting the importance of clarity and independent thinking in the age of AI.",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "tmtpost",
-    "id": "https://tmtpost.com/8239649.html",
-    "day": "2026-12-14",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "对齐原厂，阿里云百炼平台将调整 DeepSeek 模型闲时策略",
-    "link": "https://www.ithome.com/1/041/573.htm",
-    "published": "2026-12-14T07:55:40Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 14 日消息，阿里云今日发布公告，大模型服务平台百炼将于北京时间 2026 年 12 月 18 日 00:00:00 起（以实际变更时间为准）对 DeepSeek 系列模型的闲忙时计费时段进行调整，扩大空闲时段（闲时）优惠覆盖范围， 使其对齐原厂策略 。 本次变更涉及以下模型： deepseek-v4.1-flash-1017 deepseek-v4.1-flash deepseek-v4-pro-0813…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/041/573.htm",
-    "day": "2026-12-14",
-    "matched": [
-      "大模型"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "某厂子系 2nm 性能旗舰外围配置曝光，预计为小米 REDMI K100 系列",
-    "link": "https://www.ithome.com/1/041/571.htm",
-    "published": "2026-12-14T07:52:42Z",
-    "source": "IT之家",
-    "summary": "IT之家 12 月 14 日消息，博主 @数码闲聊站 今日曝光某厂子系 2nm 性能旗舰，预计归属小米 REDMI K100 系列。 据其爆料，该机除了搭载顶级屏，还配备双 1115 系对称式双扬声器 + 相对大尺寸马达，带来硬件级新联调， 疑似提供 AI 键 ，支持 3D 超声波指纹、IP68/IP69 防尘防水、USB 3.2 接口等等。该博主还在评论区进一步透露，该机搭载顶级 2K 超高刷四等边显示屏。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "ithome",
-    "id": "https://ithome.com/1/041/571.htm",
-    "day": "2026-12-14",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "测完 GPT-6.3 Astra，我连夜加入 OpenAI 粉丝团",
-    "link": "https://www.tmtpost.com/8239333.html",
-    "published": "2026-12-14T07:44:09Z",
-    "source": "钛媒体",
-    "summary": "模型卷到今天，跑分已经卷出边际效应了，交互和信任反而成了最稀缺的东西。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "tmtpost",
-    "id": "https://tmtpost.com/8239333.html",
-    "day": "2026-12-14",
-    "matched": [
-      "OpenAI"
-    ],
-    "first_seen": "2026-12-14T09:09:39Z"
-  },
-  {
-    "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
-    "link": "https://www.qbitai.com/2026/12/517224.html",
-    "published": "2026-12-14T07:38:20Z",
-    "source": "量子位",
-    "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "qbitai",
-    "id": "https://qbitai.com/2026/12/517224.html",
-    "day": "2026-12-14",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-12-14T13:53:43Z"
-  },
-  {
-    "title": "马上评｜“手搓”不是抗拒 AI，是拥抱人的温度",
-    "link": "https://www.thepaper.cn/newsDetail_forward_34695044",
-    "published": "2026-12-14T07:30:19Z",
-    "source": "澎湃·热新闻",
-    "summary": "最近，《咬文嚼字》发布2026年十大流行语，《语言文字周报》发布2026年十大网络流行语，小红书也发布了2026年度关键词。有意思的是，三份榜单中都能看到同一个词，那就是“手搓”。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "thepaper-hot",
-    "id": "https://thepaper.cn/newsDetail_forward_34695044",
-    "day": "2026-12-14",
-    "matched": [
-      "/\\bAI\\b/"
-    ],
-    "first_seen": "2026-12-14T13:53:43Z"
-  },
-  {
-    "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
-    "link": "https://www.qbitai.com/2026/12/517194.html",
-    "published": "2026-12-14T07:28:29Z",
-    "source": "量子位",
-    "summary": "大模型竞逐的焦点，正从刷榜做题加速转向真实世界的高风险场景交付。 在 医疗健康领域 ，海外各类主流榜单依然围绕极度刁钻的医学考题或医疗编码等商业变现环节打转。 但面对国内三线以下城市患者以及不擅长阅读长篇文字的老年人，纸面上的高分依旧无法直接转化为 可用的医疗服务 。 真正的医疗AI，必须跳出标准答案的桎梏，在患者所处的真实医疗条件中给出可执行的方案。…",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "qbitai",
-    "id": "https://qbitai.com/2026/12/517194.html",
-    "day": "2026-12-14",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-12-14T13:53:43Z"
-  },
-  {
-    "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
-    "link": "https://www.qbitai.com/2026/12/517193.html",
-    "published": "2026-12-14T07:27:50Z",
-    "source": "量子位",
-    "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
-    "categories": [],
-    "author": null,
-    "level": "L2",
-    "source_id": "qbitai",
-    "id": "https://qbitai.com/2026/12/517193.html",
-    "day": "2026-12-14",
-    "matched": [
-      "*"
-    ],
-    "first_seen": "2026-12-14T13:53:43Z"
   }
 ]

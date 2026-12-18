@@ -1,5 +1,543 @@
 [
   {
+    "id": "e_9f4c64b784",
+    "title_zh": "AI用22分钟破解打马赛克的聊天记录",
+    "event_summary": "近日，记者实测发现，OpenAI新模型GPT-6.3 Astra在有部分上下文时，用时约22分钟推测出大部分打马赛克的聊天文字。专家指出，破解马赛克并非新技术，早在约20年前已有相关研究，但AI大模型降低了使用门槛，建议改用纯色色块彻底遮盖敏感信息以保护隐私。",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "大模型"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": "2026-12-18T00:17:58Z",
+    "published": "2026-12-18T00:17:58Z",
+    "primary_url": "https://www.baidu.com/s?wd=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "百度热搜",
+        "level": "L3",
+        "title": "AI用22分钟破解打马赛克的聊天记录",
+        "url": "https://www.baidu.com/s?wd=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95",
+        "published": "2026-12-18T00:17:58Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_3c67592268",
+    "title_zh": "大模型多轮对话上下文管理：滑动窗口、Token 预算与摘要压缩的实现对比",
+    "event_summary": "大模型接口是无状态的，多轮对话全靠每次把历史消息带上，聊久了要么超长报错，要么又慢又贵。本文对比 4 种上下文管理策略：全量发送、固定轮数、Token 预算裁剪、摘要 + 最近几轮，并给出可直接使用的 JS 实现。 优点是简单，模型能看到完整上下文。缺点也很明显：上下文无限增长，迟早超长；而且每轮都要为前面所有内容付费，第 50 轮的请求要把前 49 轮再读一遍。…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "大模型"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": "2026-12-18T00:17:58Z",
+    "published": "2026-12-18T00:17:58Z",
+    "primary_url": "https://juejin.cn/post/7719405653012217890",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "大模型多轮对话上下文管理：滑动窗口、Token 预算与摘要压缩的实现对比",
+        "url": "https://juejin.cn/post/7719405653012217890",
+        "published": "2026-12-18T00:17:58Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_7d6adafceb",
+    "title_zh": "如何为 Agent 编写好用的工具：核心原理与实战拆解",
+    "event_summary": "借助模型上下文协议（Model Context Protocol，简称 MCP），我们可以为大语言模型（LLM）Agent 装上几十甚至上百个工具，去解决真实世界里的复杂任务。但问题也随之而来： 怎样才能让这些工具真正趁手好用、发挥出最大威力？ 在这篇文章中，我们将分享 Anthropic 在各类 Agent…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "Agent + 工具"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": "2026-12-18T00:17:58Z",
+    "published": "2026-12-18T00:17:58Z",
+    "primary_url": "https://juejin.cn/post/7719391659331584000",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "如何为 Agent 编写好用的工具：核心原理与实战拆解",
+        "url": "https://juejin.cn/post/7719391659331584000",
+        "published": "2026-12-18T00:17:58Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_4f9dc1620f",
+    "title_zh": "告别配置地狱：用 Magpie 一站式搞定所有 AI Agent 的模型与订阅",
+    "event_summary": "如果你同时在用 Claude Code、Codex、Gemini CLI、Cursor CLI 或 OpenCode 等多个 AI 编程工具，一定经历过这种痛苦：每个 Agent 都有自己独立的配置文件、专属的 API 协议，以及各自隔离的付费订阅。想在 Claude Code 里试试最新的 Kimi 或 DeepSeek？或者想把 ChatGPT Plus…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "AI + Agent"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": "2026-12-18T00:17:58Z",
+    "published": "2026-12-18T00:17:58Z",
+    "primary_url": "https://juejin.cn/post/7719714858833084425",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "告别配置地狱：用 Magpie 一站式搞定所有 AI Agent 的模型与订阅",
+        "url": "https://juejin.cn/post/7719714858833084425",
+        "published": "2026-12-18T00:17:58Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_05235f05c3",
+    "title_zh": "大模型越来越强，我们还需要 Agent 吗？",
+    "event_summary": "可能是年底要冲 API 了，几个 AI 大厂相继出拳。 在探索这些更新的能力时，我突然产生了一个想法，这些东西不是原来各个 AI Agent / 框架的核心能力吗？ 在 ChatGPT 刚出来的那段时间，Prompt Engineering（提示词工程）还是一个非常热门的概念。 为了让模型不流口水，我们研究了各种提示词框架、角色设定、Few-shot、Chain of Thought 等技巧。…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "大模型"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": "2026-12-18T00:17:58Z",
+    "published": "2026-12-18T00:17:58Z",
+    "primary_url": "https://juejin.cn/post/7719776017950670882",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "大模型越来越强，我们还需要 Agent 吗？",
+        "url": "https://juejin.cn/post/7719776017950670882",
+        "published": "2026-12-18T00:17:58Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_94a75258ff",
+    "title_zh": "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
+    "event_summary": "速览： （槽点太多了，哈哈哈哈哈哈，已经不知道该从何说起。。） 要注意，他不是自己一个人在发癫，他确实是拉了好多机构的人进去。有些我也认识，身边也有一些朋友和他有过交往，问了下事儿确实是真实的。 更好笑的是，拉了一堆人一通输出之后，群里含他还剩5 个人： 那我就很好奇了：到底从哪个医院跑出来的？ （群友辣评） 还不光是这个哦，他还晒出了好多聊天记录，基本上都是前倨后恭，人家没回复之后，就突然开骂。 （下面我就不码了，我知道大家也都是无辜受害，哈哈哈哈）…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "智谱"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": "2026-12-18T00:17:58Z",
+    "published": "2026-12-18T00:17:58Z",
+    "primary_url": "https://www.zhihu.com/question/2116658830516016963",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "知乎热榜",
+        "level": "L3",
+        "title": "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
+        "url": "https://www.zhihu.com/question/2116658830516016963",
+        "published": "2026-12-18T00:17:58Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_34655e5f3d",
+    "title_zh": "中信建投：高价值API抬升收入密度，自研芯片改善算力回报",
+    "event_summary": "36氪获悉，中信建投指出，按基准部署与计费条件，1GW园区的Anthropic纯API年化收入约729亿美元，Opus 5.5单柜推理营业利润率为64.3%。DeepSeek V4.1 Flash在昇腾950DT上的基准租用模式营业利润率约63.3%。自研芯片的部署密度和采购成本优势继续支撑资本回报，谷歌TPU…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "Anthropic"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-18T00:11:49Z",
+    "primary_url": "https://www.36kr.com/newsflashes/4116983152510982",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "36氪·快讯",
+        "level": "L2",
+        "title": "中信建投：高价值API抬升收入密度，自研芯片改善算力回报",
+        "url": "https://www.36kr.com/newsflashes/4116983152510982",
+        "published": "2026-12-18T00:11:49Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_3f341f9cbf",
+    "title_zh": "欧洲央行官员考虑明年进一步加息，以应对顽固通胀",
+    "event_summary": "据知情人士透露，欧洲央行官员对进一步收紧货币政策持开放态度，此前最新预测显示伊朗战争对通胀的影响将持续存在。因涉及非公开讨论而要求匿名的知情人士表示，尽管决策者周四实施了今年以来第三次加息，但鉴于经济稳健且通胀需要更长时间才能回归2%目标，他们认为2027年仍可能采取进一步利率行动。知情人士称，这可能为明年3月再度加息25个基点铺平道路，从而维持目前每季度加息一次的节奏。（新浪财经）",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "通胀"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-18T00:10:26Z",
+    "primary_url": "https://www.36kr.com/newsflashes/4116978391500807",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "36氪·快讯",
+        "level": "L2",
+        "title": "欧洲央行官员考虑明年进一步加息，以应对顽固通胀",
+        "url": "https://www.36kr.com/newsflashes/4116978391500807",
+        "published": "2026-12-18T00:10:26Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_90f10491bc",
+    "title_zh": "财联社12月18日电，日本10年期国债收益率上涨3.5个基点，至2.690%。",
+    "event_summary": "财联社12月18日电，日本10年期国债收益率上涨3.5个基点，至2.690%。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "国债"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-18T00:08:33Z",
+    "primary_url": "https://www.cls.cn/detail/2565586",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "财联社12月18日电，日本10年期国债收益率上涨3.5个基点，至2.690%。",
+        "url": "https://www.cls.cn/detail/2565586",
+        "published": "2026-12-18T00:08:33Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_57bd93344c",
+    "title_zh": "微软Copilot付费席位增速放缓，不再披露核心AI指标",
+    "event_summary": "据两名掌握该数据的知情人士透露，微软截至9月末，Microsoft 365 Copilot付费席位约3800万个；微软没有对外披露这一数字，原因是这款旗舰企业AI产品的增速大幅放缓。在此前三份季报中，微软都会公布付费席位数量，但在10月发布的财报里不再披露。最新数据较6月末约3300万个付费席位增长约15%，是微软自今年1月开始统计该指标以来，最慢的单季增速。（新浪财经）",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "Copilot"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-18T00:08:03Z",
+    "primary_url": "https://www.36kr.com/newsflashes/4116972620826888",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "36氪·快讯",
+        "level": "L2",
+        "title": "微软Copilot付费席位增速放缓，不再披露核心AI指标",
+        "url": "https://www.36kr.com/newsflashes/4116972620826888",
+        "published": "2026-12-18T00:08:03Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_61355143fe",
+    "title_zh": "英伟达就新商业模式提出定价条款：GPU租赁优先获得每小时5美元收入",
+    "event_summary": "据报道，英伟达已就一种新商业模式提出定价条款及其他细节。根据该模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。报道称，英伟达寻求云计算公司承诺在新模式下使用其最新款Vera Rubin…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "英伟达"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-18T00:05:48Z",
+    "primary_url": "https://www.36kr.com/newsflashes/4116977230383363",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "36氪·快讯",
+        "level": "L2",
+        "title": "英伟达就新商业模式提出定价条款：GPU租赁优先获得每小时5美元收入",
+        "url": "https://www.36kr.com/newsflashes/4116977230383363",
+        "published": "2026-12-18T00:05:48Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_3b1dd7c63d",
+    "title_zh": "消息称因开发延期及供应链问题，OpenAI 智能音箱产品推迟至明年 3 月后发布",
+    "event_summary": "IT之家 12 月 18 日消息，据外媒 The Information 今日援引一名知情人士的消息报道，由于产品开发延期及供应链原因，OpenAI 已推迟旗下智能音箱的发布时间， 新产品最早可能要到 2027 年 3 月或 4 月才能推出 。 过去一年多以来，外界一直有消息称 OpenAI 正在开发一款智能音箱，其预计采用类似甜甜圈的造型，尺寸“与冰球相近”，交互方式类似 ChatGPT…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "OpenAI"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-18T00:04:21Z",
+    "primary_url": "https://www.ithome.com/1/043/809.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "消息称因开发延期及供应链问题，OpenAI 智能音箱产品推迟至明年 3 月后发布",
+        "url": "https://www.ithome.com/1/043/809.htm",
+        "published": "2026-12-18T00:04:21Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_1c29fc90b1",
+    "title_zh": "美国参议员致函Anthropic、OpenAI等五家科技公司问询隐私保护措施",
+    "event_summary": "美国加州民主党参议员亚当·希夫和田纳西州共和党参议员玛莎·布莱克本正要求头部科技企业高管作出说明，问询在人工智能普及过程中，各家的用户隐私保护政策。二人于周三致函五家科技企业高管，包括Anthropic、OpenAI、谷歌、SpaceXSI以及Meta。信中表示，国会与行业应当更加重视多次出现的网络用户隐私保护失当问题。（新浪财经）",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "人工智能"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-18T00:04:15Z",
+    "primary_url": "https://www.36kr.com/newsflashes/4116971001825288",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "36氪·快讯",
+        "level": "L2",
+        "title": "美国参议员致函Anthropic、OpenAI等五家科技公司问询隐私保护措施",
+        "url": "https://www.36kr.com/newsflashes/4116971001825288",
+        "published": "2026-12-18T00:04:15Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_29a58c5dd6",
+    "title_zh": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+    "event_summary": "美国《科学》杂志12月17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。（新华社）",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "人工智能"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-18T00:01:50Z",
+    "primary_url": "https://www.36kr.com/newsflashes/4116973335021574",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "36氪·快讯",
+        "level": "L2",
+        "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+        "url": "https://www.36kr.com/newsflashes/4116973335021574",
+        "published": "2026-12-18T00:01:50Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_e5ed1b6d49",
+    "title_zh": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
+    "event_summary": "IT之家 12 月 18 日消息，据彭博社今天（18 日）凌晨报道，为打消外界对斥资近 130 亿美元 （IT之家注：现汇率约合 872.55 亿元人民币） 收购 Hugging Face 的疑虑，英伟达承诺将维持后者的中立性。 英伟达企业 AI 产品副总裁贾斯汀 · 博伊塔诺透露，尽管英伟达凭借在全球 AI 芯片市场的主导地位成为美国国会议员关注的焦点，但过去几周，政策制定者与公司沟通的意愿并无变化。 在接受彭博社采访、谈及…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "AI + 芯片"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-17T23:51:33Z",
+    "primary_url": "https://www.ithome.com/1/043/806.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
+        "url": "https://www.ithome.com/1/043/806.htm",
+        "published": "2026-12-17T23:51:33Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_910e3ecd70",
+    "title_zh": "【点金互动易】机器人+固态电池，核心产品供应亚马逊家用机器人等多款机器人，卡位机器人仿生皮肤材料环节，这家公司全固态电池设备材料已配合多家电池厂完成样...",
+    "event_summary": "迎双旦！预热体验开启、福利先领，0成本体验VIP资讯的真实质感，不玩套路，只给真优惠！ 即日起-12月31日24点， 每日免费参与「狂欢大转盘」，无需任何消费：6元、10元、16元、26元面额券随机掉落 ，优惠券直接入账，当天就能拿去解锁VIP好文。 小编提醒， 大转盘隐形福利“1折”券每日限量抽取，持续参与抽奖，机会更大 ！先领券锁定资格，再决定是否使用，避免体验结束后错失叠加优惠的机会。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "机器人"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-17T23:50:48Z",
+    "primary_url": "https://www.cls.cn/detail/2565406",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "【点金互动易】机器人+固态电池，核心产品供应亚马逊家用机器人等多款机器人，卡位机器人仿生皮肤材料环节，这家公司全固态电池设备材料已配合多家电池厂完成样...",
+        "url": "https://www.cls.cn/detail/2565406",
+        "published": "2026-12-17T23:50:48Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_542ea6cf14",
+    "title_zh": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
+    "event_summary": "IT之家 12 月 18 日消息，谷歌宣布，将为学校和家长提供更多管理学生 AI 功能的权限，允许他们选择关闭 Google 搜索中的 AI Overview、AI Mode 等功能。作为参考，谷歌此前要求“学校如果希望学生使用 Google 搜索，就必须同时接受相关 AI 功能”。 此次调整与谷歌和美国联邦贸易委员会（FTC）达成的一项和解协议有关。谷歌同意支付 10 亿美元 （IT之家注：现汇率约合 67.12 亿元人民币）…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-17T23:46:54Z",
+    "primary_url": "https://www.ithome.com/1/043/805.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
+        "url": "https://www.ithome.com/1/043/805.htm",
+        "published": "2026-12-17T23:46:54Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_f18929decb",
+    "title_zh": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+    "event_summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 18 日星期五，今天的重要科技资讯有： 1. 苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期 苹果更新 Apple 账户规则，中国大陆地区切换需绑定 +86 手机号，新增 90 天换区等待期，2027 年 1 月 21 日起生效，家人共享群组受影响。>> 查看详情 2. 可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "DeepSeek"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-17T23:41:15Z",
+    "primary_url": "https://www.ithome.com/1/043/803.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "IT早报 1218：苹果限制 Apple 账户换区新增 90 天等待期；DeepSeek 语音聊天功能上线；涉幽灵外卖快手被罚没 4.17 亿...",
+        "url": "https://www.ithome.com/1/043/803.htm",
+        "published": "2026-12-17T23:41:15Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_cecbf06acb",
+    "title_zh": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+    "event_summary": "IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司， 增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。 IT之家注：LiteRT 是 Google AI Edge 推出的跨平台端侧推理运行时，能让 AI 模型不必依赖云端，直接在手机、电脑等设备上运行。 LiteRT…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "大模型"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-17T23:24:32Z",
+    "primary_url": "https://www.ithome.com/1/043/801.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+        "url": "https://www.ithome.com/1/043/801.htm",
+        "published": "2026-12-17T23:24:32Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_581b72dbf3",
+    "title_zh": "《道路机动车辆生产企业及产品》（第414批）、《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第九十三批）、《减免车辆购置税的新能源汽车车型目录...",
+    "event_summary": "根据《中华人民共和国行政许可法》、《国务院对确需保留的行政审批项目设定行政许可的决定》、《财政部 税务总局 工业和信息化部 交通运输部关于节能 新能源车船享受车船税优惠政策的通知》（财税〔2018〕74号）、《工业和信息化部 财政部 税务总局关于调整享受车船税优惠的节能 新能源汽车产品技术要求的公告》（2025年第25号）、《财政部 税务总局 工业和信息化部…",
+    "source_level": "L1",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "信息化"
+    ],
+    "first_seen_at": "2026-12-18T00:17:58Z",
+    "hot_seen_at": null,
+    "published": "2026-12-16T11:50:56Z",
+    "primary_url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_3f688e4f0f6a4aa79eea51db469c7b80.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "工信部·政策文件",
+        "level": "L1",
+        "title": "《道路机动车辆生产企业及产品》（第414批）、《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第九十三批）、《减免车辆购置税的新能源汽车车型目录...",
+        "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_3f688e4f0f6a4aa79eea51db469c7b80.html",
+        "published": "2026-12-16T11:50:56Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
     "id": "e_7cf95f229d",
     "title_zh": "怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？",
     "event_summary": "12 月 16 日，前 Google 首席科学家 Jeff Dean 公开表示，自己已经签署了由 Open Intelligence Foundation 发起的公开信，呼吁美国国会保护开放模型和言论自由。 参与联署的还有吴恩达、Ion Stoica、DHH、Sebastian Raschka、Eric S. Raymond 等人。 事情起因是美国两党议员于 12 月 9 日联合提出的 TRACE Act 法案，要求 Hugging Face、GitHub 等平台对上传和下载符合监管条件的中国等特定来源 AI…",
@@ -6353,545 +6891,6 @@
         "title": "意法半导体同亚马逊云科技达成数十亿美元供应协议",
         "url": "https://www.36kr.com/newsflashes/4114656325191172",
         "published": "2026-12-16T08:44:51Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_8649c2f71e",
-    "title_zh": "WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-    "event_summary": "36氪获悉，12月16日，WorkBuddy企业版上线 AICC（机密计算）系列模型，首批包括GLM-5.3 AICC、GLM-5.2 AICC与DeepSeek-V4.1-Flash AICC。这批模型已内置于WorkBuddy的模型列表里，企业用户可以一键切换，也可由企业管理员在管理端为相应团队指定机密模型处理敏感数据。目前，WorkBuddy企业专享版（VPC）已上线该能力，旗舰版企业可按需申请开通。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "DeepSeek"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T08:34:06Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4114645756626696",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
-        "url": "https://www.36kr.com/newsflashes/4114645756626696",
-        "published": "2026-12-16T08:34:06Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_60360a0ce7",
-    "title_zh": "勒紧裤腰带：消息称三星电子 DX 部门 600 名高管 2027 年全面冻薪",
-    "event_summary": "IT之家 12 月 16 日消息，综合 ChosunBiz、ETNEWS 等韩媒报道，三星电子负责成品的 设备体验 (DX) 部门的所有 600 名高管将在 2027 年全面停止薪资上调 ，即使是绩效表现优秀或为重点新业务外聘的高管也没有例外。 DX 部门历史上总体表现良好，但今年由于以存储器为代表的半导体原材料价格飙升， 盈利能力显著恶化 ，今年 2、3 季度连续录得 8,000 亿韩元 （IT之家注：现汇率约合 40.41…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "半导体"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T08:13:28Z",
-    "primary_url": "https://www.ithome.com/1/042/854.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "勒紧裤腰带：消息称三星电子 DX 部门 600 名高管 2027 年全面冻薪",
-        "url": "https://www.ithome.com/1/042/854.htm",
-        "published": "2026-12-16T08:13:28Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_6e3d69bc2c",
-    "title_zh": "让 AI 告别“看表头晕”：英伟达开源 Kumo 新模型，7.1 万行表格轻松拿捏",
-    "event_summary": "IT之家 12 月 16 日消息， 英伟达昨日（12 月 15 日）发布 Kumo-Labs 表格语言预测模型（TLP），尝试让 AI 大语言模型直接“读懂”表格。 相关成果已发表于 Hugging Face ，模型权重与代码同步开源。 IT之家援引官方介绍，英伟达指出传统大模型处理表格时，需要先把数据转成文本，这不仅容易破坏结构，还会迅速占满上下文窗口。 TLP 另辟蹊径，借鉴视觉语言模型的思路，把表格视为一种全新的输入模态。它由…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "大模型"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T08:05:18Z",
-    "primary_url": "https://www.ithome.com/1/042/845.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "让 AI 告别“看表头晕”：英伟达开源 Kumo 新模型，7.1 万行表格轻松拿捏",
-        "url": "https://www.ithome.com/1/042/845.htm",
-        "published": "2026-12-16T08:05:18Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_e451635321",
-    "title_zh": "微软Copilot周活跃用户突破8000万",
-    "event_summary": "据与会人士透露，微软执行副总裁雅各布·安德烈乌（Jacob Andreou）周二向员工表示，微软旗下与ChatGPT和Claude竞争的AI工具Copilot过去一年的周活跃用户数量增长了一倍以上，目前已超过8000万。（新浪财经）",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "Claude"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T07:57:05Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4114609357801219",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "微软Copilot周活跃用户突破8000万",
-        "url": "https://www.36kr.com/newsflashes/4114609357801219",
-        "published": "2026-12-16T07:57:05Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_4204082839",
-    "title_zh": "IDC：上半年中国IT服务市场规模达到304.1亿美元，同比增长6.5%",
-    "event_summary": "36氪获悉，国际数据公司（IDC）最新发布的《中国IT服务市场（2026上半年）跟踪》报告显示，2026年上半年，中国IT服务市场规模达到304.1亿美元，同比增长6.5%（按固定汇率计算）。剔除托管基础设施后为193.3亿美元。本期市场呈现出结构升级与服务内容多元化的显著特征。AI应用与智能体加速落地，带动托管基础设施、定制化开发、智能运维、持续运营等高附加值服务需求持续释放；国产化替代进程推动本地化适配和持续运维服务成为新常态。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "智能体"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T07:53:26Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4114605778437890",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "IDC：上半年中国IT服务市场规模达到304.1亿美元，同比增长6.5%",
-        "url": "https://www.36kr.com/newsflashes/4114605778437890",
-        "published": "2026-12-16T07:53:26Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_7f037402ec",
-    "title_zh": "上海市新增12款已完成备案的生成式人工智能服务",
-    "event_summary": "36氪获悉，12月16日，据“网信上海”微信公众号消息，截至12月16日，上海市新增12款已完成备案的生成式人工智能服务，累计已完成225款生成式人工智能服务备案。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "人工智能"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T07:49:25Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4114601833580036",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "上海市新增12款已完成备案的生成式人工智能服务",
-        "url": "https://www.36kr.com/newsflashes/4114601833580036",
-        "published": "2026-12-16T07:49:25Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_8a7ca27307",
-    "title_zh": "美国警方破获重大盗窃案：两辆半挂卡车载有超 2 亿美元英伟达芯片，两名嫌疑人拒不认罪",
-    "event_summary": "IT之家 12 月 16 日消息，美国加州警方成功追回了两辆被盗的大型半挂卡车以及其中价值超 2 亿美元 （IT之家注：现汇率约合 13.41 亿元人民币） 的英伟达芯片，两名男子因涉嫌参与盗窃被捕。 加州方塔纳警察局（Fontana Police Department）公告显示，南加州内陆帝国（Inland Empire，简称 I.E .）地区多个执法机构联合调查了这起案件，成功追回价值超 2 亿美元的英伟达芯片。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "英伟达"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T07:48:49Z",
-    "primary_url": "https://www.ithome.com/1/042/827.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "美国警方破获重大盗窃案：两辆半挂卡车载有超 2 亿美元英伟达芯片，两名嫌疑人拒不认罪",
-        "url": "https://www.ithome.com/1/042/827.htm",
-        "published": "2026-12-16T07:48:49Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_650abab109",
-    "title_zh": "小鹏集团官宣在香港成立研发中心：联动深圳、广州，主攻机器人和通用智能",
-    "event_summary": "IT之家 12 月 16 日消息，小鹏汽车官方今日宣布，小鹏集团正式在香港成立研发中心，目标打造小鹏最大国际研发枢纽。香港研发中心将联动深圳、广州， 聚焦机器人与通用智能两大方向 ，主攻前沿基础研究与高端算法研发。 据IT之家此前报道，在今年 3 月的业绩电话会议上，小鹏汽车董事长兼 CEO 何小鹏表示，2026 年开始，物理 AI 的技术进步将会极大地加速，物理 AI Agent…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "AI + Agent"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T07:47:41Z",
-    "primary_url": "https://www.ithome.com/1/042/826.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "小鹏集团官宣在香港成立研发中心：联动深圳、广州，主攻机器人和通用智能",
-        "url": "https://www.ithome.com/1/042/826.htm",
-        "published": "2026-12-16T07:47:41Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_581b533914",
-    "title_zh": "“全球最小英文文本转语音 AI 模型”：Phonon 4.5M 开源，iPhone 16 Pro 上实时系数可达 86.2x",
-    "event_summary": "IT之家 12 月 16 日消息，法国语音 AI 公司 Gradium 昨日（12 月 15 日）开源了 3 款超轻量级 Phonon 英文文本转语音（TTS）模型， 其中最小的下载体积确实只有 11.5 MB，声称是“全球最小的 TTS 模型”。 上述 3 款英文文本转语音（TTS）模型属于端侧模型，无需服务器和网络即可离线运行，可放进浏览器标签、手机或笔记本 CPU 中。 模型 参数量 q8 量化体积 全精度体积 内置音色…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T07:43:54Z",
-    "primary_url": "https://www.ithome.com/1/042/823.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "“全球最小英文文本转语音 AI 模型”：Phonon 4.5M 开源，iPhone 16 Pro 上实时系数可达 86.2x",
-        "url": "https://www.ithome.com/1/042/823.htm",
-        "published": "2026-12-16T07:43:54Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_e7f3de6d05",
-    "title_zh": "消息称英特尔向韩国 NPU 企业抛出橄榄枝，希望提供半导体设计服务",
-    "event_summary": "IT之家 12 月 16 日消息，韩媒《ChosunBiz》当地时间昨日报道称， Intel（英特尔）已在向该国 NPU 企业推介自身的半导体设计服务 ，客户后续可以选择英特尔代工或其它芯片合同制造商。 在半导体制造流程中，设计服务业者起到沟通芯片设计业者和晶圆厂的作用，承担将客户蓝图转化为可制造方案的责任。 英特尔兼具全球最大 IDM（垂直整合制造）、晶圆代工企业、台积电重要客户这 3…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "台积电"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T07:34:12Z",
-    "primary_url": "https://www.ithome.com/1/042/819.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "消息称英特尔向韩国 NPU 企业抛出橄榄枝，希望提供半导体设计服务",
-        "url": "https://www.ithome.com/1/042/819.htm",
-        "published": "2026-12-16T07:34:12Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_fd3a956b4f",
-    "title_zh": "95 后男子搭建“AI 一键脱衣”网站，获刑 7 年",
-    "event_summary": "IT之家 12 月 16 日消息，据中国裁判文书网 12 月 9 日披露信息，湖北省武汉市青山区人民法院发布一则刑事判决书，95 后男子章某搭建“AI 一键脱衣”网站，获刑 7 年。 判决书显示，章某于 1997 年出生，江苏省沭阳县人，2023 年 7 月，章某在技术人员宋某（1995 年出生）的帮助下，搭建了一个“AI 一键脱衣”网站， 该网站可以将用户上传的承载人脸信息的不特定多数女性照片，通过 AI…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T07:28:06Z",
-    "primary_url": "https://www.ithome.com/1/042/814.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "95 后男子搭建“AI 一键脱衣”网站，获刑 7 年",
-        "url": "https://www.ithome.com/1/042/814.htm",
-        "published": "2026-12-16T07:28:06Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_be12975f6f",
-    "title_zh": "“大上下文”时代要来了？",
-    "event_summary": "同一个模型，为什么你的Agent就是干不过别人？",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "Agent + 模型"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T06:45:02Z",
-    "primary_url": "https://www.tmtpost.com/8242785.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "钛媒体",
-        "level": "L2",
-        "title": "“大上下文”时代要来了？",
-        "url": "https://www.tmtpost.com/8242785.html",
-        "published": "2026-12-16T06:45:02Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_074fbb30f0",
-    "title_zh": "Anthropic 创始人深度访谈：AI 命运看人类选择",
-    "event_summary": "近期 Anthropic 创始人、CEO 达里奥·阿莫代伊在做客《60 分钟》的深度专访，在访谈中，他直面递归自我改进、密码安全、AI 末日论、监管博弈等行业最议题。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "AI + 监管"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T06:33:31Z",
-    "primary_url": "https://www.tmtpost.com/8242868.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "钛媒体",
-        "level": "L2",
-        "title": "Anthropic 创始人深度访谈：AI 命运看人类选择",
-        "url": "https://www.tmtpost.com/8242868.html",
-        "published": "2026-12-16T06:33:31Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_671c5425b8",
-    "title_zh": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
-    "event_summary": "依旧是视频生成 Top 1 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "模型 + 发布"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T06:16:54Z",
-    "primary_url": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "爱范儿",
-        "level": "L2",
-        "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
-        "url": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign",
-        "published": "2026-12-16T06:16:54Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_fdbb3a3994",
-    "title_zh": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
-    "event_summary": "大厂抢订的数百万张合规卡，暂停出货 据业内人士透露，国内互联网大厂原计划采购英伟达某款合规卡，数量在300万至800万张之间。大厂采购这批卡，既有满足自身算力需求的考虑，也可能利用优先拿货优势，将部分卡加价转售。 另有业内人士表示，大厂真正用于推理业务的主要是另一款72GB专业卡，此前至少有3家互联网大厂计划采购。 不过，业内人士了解到，早在一个月前，这两款卡就已传出非正式停货的消息。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "AI + 芯片"
-    ],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": null,
-    "published": "2026-12-16T03:58:00Z",
-    "primary_url": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "雷峰网",
-        "level": "L2",
-        "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
-        "url": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
-        "published": "2026-12-16T03:58:00Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_8d286c5d2a",
-    "title_zh": "AI 攻击工具正在对技术债务进行追加保证金通知",
-    "event_summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks.…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": "2026-12-16T03:26:39Z",
-    "published": "2026-12-16T03:26:39Z",
-    "primary_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "Hacker News",
-        "level": "L3",
-        "title": "AI 攻击工具正在对技术债务进行追加保证金通知",
-        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-        "published": "2026-12-16T03:26:39Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_467051d5f6",
-    "title_zh": "使用 LLM 实现更快的无损压缩",
-    "event_summary": "We’re about to be swamped with agent logs. The agent logs OpenAI reported in the HuggingFace incident were ~10,000x the size of all Wikipedia text . Outside frontier labs, agent logs that are used…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-16T09:25:59Z",
-    "hot_seen_at": "2026-12-16T01:42:12Z",
-    "published": "2026-12-16T01:42:12Z",
-    "primary_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "Hacker News",
-        "level": "L3",
-        "title": "使用 LLM 实现更快的无损压缩",
-        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-        "published": "2026-12-16T01:42:12Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_939eff62a2",
-    "title_zh": "特朗普：美国愿向中国出口更多芯片",
-    "event_summary": "当地时间12月15日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。特朗普表示美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "芯片 + 出口"
-    ],
-    "first_seen_at": "2026-12-16T05:53:27Z",
-    "hot_seen_at": "2026-12-16T05:53:27Z",
-    "published": "2026-12-16T05:53:27Z",
-    "primary_url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87",
-    "source_count": 2,
-    "links": [
-      {
-        "source": "今日头条热榜",
-        "level": "L3",
-        "title": "特朗普：美国愿向中国出口更多芯片",
-        "url": "https://www.toutiao.com/trending/7719755409858235945/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719755409858235945%22%2C%22hot_board_impr_id%22%3A%2220261217075737F5796B6C388C0493E591%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87%22%7D&rank=&style_id=40132&topic_id=7719755409858235945",
-        "published": "2026-12-16T23:58:43Z"
-      },
-      {
-        "source": "百度热搜",
-        "level": "L3",
-        "title": "特朗普：美国愿向中国出口更多芯片",
-        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87",
-        "published": "2026-12-16T05:53:27Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_3b5351f4d1",
-    "title_zh": "特朗普称英伟达损害了经济",
-    "event_summary": "近日，在G20峰会新闻发布会上，美国总统特朗普回应有关黄仁勋的提问时表示，英伟达确实给经济造成了损害，黄仁勋已吸取惨痛教训，他同时称赞黄仁勋是杰出人才。",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "英伟达"
-    ],
-    "first_seen_at": "2026-12-16T05:53:27Z",
-    "hot_seen_at": "2026-12-16T05:53:27Z",
-    "published": "2026-12-16T05:53:27Z",
-    "primary_url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8D%9F%E5%AE%B3%E4%BA%86%E7%BB%8F%E6%B5%8E",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "百度热搜",
-        "level": "L3",
-        "title": "特朗普称英伟达损害了经济",
-        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8D%9F%E5%AE%B3%E4%BA%86%E7%BB%8F%E6%B5%8E",
-        "published": "2026-12-16T05:53:27Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_1d0bdcc22d",
-    "title_zh": "豆包回应“已整容”",
-    "event_summary": "12月16日，豆包回应换新头像被调侃整容冲上热搜。此前字节跳动推送16.2.0版本更换App图标，网友晒对比图戏称“豆包整容了”。豆包回应称算不上整容，就是换个新样子。目前仅iOS 27以上显示新头像，11月中旬其办公版也已换Logo。",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "豆包"
-    ],
-    "first_seen_at": "2026-12-16T05:53:27Z",
-    "hot_seen_at": "2026-12-16T05:53:27Z",
-    "published": "2026-12-16T05:53:27Z",
-    "primary_url": "https://www.baidu.com/s?wd=%E8%B1%86%E5%8C%85%E5%9B%9E%E5%BA%94%E2%80%9C%E5%B7%B2%E6%95%B4%E5%AE%B9%E2%80%9D",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "百度热搜",
-        "level": "L3",
-        "title": "豆包回应“已整容”",
-        "url": "https://www.baidu.com/s?wd=%E8%B1%86%E5%8C%85%E5%9B%9E%E5%BA%94%E2%80%9C%E5%B7%B2%E6%95%B4%E5%AE%B9%E2%80%9D",
-        "published": "2026-12-16T05:53:27Z"
       }
     ],
     "needs_translation": false
