@@ -1,26 +1,26 @@
 {
-  "run_at": "2026-12-28T06:03:33Z",
+  "run_at": "2026-12-28T14:03:11Z",
   "stages": {
     "sources": 34,
-    "sources_ok": 28,
-    "raw": 574,
-    "after_keywords": 42,
-    "merged": 642,
+    "sources_ok": 24,
+    "raw": 466,
+    "after_keywords": 45,
+    "merged": 645,
     "written": 600,
-    "body_filled": 5,
-    "new_today": 85
+    "body_filled": 9,
+    "new_today": 126
   },
   "sources": [
     {
       "id": "gov-zuixin",
       "name": "国务院·最新政策",
       "level": "L1",
-      "ok": true,
-      "raw": 20,
+      "ok": false,
+      "raw": 0,
       "kept": 0,
-      "ms": 643,
-      "mirror": "https://hub.slarker.me",
-      "error": ""
+      "ms": 120372,
+      "mirror": "",
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/zhengce/zuixin :: HTTP Error 504: Gateway Time-out"
     },
     {
       "id": "miit-yjzj",
@@ -29,9 +29,9 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 62813,
+      "ms": 120378,
       "mirror": "",
-      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/miit/yjzj :: HTTP Error 503: Service Unavailable"
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/miit/yjzj :: HTTP Error 504: Gateway Time-out"
     },
     {
       "id": "miit-zcwj",
@@ -40,9 +40,9 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 63475,
+      "ms": 120377,
       "mirror": "",
-      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/miit/zcwj :: HTTP Error 503: Service Unavailable"
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/miit/zcwj :: The read operation timed out"
     },
     {
       "id": "mofcom-home",
@@ -51,7 +51,7 @@
       "ok": true,
       "raw": 8,
       "kept": 0,
-      "ms": 1387,
+      "ms": 1588,
       "mirror": "",
       "error": ""
     },
@@ -62,7 +62,7 @@
       "ok": true,
       "raw": 16,
       "kept": 0,
-      "ms": 1619,
+      "ms": 1554,
       "mirror": "",
       "error": ""
     },
@@ -70,12 +70,12 @@
       "id": "36kr-flash",
       "name": "36氪·快讯",
       "level": "L2",
-      "ok": true,
-      "raw": 20,
-      "kept": 3,
-      "ms": 645,
-      "mirror": "https://rsshub.rssforever.com",
-      "error": ""
+      "ok": false,
+      "raw": 0,
+      "kept": 0,
+      "ms": 120627,
+      "mirror": "",
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://hub.slarker.me/36kr/newsflashes :: The read operation timed out"
     },
     {
       "id": "ars-technica",
@@ -83,8 +83,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 0,
-      "ms": 130,
+      "kept": 1,
+      "ms": 88,
       "mirror": "",
       "error": ""
     },
@@ -92,12 +92,12 @@
       "id": "cls-telegraph",
       "name": "财联社·电报",
       "level": "L2",
-      "ok": true,
-      "raw": 20,
-      "kept": 2,
-      "ms": 241,
-      "mirror": "https://hub.slarker.me",
-      "error": ""
+      "ok": false,
+      "raw": 0,
+      "kept": 0,
+      "ms": 120253,
+      "mirror": "",
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/cls/telegraph :: HTTP Error 504: Gateway Time-out"
     },
     {
       "id": "deepmind",
@@ -106,7 +106,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 200,
+      "ms": 302,
       "mirror": "",
       "error": ""
     },
@@ -117,7 +117,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 2524,
+      "ms": 1225,
       "mirror": "",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -128,7 +128,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 195,
+      "ms": 384,
       "mirror": "",
       "error": ""
     },
@@ -139,7 +139,7 @@
       "ok": true,
       "raw": 20,
       "kept": 2,
-      "ms": 1499,
+      "ms": 1240,
       "mirror": "",
       "error": ""
     },
@@ -150,7 +150,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 1280,
+      "ms": 1195,
       "mirror": "",
       "error": "HTTP Error 404: Not Found"
     },
@@ -160,8 +160,8 @@
       "level": "L2",
       "ok": true,
       "raw": 40,
-      "kept": 15,
-      "ms": 230,
+      "kept": 8,
+      "ms": 744,
       "mirror": "",
       "error": ""
     },
@@ -172,7 +172,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 1704,
+      "ms": 1820,
       "mirror": "",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -183,7 +183,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 86,
+      "ms": 79,
       "mirror": "",
       "error": ""
     },
@@ -194,7 +194,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 90,
+      "ms": 64,
       "mirror": "",
       "error": ""
     },
@@ -205,7 +205,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 261,
+      "ms": 298,
       "mirror": "",
       "error": ""
     },
@@ -215,8 +215,8 @@
       "level": "L2",
       "ok": true,
       "raw": 10,
-      "kept": 0,
-      "ms": 1615,
+      "kept": 10,
+      "ms": 2027,
       "mirror": "",
       "error": ""
     },
@@ -227,7 +227,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 3379,
+      "ms": 2127,
       "mirror": "",
       "error": ""
     },
@@ -237,8 +237,8 @@
       "level": "L2",
       "ok": true,
       "raw": 10,
-      "kept": 1,
-      "ms": 1137,
+      "kept": 0,
+      "ms": 9258,
       "mirror": "",
       "error": ""
     },
@@ -249,7 +249,7 @@
       "ok": true,
       "raw": 20,
       "kept": 0,
-      "ms": 52,
+      "ms": 50,
       "mirror": "",
       "error": ""
     },
@@ -259,8 +259,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 1,
-      "ms": 1167,
+      "kept": 0,
+      "ms": 1616,
       "mirror": "",
       "error": ""
     },
@@ -269,9 +269,9 @@
       "name": "钛媒体",
       "level": "L2",
       "ok": true,
-      "raw": 16,
-      "kept": 4,
-      "ms": 1843,
+      "raw": 19,
+      "kept": 5,
+      "ms": 2900,
       "mirror": "",
       "error": ""
     },
@@ -281,8 +281,8 @@
       "level": "L2",
       "ok": true,
       "raw": 10,
-      "kept": 0,
-      "ms": 55,
+      "kept": 3,
+      "ms": 91,
       "mirror": "",
       "error": ""
     },
@@ -293,7 +293,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 48,
+      "ms": 82,
       "mirror": "",
       "error": "GET failed after 1 attempts: https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30 :: <urlopen error [Errno -2] Name or service not known>"
     },
@@ -301,21 +301,21 @@
       "id": "baidu-top",
       "name": "百度热搜",
       "level": "L3",
-      "ok": true,
-      "raw": 50,
-      "kept": 2,
-      "ms": 691,
-      "mirror": "https://rsshub.rssforever.com",
-      "error": ""
+      "ok": false,
+      "raw": 0,
+      "kept": 0,
+      "ms": 120285,
+      "mirror": "",
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://hub.slarker.me/baidu/top :: The read operation timed out"
     },
     {
       "id": "github-trending",
       "name": "GitHub Trending",
       "level": "L3",
       "ok": true,
-      "raw": 13,
+      "raw": 10,
       "kept": 0,
-      "ms": 42,
+      "ms": 931,
       "mirror": "",
       "error": ""
     },
@@ -324,9 +324,9 @@
       "name": "Hacker News",
       "level": "L3",
       "ok": true,
-      "raw": 16,
-      "kept": 2,
-      "ms": 141,
+      "raw": 18,
+      "kept": 3,
+      "ms": 401,
       "mirror": "",
       "error": ""
     },
@@ -336,8 +336,8 @@
       "level": "L3",
       "ok": true,
       "raw": 50,
-      "kept": 6,
-      "ms": 1531,
+      "kept": 8,
+      "ms": 1421,
       "mirror": "",
       "error": ""
     },
@@ -348,7 +348,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 43,
+      "ms": 44,
       "mirror": "",
       "error": ""
     },
@@ -369,8 +369,8 @@
       "level": "L3",
       "ok": true,
       "raw": 50,
-      "kept": 2,
-      "ms": 629,
+      "kept": 0,
+      "ms": 776,
       "mirror": "",
       "error": ""
     },
@@ -380,18 +380,18 @@
       "level": "L3",
       "ok": true,
       "raw": 30,
-      "kept": 2,
-      "ms": 1255,
+      "kept": 5,
+      "ms": 1270,
       "mirror": "",
       "error": ""
     }
   ],
   "events": {
-    "run_at": "2026-12-28T06:04:09Z",
+    "run_at": "2026-12-28T14:05:47Z",
     "items": 600,
     "events": 260,
-    "translated": 2,
-    "new_today": 67,
+    "translated": 0,
+    "new_today": 102,
     "model": "glm-4.7-flash"
   }
 }
