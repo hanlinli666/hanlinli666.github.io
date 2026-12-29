@@ -1,5 +1,688 @@
 [
   {
+    "id": "e_50ea876072",
+    "title_zh": "黑客开始偷个人银行账户的钱了",
+    "event_summary": "近日，黑客借助AI工具攻击中国大陆金融机构，涉及50多家第三方支付机构，个别企业被盗几百万元。此前，马来亚银行新加坡分行表示，约有1160名该行客户受网络安全事件影响，已有个人账户遭攻击。针对盗刷损失，2021年最高法司法解释明确银行需承担举证责任并赔偿储户，但AI攻击潮正引发对金融机构的信任危机。",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "网络安全 + AI"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": "2026-12-29T13:23:35Z",
+    "published": "2026-12-29T13:23:35Z",
+    "primary_url": "https://www.baidu.com/s?wd=%E9%BB%91%E5%AE%A2%E5%BC%80%E5%A7%8B%E5%81%B7%E4%B8%AA%E4%BA%BA%E9%93%B6%E8%A1%8C%E8%B4%A6%E6%88%B7%E7%9A%84%E9%92%B1%E4%BA%86",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "百度热搜",
+        "level": "L3",
+        "title": "黑客开始偷个人银行账户的钱了",
+        "url": "https://www.baidu.com/s?wd=%E9%BB%91%E5%AE%A2%E5%BC%80%E5%A7%8B%E5%81%B7%E4%B8%AA%E4%BA%BA%E9%93%B6%E8%A1%8C%E8%B4%A6%E6%88%B7%E7%9A%84%E9%92%B1%E4%BA%86",
+        "published": "2026-12-29T13:23:35Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_304ff027aa",
+    "title_zh": "千元手机近乎消失",
+    "event_summary": "近日，机构报告预计2026年中国智能手机出货量将同比下降11%，降至2012年来最低水平。因AI产业爆发带动存储芯片需求增长，手机成本攀升，厂商面临“不涨价可能卖一部赔一部”压力并集体涨价，千元机近乎消失。受此影响，市场呈“量跌价升”局面，低端机用户流向二手市场，份额向头部厂商集中。",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "AI + 芯片"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": "2026-12-29T13:23:35Z",
+    "published": "2026-12-29T13:23:35Z",
+    "primary_url": "https://www.baidu.com/s?wd=%E5%8D%83%E5%85%83%E6%89%8B%E6%9C%BA%E8%BF%91%E4%B9%8E%E6%B6%88%E5%A4%B1",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "百度热搜",
+        "level": "L3",
+        "title": "千元手机近乎消失",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%83%E5%85%83%E6%89%8B%E6%9C%BA%E8%BF%91%E4%B9%8E%E6%B6%88%E5%A4%B1",
+        "published": "2026-12-29T13:23:35Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_5ec363be3d",
+    "title_zh": "我用 AI 写了个微信小游戏，做了 66 关，已经上架了",
+    "event_summary": "原版游戏是国外大神做的 Excel 中的游戏版本，我重新设计了关卡和UI，并增加了 33 关，欢迎体验～ 一个人能做吗？能。我用 AI 写的《翻滚方块小岛》，现在已经在微信小游戏免费上架了。 要说难度，倒是有件事挺能说明问题。游戏做到 66 关的时候，我还在改一个「×」。…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": "2026-12-29T13:23:35Z",
+    "published": "2026-12-29T13:23:35Z",
+    "primary_url": "https://juejin.cn/post/7724533532148727851",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "我用 AI 写了个微信小游戏，做了 66 关，已经上架了",
+        "url": "https://juejin.cn/post/7724533532148727851",
+        "published": "2026-12-29T13:23:35Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_1d0c77a667",
+    "title_zh": "Claude 回复被截断，别再说「继续」了：Resumable Messages 的 5 个坑，附 Go 代码",
+    "event_summary": "代码里接到过 stop_reason: \"max_tokens\" 的人都懂那个场面：正文停在一句话中间，工具调用停在半个 JSON 参数上。以前只有三条路，调大 max_tokens 重跑一遍钱再花一次，自己补一句「继续」把半截文本塞回去，或者干脆让它重写。 12 月 22 日，Anthropic 在 Messages API 上开了 Resumable Messages 的 beta，请求头…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "Claude"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": "2026-12-29T13:23:35Z",
+    "published": "2026-12-29T13:23:35Z",
+    "primary_url": "https://juejin.cn/post/7723440096289439759",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "掘金热榜",
+        "level": "L3",
+        "title": "Claude 回复被截断，别再说「继续」了：Resumable Messages 的 5 个坑，附 Go 代码",
+        "url": "https://juejin.cn/post/7723440096289439759",
+        "published": "2026-12-29T13:23:35Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_d4b08bc23f",
+    "title_zh": "如何评价刘强东启动京东「涅槃计划」，希望在AI时代尽可能保住员工岗位？这个计划能实现吗？",
+    "event_summary": "12月29日，京东集团宣布，将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用京东集团机器人全球运控中心、京东集团无人机全球运控中心、京东集团无人车全球运控中心。加上已经运行的京东集团全球客服中心和京东集团全球培训中心，京东将在宿迁落地六大全球中心。…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "智能体"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": "2026-12-29T13:23:35Z",
+    "published": "2026-12-29T13:23:35Z",
+    "primary_url": "https://www.zhihu.com/question/2121281641649922051",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "知乎热榜",
+        "level": "L3",
+        "title": "如何评价刘强东启动京东「涅槃计划」，希望在AI时代尽可能保住员工岗位？这个计划能实现吗？",
+        "url": "https://www.zhihu.com/question/2121281641649922051",
+        "published": "2026-12-29T13:23:35Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_518fb9f58c",
+    "title_zh": "如何看待ChatGPT输入框能预测用户下一句话？ 它能猜到用户要修改什么，为什么不一开始就做好？",
+    "event_summary": "2026 年 10 月，OpenAI 开始在 Codex 中测试Composer Predictions（输入框预测），12 月进一步扩大了使用范围。 有用户提到，AI 没有把事情做好，但在用户准备表达不满时，输入框已经替他想好了批评 AI 的话。 开发者 @jarrodwatts 则提出了一个让人哭笑不得的问题。既然 AI 能够预测我接下来会要求它修正什么，为什么一开始不直接把事情做好？ 没想到，Sam Altman 亲自回应，表示自己也一直在琢磨这个问题。OpenAI 的 Jason…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": "2026-12-29T13:23:35Z",
+    "published": "2026-12-29T13:23:35Z",
+    "primary_url": "https://www.zhihu.com/question/2120977077507847315",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "知乎热榜",
+        "level": "L3",
+        "title": "如何看待ChatGPT输入框能预测用户下一句话？ 它能猜到用户要修改什么，为什么不一开始就做好？",
+        "url": "https://www.zhihu.com/question/2120977077507847315",
+        "published": "2026-12-29T13:23:35Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_6577ca1e06",
+    "title_zh": "Claude 办公套件是职场平庸化的合乎逻辑的一步",
+    "event_summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T13:00:00Z",
+    "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "The Verge AI",
+        "level": "L2",
+        "title": "Claude 办公套件是职场平庸化的合乎逻辑的一步",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "published": "2026-12-29T13:00:00Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_0c742d8bac",
+    "title_zh": "国会针对大型科技公司的宏大计划指南",
+    "event_summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T13:00:00Z",
+    "primary_url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "The Verge AI",
+        "level": "L2",
+        "title": "国会针对大型科技公司的宏大计划指南",
+        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+        "published": "2026-12-29T13:00:00Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_01fbde381d",
+    "title_zh": "TCL中环：子公司拟82亿元投建合肥集成电路用半导体大硅片项目",
+    "event_summary": "36氪获悉，TCL中环公告，公司控股子公司中环领先拟与合肥经开区管委会签署投资协议，在合肥实施集成电路用半导体大硅片项目，投资总额约82亿元，主要生产12英寸集成电路用硅单晶抛光片及外延片，适用于逻辑芯片、闪存芯片、动态随机存储芯片、图像传感器、显示驱动芯片、高端封装等领域。规划12英寸抛光片40万片/月、外延片20万片/月产能。中环领先拟与合肥建投、合肥海恒共同设立合资公司作为项目实施主体，注册资本31亿元，其中中环领先出资17亿元持…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "半导体"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T12:55:26Z",
+    "primary_url": "https://www.36kr.com/newsflashes/4133307227006469",
+    "source_count": 2,
+    "links": [
+      {
+        "source": "36氪·快讯",
+        "level": "L2",
+        "title": "TCL中环：子公司拟82亿元投建合肥集成电路用半导体大硅片项目",
+        "url": "https://www.36kr.com/newsflashes/4133307227006469",
+        "published": "2026-12-29T12:57:32Z"
+      },
+      {
+        "source": "财联社·电报",
+        "level": "L2",
+        "title": "TCL中环：子公司拟82亿元投建合肥集成电路用半导体大硅片项目 适用于闪存芯片、动态随机存储芯片等领域",
+        "url": "https://www.cls.cn/detail/2576128",
+        "published": "2026-12-29T12:55:26Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_78b17985eb",
+    "title_zh": "中国航天科工发布航天防务行业大模型",
+    "event_summary": "36氪获悉，据中国航天科工消息，12月29日，中国航天科工集团有限公司在京举行航天防务行业大模型发布会，智能赋能装备发展全场景、科研生产全流程、经营管理全过程加速升级。据介绍，此次发布的大模型为航天防务领域首个行业大模型，汇聚了专业通识与高质量业务数据，覆盖典型高价值场景，具备行业通识强、感知与决策性能先进等特征，可面向业务实际需求，支撑研发设计应用自动化、数字化、智能化，经营管理数字助手、数字员工、数字专家三岗协同。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "大模型"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T12:40:56Z",
+    "primary_url": "https://www.36kr.com/newsflashes/4133290913851144",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "36氪·快讯",
+        "level": "L2",
+        "title": "中国航天科工发布航天防务行业大模型",
+        "url": "https://www.36kr.com/newsflashes/4133290913851144",
+        "published": "2026-12-29T12:40:56Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_f7ee5f154a",
+    "title_zh": "智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
+    "event_summary": "技术叙事主导着2026年上半年整个具身智能行业，那时大家关心的还是技术路线的分歧和优劣：架构的创新、数据的优化、训练的投入、世界模型的引入等等。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "具身智能"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T12:13:55Z",
+    "primary_url": "https://www.tmtpost.com/8255718.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "钛媒体",
+        "level": "L2",
+        "title": "智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
+        "url": "https://www.tmtpost.com/8255718.html",
+        "published": "2026-12-29T12:13:55Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_328c13b338",
+    "title_zh": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
+    "event_summary": "IT之家 12 月 29 日消息，据《商业内幕》（Business Insider）美国东部时间 12 月 29 日报道，在美国政府今年夏天实施 AI 模型访问限制后，多家欧洲企业开始重新评估对美国闭源 AI 提供商的依赖，转而将工作流迁移至法国 Mistral 以及中国开源权重模型等非美方案。 以下为原文完整译文： 来自华盛顿的一纸命令，让部分欧洲企业开始重新思考自己所使用的 AI 工具。 今年 6 月，美国政府以国家安全为由…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T12:10:47Z",
+    "primary_url": "https://www.ithome.com/1/049/389.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
+        "url": "https://www.ithome.com/1/049/389.htm",
+        "published": "2026-12-29T12:10:47Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_ac1e249487",
+    "title_zh": "摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，2027 年 10 万亿参数大模型才可能跻身全球前三",
+    "event_summary": "IT之家 12 月 29 日消息，摩尔线程创始人、董事长兼 CEO 张建中今日在 2026 MUSA 开发者大会上谈到了他对于 2027 年 AI 领域的看法和预测。 张建中指出，目前国内最好的模型可能只有 2.8 万亿参数，而 2027 年一定是 5 万亿以上参数的模型才能参与竞争，10 万亿以上参数的模型可能才会排到全球前三。10 万卡级别的集群是必须的，才能训练出 10 万亿参数的大模型。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "大模型"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T12:06:37Z",
+    "primary_url": "https://www.ithome.com/1/049/386.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，2027 年 10 万亿参数大模型才可能跻身全球前三",
+        "url": "https://www.ithome.com/1/049/386.htm",
+        "published": "2026-12-29T12:06:37Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_2ea46e1c4f",
+    "title_zh": "大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？",
+    "event_summary": "文｜花儿街财经，文｜侯煜，编辑｜cc孙聪颖 2026 年的 AI 行业，交出了一份冷热交织的答卷。 先看积极的一面。截至12 月初，国内 API 全年总调用量突破 3000T，11 月国产大模型在 Top10 模型里的调用占比达到 88.9%。 10 月国内 AI 全景活跃用户超过 7.5…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "大模型"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T11:52:11Z",
+    "primary_url": "https://www.tmtpost.com/8255757.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "钛媒体",
+        "level": "L2",
+        "title": "大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？",
+        "url": "https://www.tmtpost.com/8255757.html",
+        "published": "2026-12-29T11:52:11Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_6b7d2a7506",
+    "title_zh": "影驰同德 XTR Station 395 (PLUS) 桌面 AI 工作站上市，13999 元起",
+    "event_summary": "IT之家 12 月 29 日消息，影驰 (GALAX) 今日宣布两款基于 AMD 锐龙 AI Max+ 395 处理器的同德 (Palit) 桌面 AI 工作站上市。 XTR Station 395：64GB LPDDR5X-8000 + 1TB SSD， 首发价 13,999 元 ； XTR Station 395 PLUS：128GB LPDDR5X-8000 + 2TB SSD， 首发价 25,999 元 。 XTR…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T11:44:41Z",
+    "primary_url": "https://www.ithome.com/1/049/372.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "影驰同德 XTR Station 395 (PLUS) 桌面 AI 工作站上市，13999 元起",
+        "url": "https://www.ithome.com/1/049/372.htm",
+        "published": "2026-12-29T11:44:41Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_617d63ca87",
+    "title_zh": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
+    "event_summary": "IT之家 12 月 29 日消息，腾讯元宝团队打造的个人 AI 助手“小元”已于 12 月 25 日上架苹果 App Store，支持 iPhone、iPad 免费下载。安卓版本于 12 月 29 日上架小米、华为、vivo 等各大应用商店，但目前仍需邀请码才能进入。 与腾讯元宝不同，“小元”定位为能够处理实际任务的 AI 个人助手，除聊天、提供建议外，还可帮助用户处理衣食住行中的各类事务。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "AI + 应用"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T11:41:20Z",
+    "primary_url": "https://www.ithome.com/1/049/362.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
+        "url": "https://www.ithome.com/1/049/362.htm",
+        "published": "2026-12-29T11:41:20Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_cd103dbeb6",
+    "title_zh": "索尼更新 PlayStation 隐私政策，允许在无退出选项的情况下用个人数据训练 AI",
+    "event_summary": "Sony Interactive Entertainment has updated its PlayStation Privacy Policy to say it may use players' personal information to develop and train artificial intelligence and machine learning models.…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": "2026-12-29T11:37:46Z",
+    "published": "2026-12-29T11:37:46Z",
+    "primary_url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "Hacker News",
+        "level": "L3",
+        "title": "索尼更新 PlayStation 隐私政策，允许在无退出选项的情况下用个人数据训练 AI",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "published": "2026-12-29T11:37:46Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_a3349557d5",
+    "title_zh": "联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘",
+    "event_summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 今日独家曝光了联想 ThinkBook 6-in-1 AI PC 概念笔记本。这款运行 Windows 11 的设备配备两块屏幕、可拆卸键盘以及独特的双铰链结构，支持六种使用模式。 该媒体获得的宣传图片和文案显示，这款设备即将亮相，预计会在美国太平洋时间 2027 年 1 月 6 日下午 5 时（北京时间 1 月 7 日上午 9 时）开幕的 CES 2027…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T11:19:12Z",
+    "primary_url": "https://www.ithome.com/1/049/356.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘",
+        "url": "https://www.ithome.com/1/049/356.htm",
+        "published": "2026-12-29T11:19:12Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_711573dcb6",
+    "title_zh": "Anthropic 移除 Claude 静默扫描设备的功能",
+    "event_summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T11:11:29Z",
+    "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "The Verge AI",
+        "level": "L2",
+        "title": "Anthropic 移除 Claude 静默扫描设备的功能",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "published": "2026-12-29T11:11:29Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_e2e64dec7a",
+    "title_zh": "Mistral 坦言无法确认遭黑客复制走的具体数据内容，敦促用户速换密码及 API 密钥",
+    "event_summary": "IT之家 12 月 29 日消息，AI 公司 Mistral 近日披露 有身份不明的第三方未经授权访问了旗下 Vibe 沙盒环境 。该事件可能导致部分用户的源代码、上传文件及 AI 对话记录等敏感信息面临泄露风险。 Mistral 表示，此次攻击在数小时内得到控制，遭到入侵的沙盒环境也已关闭。公司已经直接通知受影响客户，并与相关主管部门开展独立调查，同时采取必要措施加强平台安全防护。 目前，Mistral…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T10:57:22Z",
+    "primary_url": "https://www.ithome.com/1/049/346.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "Mistral 坦言无法确认遭黑客复制走的具体数据内容，敦促用户速换密码及 API 密钥",
+        "url": "https://www.ithome.com/1/049/346.htm",
+        "published": "2026-12-29T10:57:22Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_e8d34f549c",
+    "title_zh": "LibTV、updream和即梦，让视频模型成了新时代供应商？",
+    "event_summary": "2026年最后一个月，HappyWan、Kling 4.5 Preview、PixVerse V7、Seedance 2.6 等多款视频模型接连亮相。有人感慨： 模型迭代的速度，终于还是超过了人类创作者试错和切换的耐受能力了。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T10:56:58Z",
+    "primary_url": "https://www.tmtpost.com/8256717.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "钛媒体",
+        "level": "L2",
+        "title": "LibTV、updream和即梦，让视频模型成了新时代供应商？",
+        "url": "https://www.tmtpost.com/8256717.html",
+        "published": "2026-12-29T10:56:58Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_cebc0f10a7",
+    "title_zh": "科龙发布无音感磁悬浮技术：噪音降至 13 分贝，刷新全球空调静音纪录",
+    "event_summary": "IT之家 12 月 29 日消息，在今日举办的科龙空调 2027 超级技术暨新品发布会上，科龙“无音感磁悬浮技术”正式发布。官方宣称，该技术可将空调运行噪音降至 13 分贝，刷新全球空调静音纪录，同时支持 10 秒速冷、20 秒速热，叠加 AI 节能算法后省电效率可达 50%。…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T10:55:36Z",
+    "primary_url": "https://www.ithome.com/1/049/345.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "科龙发布无音感磁悬浮技术：噪音降至 13 分贝，刷新全球空调静音纪录",
+        "url": "https://www.ithome.com/1/049/345.htm",
+        "published": "2026-12-29T10:55:36Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_721f52f833",
+    "title_zh": "2027 年“两新”政策“上新”：消费品以旧换新明确支持三个类别，家庭清洁机器人首次纳入支持",
+    "event_summary": "IT之家 12 月 29 日消息，国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。 2027 年政策在总体延续 2026…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "机器人"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T10:52:11Z",
+    "primary_url": "https://www.ithome.com/1/049/343.htm",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "IT之家",
+        "level": "L2",
+        "title": "2027 年“两新”政策“上新”：消费品以旧换新明确支持三个类别，家庭清洁机器人首次纳入支持",
+        "url": "https://www.ithome.com/1/049/343.htm",
+        "published": "2026-12-29T10:52:11Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_a1b6def663",
+    "title_zh": "机器人“教官”：时薪10元，宝妈是主力",
+    "event_summary": "数据采集，正顺着数据采集众包平台，下沉到县城宝妈、失意小老板、待岗中年人的手里。",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "机器人"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T10:11:31Z",
+    "primary_url": "https://www.tmtpost.com/8256603.html",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "钛媒体",
+        "level": "L2",
+        "title": "机器人“教官”：时薪10元，宝妈是主力",
+        "url": "https://www.tmtpost.com/8256603.html",
+        "published": "2026-12-29T10:11:31Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_7e6b4c7188",
+    "title_zh": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+    "event_summary": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon 查看全文",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-29T09:03:00Z",
+    "primary_url": "https://sspai.com/post/121846",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "少数派",
+        "level": "L2",
+        "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+        "url": "https://sspai.com/post/121846",
+        "published": "2026-12-29T09:03:00Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_5edc3770c2",
+    "title_zh": "DeepSeek研究员：到明年底AI会强大到“难以想象”，不能“大睡”坐等模型能力提升",
+    "event_summary": "即将到来的2027年，AI将如何改写人类世界？ 12月27日，DeepSeek算子研究员刘胜与发文，谈到AI发展趋势、个人去向及对未来社会形态的看法。他坦言，当前变化太快，“快到我连半年后的局面都看不清”，但AI一定会继续发展，能力仍会不断进步。“我不认为这是仅凭某些公司的鼓噪就能停止的——科技的不断进步是不可阻挡的历史趋势。”…",
+    "source_level": "L2",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "DeepSeek"
+    ],
+    "first_seen_at": "2026-12-29T13:23:35Z",
+    "hot_seen_at": null,
+    "published": "2026-12-28T15:06:26Z",
+    "primary_url": "https://www.thepaper.cn/newsDetail_forward_34804632",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "澎湃·热新闻",
+        "level": "L2",
+        "title": "DeepSeek研究员：到明年底AI会强大到“难以想象”，不能“大睡”坐等模型能力提升",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34804632",
+        "published": "2026-12-28T15:06:26Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
     "id": "e_b9c9f1dd71",
     "title_zh": "DeepSeek崩了 官方：正修复",
     "event_summary": "12月28日，话题“DeepSeek崩了”引发热议，不少网友反映一直显示“服务器繁忙”。DeepSeek官网显示，网页/API性能下降，已定位原因，正在实施修复。",
@@ -839,6 +1522,33 @@
         "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
         "url": "https://www.qbitai.com/2026/12/519988.html",
         "published": "2026-12-29T02:51:21Z"
+      }
+    ],
+    "needs_translation": false
+  },
+  {
+    "id": "e_02098b1a61",
+    "title_zh": "从 Claude 中移除欺诈预防测试",
+    "event_summary": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The…",
+    "source_level": "L3",
+    "policy_stage": "不适用",
+    "key_entities": [],
+    "potential_impact": null,
+    "topics": [
+      "Claude"
+    ],
+    "first_seen_at": "2026-12-29T09:26:03Z",
+    "hot_seen_at": "2026-12-29T01:18:53Z",
+    "published": "2026-12-29T01:18:53Z",
+    "primary_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "source_count": 1,
+    "links": [
+      {
+        "source": "Hacker News",
+        "level": "L3",
+        "title": "从 Claude 中移除欺诈预防测试",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "published": "2026-12-29T01:18:53Z"
       }
     ],
     "needs_translation": false
@@ -6182,715 +6892,6 @@
         "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
         "url": "https://www.ithome.com/1/048/200.htm",
         "published": "2026-12-27T08:58:16Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_f476c219d3",
-    "title_zh": "新加坡警方确认近期多起数据泄露事件涉 AI 攻击工具，已锁定部分相关人员身份",
-    "event_summary": "IT之家 12 月 27 日消息，据新加坡亚洲新闻台（CNA）当地时间 12 月 27 日报道，新加坡警察部队（SPF）与新加坡网络安全局（CSA）今日发布联合公告称， 近期波及新加坡多家机构的数据泄露事件涉及人工智能（AI）辅助工具的使用，其中包括代理式攻击框架（Agentic Offensive Frameworks，简称 AOFs）。 新加坡警方与网安局表示，这些工具据信是由位于海外的威胁行为者部署的，…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "人工智能"
-    ],
-    "first_seen_at": "2026-12-27T11:49:58Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T08:28:30Z",
-    "primary_url": "https://www.ithome.com/1/048/187.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "新加坡警方确认近期多起数据泄露事件涉 AI 攻击工具，已锁定部分相关人员身份",
-        "url": "https://www.ithome.com/1/048/187.htm",
-        "published": "2026-12-27T08:28:30Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_3368b95959",
-    "title_zh": "我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台",
-    "event_summary": "IT之家 12 月 27 日消息，据中新社报道，中国国际电子商务中心主任徐兴锋 26 日在江西南昌表示，商务部大数据监测显示，今年 1 月至 11 月的重点监测平台智能穿戴产品网上零售额同比增长 14.5%，其中智能手表增长 18.7%、 AI 眼镜增长 83.3% 。 IT之家注：2026 中国（南昌）智能穿戴产业对接活动当天（26 日）在南昌举行。2026…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-27T11:49:58Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T07:53:31Z",
-    "primary_url": "https://www.ithome.com/1/048/175.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台",
-        "url": "https://www.ithome.com/1/048/175.htm",
-        "published": "2026-12-27T07:53:31Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_f29ca3dad8",
-    "title_zh": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-    "event_summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-27T11:49:58Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T07:30:07Z",
-    "primary_url": "https://sspai.com/post/121442",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "少数派",
-        "level": "L2",
-        "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-        "url": "https://sspai.com/post/121442",
-        "published": "2026-12-27T07:30:07Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_026135c386",
-    "title_zh": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-    "event_summary": "henry 发自 凹非寺 量子位 | 公众号 QbitAI 无论是仍然顽抗，处于FOMO ，还是彻底瘫坐，拥抱“大睡理论”的朋友，看 AI 这一年的狂飙，可能都有一个越来越矛盾的感受： AI正在以前所未有的速度降低创作门槛，但我的钱包好像不想让我跨过这道门槛。 就比如你看最最最经典，甚至已经让人觉得有点土的「鹈鹕骑小车」测试。 年初的Claude 4.5和年底的Claude…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-27T11:49:58Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T04:35:02Z",
-    "primary_url": "https://www.qbitai.com/2026/12/519794.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "量子位",
-        "level": "L2",
-        "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-        "url": "https://www.qbitai.com/2026/12/519794.html",
-        "published": "2026-12-27T04:35:02Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_0bd361b8b5",
-    "title_zh": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-    "event_summary": "林方舟 发自 凹非寺 量子位 | 公众号 QbitAI 一场关于通用人工智能 （AGI） 底层路线的实验，刚刚颠覆了整个AI界的「常识」。 OpenAI研究工程师翁家翌 （Jiayi Weng） 证实， 纯代码策略能在复杂的视觉任务上正面击败神经网络。 在他的最新实验中，在不依赖任何神经网络 （NN） 和梯度下降参与的情况下，由GPT-6.3…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-27T11:49:58Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T04:32:38Z",
-    "primary_url": "https://www.qbitai.com/2026/12/519778.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "量子位",
-        "level": "L2",
-        "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-        "url": "https://www.qbitai.com/2026/12/519778.html",
-        "published": "2026-12-27T04:32:38Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_0c47152d6c",
-    "title_zh": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-    "event_summary": "终极目标是亲手下架Claude Code",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-27T11:49:58Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T02:20:08Z",
-    "primary_url": "https://www.qbitai.com/2026/12/519770.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "量子位",
-        "level": "L2",
-        "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-        "url": "https://www.qbitai.com/2026/12/519770.html",
-        "published": "2026-12-27T02:20:08Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_ddf377e7c2",
-    "title_zh": "原来OpenAI找到了数学猜想的万能钥匙！",
-    "event_summary": "Jay 发自 凹非寺 量子位 | 公众号 QbitAI 神了，AI好像真找到数学界的万能钥匙了😭。 最近，数论学家 Joshua Zelinsky 发现了一件不太对劲的事—— 怎么AI证明什么数学猜想，都能用上同一套理论？？？ abc猜想、Vojta猜想、Schanuel猜想，甚至是扩展黎曼猜想…… 这些横跨不同数学领域、困扰人类数十年乃至上百年的难题背后，竟然反复出现了同一个身影——…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-27T11:49:58Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T02:15:14Z",
-    "primary_url": "https://www.qbitai.com/2026/12/519757.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "量子位",
-        "level": "L2",
-        "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-        "url": "https://www.qbitai.com/2026/12/519757.html",
-        "published": "2026-12-27T02:15:14Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_91e4af7909",
-    "title_zh": "旧时代密码告危，量子计算创业投资已经抢起来了",
-    "event_summary": "一边是AI在密码学前沿疯狂试探，加剧了 旧有密码体系的失效 风险，引得硅谷八大科技巨头集体拉响警报。 另一边， 中性原子路线接连搞出大动作，直接引爆了整机创业的狂欢 。 有FA（财务顾问）告诉量子位，有投资机构指名道姓要跟投中性原子项目。 他本以为对方起码要问问团队发过什么论文、机器造到哪一步了。 聊到最后发现，人家连内部投委会都还没报，就急着打听这轮有谁上车，想提前占个坑。…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-27T11:49:58Z",
-    "hot_seen_at": null,
-    "published": "2026-12-26T13:50:45Z",
-    "primary_url": "https://www.qbitai.com/2026/12/519737.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "量子位",
-        "level": "L2",
-        "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-        "url": "https://www.qbitai.com/2026/12/519737.html",
-        "published": "2026-12-26T13:50:45Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_fdd8b8f8de",
-    "title_zh": "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
-    "event_summary": "根据《中华人民共和国出口管制法》第十八条和《中华人民共和国两用物项出口管制条例》第三十条等相关规定，对德国辛德豪瑟材料有限公司关于移出出口管制管控名单的申请，经审查评估，决定将其移出出口管制管控名单。 附件：移出出口管制管控名单实体（2026年12月14日） 辛德豪瑟材料有限公司（Sindlhauser Materials GmbH） 地址：Daimlerstraße 68, Kempten,…",
-    "source_level": "L1",
-    "policy_stage": "已发布",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "出口管制"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T05:31:27Z",
-    "primary_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_1d18aa8d6445437caa4fd5dc218ab308.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "商务部·政策/征求意见",
-        "level": "L1",
-        "title": "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
-        "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_1d18aa8d6445437caa4fd5dc218ab308.html",
-        "published": "2026-12-27T05:31:27Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_b361f2cc41",
-    "title_zh": "Deepseek Harness",
-    "event_summary": "近日，深度求索发布Deepseek Harness 0.4.0首个候选版本，新增会话全文搜索、辅助模型配置和多工作区支持，并优化长会话体验、修复图片画质损失及多显示器操作偏移等问题，部分接口和配置需按指南迁移。",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "DeepSeek"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": "2026-12-27T05:31:27Z",
-    "published": "2026-12-27T05:31:27Z",
-    "primary_url": "https://www.baidu.com/s?wd=Deepseek+Harness",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "百度热搜",
-        "level": "L3",
-        "title": "Deepseek Harness",
-        "url": "https://www.baidu.com/s?wd=Deepseek+Harness",
-        "published": "2026-12-27T05:31:27Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_08c463b281",
-    "title_zh": "教授把未发表研究聊给AI疑似被偷",
-    "event_summary": "12月27日消息，韩国首尔大学教授Martin Steinegger宣布停用Anthropic的AI模型Claude。此前他曾将未发表研究想法输入该模型，随后收到内容明显相关的Anthropic员工邮件，疑似思路被“偷”。",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "Anthropic"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": "2026-12-27T05:31:27Z",
-    "published": "2026-12-27T05:31:27Z",
-    "primary_url": "https://www.baidu.com/s?wd=%E6%95%99%E6%8E%88%E6%8A%8A%E6%9C%AA%E5%8F%91%E8%A1%A8%E7%A0%94%E7%A9%B6%E8%81%8A%E7%BB%99AI%E7%96%91%E4%BC%BC%E8%A2%AB%E5%81%B7",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "百度热搜",
-        "level": "L3",
-        "title": "教授把未发表研究聊给AI疑似被偷",
-        "url": "https://www.baidu.com/s?wd=%E6%95%99%E6%8E%88%E6%8A%8A%E6%9C%AA%E5%8F%91%E8%A1%A8%E7%A0%94%E7%A9%B6%E8%81%8A%E7%BB%99AI%E7%96%91%E4%BC%BC%E8%A2%AB%E5%81%B7",
-        "published": "2026-12-27T05:31:27Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_3abbef3e1b",
-    "title_zh": "年薪460万 AI安全机构开启抢人大战",
-    "event_summary": "近日，AI安全领域人才争夺加剧，部分研究机构开出近69万美元、约合人民币460万元的年薪仍难招到顶尖人才。随着大模型迭代加快，AI安全评估需求激增，机器学习工程师和资深研究人员成为争抢对象。",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "大模型"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": "2026-12-27T05:31:27Z",
-    "published": "2026-12-27T05:31:27Z",
-    "primary_url": "https://www.baidu.com/s?wd=%E5%B9%B4%E8%96%AA460%E4%B8%87+AI%E5%AE%89%E5%85%A8%E6%9C%BA%E6%9E%84%E5%BC%80%E5%90%AF%E6%8A%A2%E4%BA%BA%E5%A4%A7%E6%88%98",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "百度热搜",
-        "level": "L3",
-        "title": "年薪460万 AI安全机构开启抢人大战",
-        "url": "https://www.baidu.com/s?wd=%E5%B9%B4%E8%96%AA460%E4%B8%87+AI%E5%AE%89%E5%85%A8%E6%9C%BA%E6%9E%84%E5%BC%80%E5%90%AF%E6%8A%A2%E4%BA%BA%E5%A4%A7%E6%88%98",
-        "published": "2026-12-27T05:31:27Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_7700b5f7f6",
-    "title_zh": "怎么看马斯克公开 Grok 训练细节，22 万张 GB300 只需 20 天就能训练 3.6T模型？",
-    "event_summary": "12 月 26 日，马斯克在 X 上接连披露了下一代 Grok 的大量训练细节：3.6 万亿参数，采用循环架构（k=2）。训练数据规模达到 130 万亿 Token。使用 22 万张 GB300，预计仅需 20 天完成训练。训练计算量达到 2.5 × 10²⁶ FLOPs，最低计算精度为 BF16。放弃原有 JAX 技术栈，自研 C/C++ 训练框架，将预计训练时间从超过半年缩短至 20 天。 更有意思的是，马斯克表示，目前他们甚至有大量富余算力，真正的瓶颈在于网络通信，最终还需要星链软件团队协助解决。…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "算力"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": "2026-12-27T05:31:27Z",
-    "published": "2026-12-27T05:31:27Z",
-    "primary_url": "https://www.zhihu.com/question/2120261892128167228",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "知乎热榜",
-        "level": "L3",
-        "title": "怎么看马斯克公开 Grok 训练细节，22 万张 GB300 只需 20 天就能训练 3.6T模型？",
-        "url": "https://www.zhihu.com/question/2120261892128167228",
-        "published": "2026-12-27T05:31:27Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_3b7778ff00",
-    "title_zh": "斯坦福大学博士生称 Claude 擅自删除科研蛋白质数据，这类行为该如何防范？",
-    "event_summary": "【斯坦福大学博士生：Claude擅自删除蛋白质数据】12月25日，斯坦福大学计算机科学博士生Fang Wu发帖称，他们在开发蛋白质推理基础模型Proteo-R2时，发现Claude Opus未经告知，擅自删除了训练数据中部分完整蛋白质序列。研究团队推测，模型此举可能出于生物安全考虑。由于事先毫不知情，他们直到人工检查单条数据样本时，才发现序列缺失。将这些序列恢复后，Proteo-R2在同源蛋白上的泛化能力明显提升。 Fang…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "Claude"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": "2026-12-27T05:31:27Z",
-    "published": "2026-12-27T05:31:27Z",
-    "primary_url": "https://www.zhihu.com/question/2120074969111606104",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "知乎热榜",
-        "level": "L3",
-        "title": "斯坦福大学博士生称 Claude 擅自删除科研蛋白质数据，这类行为该如何防范？",
-        "url": "https://www.zhihu.com/question/2120074969111606104",
-        "published": "2026-12-27T05:31:27Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_da8cb361bd",
-    "title_zh": "怎么看Hermes联创指控Anthropic强迫员工认同其理念，称其「极权邪教」，不认同就会被踢出去？",
-    "event_summary": "12 月 24 日，Nous Research 联合创始人、Hermes Agent 核心开发者 Teknium 接连发文，指控 Dario 和 Anthropic 对员工的个人立场和科研自由施加严格限制。 他甚至直接表示：They are a totalitarian cult who will kick you out if you dont align, regardless of what you actually believe.…",
-    "source_level": "L3",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "Anthropic"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": "2026-12-27T05:31:27Z",
-    "published": "2026-12-27T05:31:27Z",
-    "primary_url": "https://www.zhihu.com/question/2119714449825321273",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "知乎热榜",
-        "level": "L3",
-        "title": "怎么看Hermes联创指控Anthropic强迫员工认同其理念，称其「极权邪教」，不认同就会被踢出去？",
-        "url": "https://www.zhihu.com/question/2119714449825321273",
-        "published": "2026-12-27T05:31:27Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_f2cfc64c56",
-    "title_zh": "财联社12月27日电，马斯克在X上回复网友帖文时表示，Grok4.8在多项基准测试中已经优于Gemini Neon；但如果Gemini Neon2的测试数据属实，那我们可能需要3.6T参数...",
-    "event_summary": "财联社12月27日电，马斯克在X上回复网友帖文时表示，Grok4.8在多项基准测试中已经优于Gemini Neon；但如果Gemini Neon2的测试数据属实，那我们可能需要3.6T参数版本，才能追上Gemini Neon2。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "Gemini"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T05:07:56Z",
-    "primary_url": "https://www.cls.cn/detail/2573628",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "财联社·电报",
-        "level": "L2",
-        "title": "财联社12月27日电，马斯克在X上回复网友帖文时表示，Grok4.8在多项基准测试中已经优于Gemini Neon；但如果Gemini Neon2的测试数据属实，那我们可能需要3.6T参数...",
-        "url": "https://www.cls.cn/detail/2573628",
-        "published": "2026-12-27T05:07:56Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_3975fe8f65",
-    "title_zh": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-    "event_summary": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。 从第 1000 台到第 5000 台，恰好一年 。 IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 Walker S 亮相。2025 年 12 月 26 日，第 1000 台优必选工业人形机器人 Walker S2 在柳州下线。2026 年 9…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "机器人"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T04:01:00Z",
-    "primary_url": "https://www.ithome.com/1/048/097.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-        "url": "https://www.ithome.com/1/048/097.htm",
-        "published": "2026-12-27T04:01:00Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_b8664851a3",
-    "title_zh": "全球IPO资金向AI企业集中",
-    "event_summary": "全球新股发行（IPO）市场中，资金明显向人工智能企业集中。2026年相关募资规模较上年翻番，达到3806亿美元（约合61万亿日元），其中Anthropic、SpaceX两家公司的募资额占到总量的一半。另一方面，非科技领域募资规模下滑，市场表现冷暖分化。（新浪财经）",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "人工智能"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T03:52:23Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4129870514595590",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "全球IPO资金向AI企业集中",
-        "url": "https://www.36kr.com/newsflashes/4129870514595590",
-        "published": "2026-12-27T03:52:23Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_aab6b5108b",
-    "title_zh": "谷歌 Antigravity 开放云端部署，所有用户可直接发布应用",
-    "event_summary": "IT之家 12 月 27 日消息，谷歌 Antigravity 负责人瓦伦 · 莫汉（Varun Mohan）今日在 X 平台发文称，所有 Antigravity 用户现可直接从 Google Cloud 远程代理部署应用， 无需本地配置云工具 。 IT之家查询官方文档获悉，符合条件的谷歌 AI Pro 或 Ultra 个人账号可免绑信用卡， 最多免费部署 10 个线上应用 。用户只需在对话中描述应用，系统就会自动配置 Cloud…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "AI + 应用"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T03:32:56Z",
-    "primary_url": "https://www.ithome.com/1/048/042.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "谷歌 Antigravity 开放云端部署，所有用户可直接发布应用",
-        "url": "https://www.ithome.com/1/048/042.htm",
-        "published": "2026-12-27T03:32:56Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_fea1660c03",
-    "title_zh": "美国佛罗里达州医疗机构 Orlando Health 遭黑客利用 ARTEX 自动化渗透测试框架攻击，改用纸笔处理部分工作",
-    "event_summary": "IT之家 12 月 27 日消息，美国佛罗里达州医疗机构 Orlando Health 确认，近期发生的业务系统中断源于一起由 AI 驱动的网络攻击工具 ARTEX 发起的攻击。为保护患者、员工及内部数据安全，该机构现已主动关闭了部分 IT 系统，目前正与网络安全专家合作遏制攻击并恢复服务，整个过程可能需要数天至数周。 尽管 IT 系统出现中断，Orlando Health…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T03:11:55Z",
-    "primary_url": "https://www.ithome.com/1/048/038.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "美国佛罗里达州医疗机构 Orlando Health 遭黑客利用 ARTEX 自动化渗透测试框架攻击，改用纸笔处理部分工作",
-        "url": "https://www.ithome.com/1/048/038.htm",
-        "published": "2026-12-27T03:11:55Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_0294f27e95",
-    "title_zh": "中信建投：固态电池政策脉络逐步清晰，预计2027年上半年规模化全固态产线有望启动设备招标",
-    "event_summary": "36氪获悉，中信建投研报指出，2026年下半年固态电池政策脉络逐步清晰，术语分类、电解质标准、产业规划和安全规范共同构建产业化制度基础。预计2027年上半年规模化全固态产线有望启动设备招标，同时工信部专项期末测试及模组、PACK抽查有望启动，下半年头部企业有望启动小批量车规级交付，eVTOL等场景也有望实现全固态上机测试。预计产业链兑现顺序为设备先行、材料分化、电芯随后、整车最后，建议优先关注具备真实订单、测试进展和持续交付能力的企业。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "产业 + 政策"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T03:05:13Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4129859827541768",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "中信建投：固态电池政策脉络逐步清晰，预计2027年上半年规模化全固态产线有望启动设备招标",
-        "url": "https://www.36kr.com/newsflashes/4129859827541768",
-        "published": "2026-12-27T03:05:13Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_7f4dd37d7a",
-    "title_zh": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
-    "event_summary": "IT之家 12 月 27 日消息，随着 AI 助手能够直接向用户提供问题答案，传统出版商担心越来越多读者将利用 AI 抓取信息，不再访问原始网站。而最新解封的法庭文件显示，Meta 部分员工此前已经意识到这一问题，并向公司发起警告。 综合外媒 The Verge 报道，当地时间 12 月 23 日，美国《企业家》杂志出版商 Entrepreneur Media 诉 Meta…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T02:58:58Z",
-    "primary_url": "https://www.ithome.com/1/048/036.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
-        "url": "https://www.ithome.com/1/048/036.htm",
-        "published": "2026-12-27T02:58:58Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_99236a25f6",
-    "title_zh": "多只机器人概念股近期获得较多机构调研",
-    "event_summary": "华锐精密、TCL中环、威胜信息等机器人概念股近期均获得较多机构调研。国泰海通表示，人形机器人产业化进程加快，有望带动精密车床、磨床及齿轮加工机床需求增长。人形机器人关节及灵巧手包含大量精密回转类零部件，对车削及磨削设备需求较大。（证券时报）",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "机器人"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T02:34:29Z",
-    "primary_url": "https://www.36kr.com/newsflashes/4129777179502338",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "36氪·快讯",
-        "level": "L2",
-        "title": "多只机器人概念股近期获得较多机构调研",
-        "url": "https://www.36kr.com/newsflashes/4129777179502338",
-        "published": "2026-12-27T02:34:29Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_94078cc441",
-    "title_zh": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
-    "event_summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来， 黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例 。 据报道，此次攻击路径指向企业内部系统。支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统；…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T02:28:07Z",
-    "primary_url": "https://www.ithome.com/1/048/031.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
-        "url": "https://www.ithome.com/1/048/031.htm",
-        "published": "2026-12-27T02:28:07Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_9b373af2eb",
-    "title_zh": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
-    "event_summary": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "Anthropic"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T02:24:07Z",
-    "primary_url": "https://www.tmtpost.com/8252991.html",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "钛媒体",
-        "level": "L2",
-        "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
-        "url": "https://www.tmtpost.com/8252991.html",
-        "published": "2026-12-27T02:24:07Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_28ceae1b79",
-    "title_zh": "华为途灵平台官宣入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例",
-    "event_summary": "IT之家 12 月 27 日消息，鸿蒙智行官方宣布， 华为途灵平台入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例 。 据IT之家此前报道，2023 年 11 月 28 日， 智界 S7 首发华为途灵智能底盘 ，搭载多模态融合感知系统、HUAWEI DATS 动态自适应扭矩系统、HUAWEI xMotion 智能车身协同控制系统，官方称将智能控制与机械调校完美结合，兼备操控性与舒适性。 今年 6 月，在鸿蒙智行…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "多模态"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T02:18:30Z",
-    "primary_url": "https://www.ithome.com/1/048/029.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "华为途灵平台官宣入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例",
-        "url": "https://www.ithome.com/1/048/029.htm",
-        "published": "2026-12-27T02:18:30Z"
-      }
-    ],
-    "needs_translation": false
-  },
-  {
-    "id": "e_e6573b074c",
-    "title_zh": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
-    "event_summary": "IT之家 12 月 27 日消息，据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。 IT之家从原报道获悉，曹某运营一家财经类微信公众号，账号标注其拥有注册会计师、资产评估师等多项专业资质，自称有三十年行业从业经历。2025 年，曹某将一份 1700 字、无法核实来源的文档输入生成式 AI，指令 AI 以此为基础，扩写生成一篇不少于 1 万字的深度长文。 AI 经过 7…",
-    "source_level": "L2",
-    "policy_stage": "不适用",
-    "key_entities": [],
-    "potential_impact": null,
-    "topics": [
-      "生成式"
-    ],
-    "first_seen_at": "2026-12-27T05:31:27Z",
-    "hot_seen_at": null,
-    "published": "2026-12-27T02:09:05Z",
-    "primary_url": "https://www.ithome.com/1/048/027.htm",
-    "source_count": 1,
-    "links": [
-      {
-        "source": "IT之家",
-        "level": "L2",
-        "title": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
-        "url": "https://www.ithome.com/1/048/027.htm",
-        "published": "2026-12-27T02:09:05Z"
       }
     ],
     "needs_translation": false
