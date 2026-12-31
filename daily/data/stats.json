@@ -1,48 +1,48 @@
 {
-  "run_at": "2026-12-31T02:31:29Z",
+  "run_at": "2026-12-31T12:11:07Z",
   "stages": {
     "sources": 34,
-    "sources_ok": 30,
-    "raw": 606,
-    "after_keywords": 25,
-    "merged": 625,
+    "sources_ok": 28,
+    "raw": 589,
+    "after_keywords": 39,
+    "merged": 639,
     "written": 600,
-    "body_filled": 8,
-    "new_today": 66
+    "body_filled": 6,
+    "new_today": 100
   },
   "sources": [
     {
       "id": "gov-zuixin",
       "name": "国务院·最新政策",
       "level": "L1",
-      "ok": true,
-      "raw": 20,
+      "ok": false,
+      "raw": 0,
       "kept": 0,
-      "ms": 72417,
-      "mirror": "https://rsshub.rssforever.com",
-      "error": ""
+      "ms": 120297,
+      "mirror": "",
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/zhengce/zuixin :: HTTP Error 504: Gateway Time-out"
     },
     {
       "id": "miit-yjzj",
       "name": "工信部·意见征集",
       "level": "L1",
-      "ok": true,
-      "raw": 19,
+      "ok": false,
+      "raw": 0,
       "kept": 0,
-      "ms": 101937,
-      "mirror": "https://rsshub.rssforever.com",
-      "error": ""
+      "ms": 120301,
+      "mirror": "",
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/miit/yjzj :: HTTP Error 504: Gateway Time-out"
     },
     {
       "id": "miit-zcwj",
       "name": "工信部·政策文件",
       "level": "L1",
-      "ok": true,
-      "raw": 10,
+      "ok": false,
+      "raw": 0,
       "kept": 0,
-      "ms": 68453,
-      "mirror": "https://rsshub.rssforever.com",
-      "error": ""
+      "ms": 120297,
+      "mirror": "",
+      "error": "all mirrors failed :: GET failed after 1 attempts: https://rsshub.rssforever.com/gov/miit/zcwj :: HTTP Error 504: Gateway Time-out"
     },
     {
       "id": "mofcom-home",
@@ -51,7 +51,7 @@
       "ok": true,
       "raw": 8,
       "kept": 0,
-      "ms": 640,
+      "ms": 709,
       "mirror": "",
       "error": ""
     },
@@ -62,7 +62,7 @@
       "ok": true,
       "raw": 16,
       "kept": 0,
-      "ms": 1422,
+      "ms": 1177,
       "mirror": "",
       "error": ""
     },
@@ -72,8 +72,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 3,
-      "ms": 11486,
+      "kept": 0,
+      "ms": 395,
       "mirror": "https://rsshub.rssforever.com",
       "error": ""
     },
@@ -84,7 +84,7 @@
       "ok": true,
       "raw": 20,
       "kept": 0,
-      "ms": 90,
+      "ms": 83,
       "mirror": "",
       "error": ""
     },
@@ -94,9 +94,9 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 2,
-      "ms": 542,
-      "mirror": "https://hub.slarker.me",
+      "kept": 0,
+      "ms": 60290,
+      "mirror": "https://rsshub.rssforever.com",
       "error": ""
     },
     {
@@ -106,7 +106,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 147,
+      "ms": 292,
       "mirror": "",
       "error": ""
     },
@@ -114,12 +114,12 @@
       "id": "geekpark",
       "name": "极客公园",
       "level": "L2",
-      "ok": false,
-      "raw": 0,
-      "kept": 0,
-      "ms": 54100,
+      "ok": true,
+      "raw": 30,
+      "kept": 2,
+      "ms": 5728,
       "mirror": "",
-      "error": "GET failed after 1 attempts: https://www.geekpark.net/rss :: The read operation timed out"
+      "error": ""
     },
     {
       "id": "google-ai",
@@ -128,7 +128,7 @@
       "ok": true,
       "raw": 15,
       "kept": 1,
-      "ms": 191,
+      "ms": 219,
       "mirror": "",
       "error": ""
     },
@@ -138,8 +138,8 @@
       "level": "L2",
       "ok": true,
       "raw": 20,
-      "kept": 0,
-      "ms": 1086,
+      "kept": 4,
+      "ms": 1082,
       "mirror": "",
       "error": ""
     },
@@ -150,7 +150,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 923,
+      "ms": 948,
       "mirror": "",
       "error": "HTTP Error 404: Not Found"
     },
@@ -160,8 +160,8 @@
       "level": "L2",
       "ok": true,
       "raw": 40,
-      "kept": 6,
-      "ms": 459,
+      "kept": 7,
+      "ms": 525,
       "mirror": "",
       "error": ""
     },
@@ -172,7 +172,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 1041,
+      "ms": 1057,
       "mirror": "",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -183,7 +183,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 91,
+      "ms": 115,
       "mirror": "",
       "error": ""
     },
@@ -194,7 +194,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 62,
+      "ms": 188,
       "mirror": "",
       "error": ""
     },
@@ -205,7 +205,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 254,
+      "ms": 252,
       "mirror": "",
       "error": ""
     },
@@ -215,8 +215,8 @@
       "level": "L2",
       "ok": true,
       "raw": 10,
-      "kept": 0,
-      "ms": 1607,
+      "kept": 2,
+      "ms": 1129,
       "mirror": "",
       "error": ""
     },
@@ -227,7 +227,7 @@
       "ok": true,
       "raw": 15,
       "kept": 0,
-      "ms": 1177,
+      "ms": 642,
       "mirror": "",
       "error": ""
     },
@@ -237,8 +237,8 @@
       "level": "L2",
       "ok": true,
       "raw": 10,
-      "kept": 1,
-      "ms": 914,
+      "kept": 0,
+      "ms": 986,
       "mirror": "",
       "error": ""
     },
@@ -249,7 +249,7 @@
       "ok": true,
       "raw": 20,
       "kept": 2,
-      "ms": 41,
+      "ms": 78,
       "mirror": "",
       "error": ""
     },
@@ -260,7 +260,7 @@
       "ok": true,
       "raw": 20,
       "kept": 0,
-      "ms": 653,
+      "ms": 635,
       "mirror": "",
       "error": ""
     },
@@ -269,9 +269,9 @@
       "name": "钛媒体",
       "level": "L2",
       "ok": true,
-      "raw": 18,
-      "kept": 2,
-      "ms": 1615,
+      "raw": 19,
+      "kept": 4,
+      "ms": 1746,
       "mirror": "",
       "error": ""
     },
@@ -281,8 +281,8 @@
       "level": "L2",
       "ok": true,
       "raw": 10,
-      "kept": 0,
-      "ms": 33,
+      "kept": 1,
+      "ms": 118,
       "mirror": "",
       "error": ""
     },
@@ -293,7 +293,7 @@
       "ok": false,
       "raw": 0,
       "kept": 0,
-      "ms": 111,
+      "ms": 116,
       "mirror": "",
       "error": "GET failed after 1 attempts: https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30 :: <urlopen error [Errno -2] Name or service not known>"
     },
@@ -303,9 +303,9 @@
       "level": "L3",
       "ok": true,
       "raw": 50,
-      "kept": 0,
-      "ms": 420,
-      "mirror": "https://rsshub.rssforever.com",
+      "kept": 1,
+      "ms": 89734,
+      "mirror": "https://hub.slarker.me",
       "error": ""
     },
     {
@@ -313,9 +313,9 @@
       "name": "GitHub Trending",
       "level": "L3",
       "ok": true,
-      "raw": 16,
+      "raw": 11,
       "kept": 0,
-      "ms": 1376,
+      "ms": 963,
       "mirror": "",
       "error": ""
     },
@@ -324,9 +324,9 @@
       "name": "Hacker News",
       "level": "L3",
       "ok": true,
-      "raw": 14,
-      "kept": 0,
-      "ms": 326,
+      "raw": 20,
+      "kept": 3,
+      "ms": 2632,
       "mirror": "",
       "error": ""
     },
@@ -337,7 +337,7 @@
       "ok": true,
       "raw": 50,
       "kept": 7,
-      "ms": 1274,
+      "ms": 990,
       "mirror": "",
       "error": ""
     },
@@ -348,7 +348,7 @@
       "ok": true,
       "raw": 10,
       "kept": 0,
-      "ms": 54,
+      "ms": 48,
       "mirror": "",
       "error": ""
     },
@@ -359,7 +359,7 @@
       "ok": true,
       "raw": 20,
       "kept": 0,
-      "ms": 64,
+      "ms": 121,
       "mirror": "",
       "error": ""
     },
@@ -370,7 +370,7 @@
       "ok": true,
       "raw": 50,
       "kept": 1,
-      "ms": 868,
+      "ms": 960,
       "mirror": "",
       "error": ""
     },
@@ -380,18 +380,18 @@
       "level": "L3",
       "ok": true,
       "raw": 30,
-      "kept": 0,
-      "ms": 483,
+      "kept": 4,
+      "ms": 1159,
       "mirror": "",
       "error": ""
     }
   ],
   "events": {
-    "run_at": "2026-12-31T02:31:31Z",
+    "run_at": "2026-12-31T12:11:12Z",
     "items": 600,
     "events": 260,
-    "translated": 0,
-    "new_today": 63,
+    "translated": 4,
+    "new_today": 87,
     "model": "glm-4.7-flash"
   }
 }
